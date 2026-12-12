@@ -1,0 +1,833 @@
+{
+  "analysis_type": "read-only/offline consolidation",
+  "inference_rerun": false,
+  "calibration_rerun": false,
+  "source_results_root": "results/b1_b2_b3_evaluation",
+  "calibration_root": "results/b1_b2_b3",
+  "analysis_outputs": [
+    "analysis_summary.json",
+    "condition_comparison.csv",
+    "condition_extremes.csv",
+    "confusion_matrices.csv",
+    "global_comparison.csv",
+    "stability_analysis.csv"
+  ],
+  "source_file_hashes": [
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/evaluation_config.json",
+      "sha256": "ffaafd1f8047141ee231f74e7a8f73d3aaaaae59b45417ded18c7ce5f77fe2a2"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/run_state.json",
+      "sha256": "b68c13aaf5d92b56ff5c845a47f862b597fdcef505cf2fb057447dd7ac31dc6d"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/provenance.json",
+      "sha256": "bebf617d5d3ba10535b17c774df458dc4677507a0a9f5b368e07adea72363ef9"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/evaluation_metrics.csv",
+      "sha256": "990da7495fc024197b73577a1d1205c8c26eda3cb5e297b3dcf705a6338c004b"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/image_predictions.csv",
+      "sha256": "ef05d7313592b77264e628b536b798ac41354d0a836cff56e3c7c1bb5b82bc88"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/bottle/variant_aggregate.csv",
+      "sha256": "1ccd19b30ae609b82ab8dc24b3697836300aad58b02c436887a8f6ecb23e7b5a"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/calibration_config.json",
+      "sha256": "a74cba18301cddaed9fc6ccb75b8fc9ffbbb8a47fcb1b08fef1eb3c13ca94e66"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/provenance.json",
+      "sha256": "e9774a5df67339a7ba4ce0aaa014e8bb627dd35bd73825f56c1dcb040e94893a"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/conformal_thresholds.csv",
+      "sha256": "d531fdffbe85547bb7d52f951705fe572d25b5fa7da1ce3ce845e9dc823733b6"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/source_stats.pt",
+      "sha256": "25c8b2ac0f160e331657c23bab5e5dc584ca1ecb562858bcf88c462689d143b8"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "2bfc4a0abc9542f5cf6a9109f2928de3a761aec297c7679380665bc1541c94d5"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "54a6d0e1f0a9d23f805edd09aa90f551d85a39daf920d7d365a9e78ecb0c0797"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "9f72d817cd20870584281e6412d5f4160c0ee37492c7618e3e18c41128608e8e"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "d4d9ac9be09972051b7a37b4b891d38585a7c047154172f79a52eafae0954636"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "ae87d78824f49e50a3ef69754a83109cf5ddfd5ceaaa90f3c10f6886b0b77bea"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "b6163d366e916d52ba95e46e8cd568c1906caee2c9d5ae1bd82bde4da6b9d6d4"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "69ad493ab5baa6aaf5374378a87a86e275d9235f1867e0b53fdb9fc512bebf71"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "4ad31d34ec7e460e316f544c58e7401240db58729e9bfb6d524141c759677e6a"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "3a7aa1b8cb0a8f1681b5741d41c6a3ddd6ed3ac8bdac07391d9175bcc93f191f"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "14359948095dc6d891dc1385fb1751264fc1957223c417272ed969f4e7fbe888"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "1f39ddf869fee43dbcca02cbb707377c54803855b32f4dd742035193423fed67"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "8430d869d59903ac7b0aa93b5c21c4cdf77879dd8105db54a90f18f0de5b6602"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "2afb33a05fd9ca6a06991c1115e329e6ec69640b95914c9a6551151968f65f19"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "ff45422980633a16f1bdc92978d70f354dafc5ba5fd610ea99077c829493e13e"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "3a0ebeba16a50a6fae2c9540c5bf33b54488e9b28f4daa1e425ae94a87e5cb79"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "f45e565e76f7e64c0a1f40ec7d40b3ffe77467a28b4e7303554f8671121f5a71"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "0490418f96b79c8b02162c8251d7cdded7cc8f5c52ba73e591621fd8d9d7e9f4"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "9099232908d269e7a6c5b724dc015fb159065db4999f16b2b69e1b765924c012"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "572dbfde7d776dd74bdaa7c6814a055d9d30b2cdd46babc58d122d54ef8c990c"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "72eb181a7303584a277ef16071cf7500068545978df9a7740132be09ac18efe5"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "e272fd2d6ecde6e5c00395a1b69f288052ef23d553a48115120a7e53954636fa"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "490732990e0eaa70cd44df0b243866355b67b67cdc4a364c8fc4494c885ddaa7"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "5f85dfc791c102b165162aec26a43f13b56bcdd19ac9e954378ad712a91e9177"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "55e37b2c28cd72bdd71ae5a1a463564b3badaa36bf92bab43cd993b4894f2cee"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_a/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "8076c340d45a58da9ed207021d7d28dcbb291c5a021fe60fed22725e9f07fda1"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_b/provenance.json",
+      "sha256": "a555f3c55d24f2e26608c70c282f29f8d9d109974d005df7af015d407feb6eb9"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_b/conformal_thresholds.csv",
+      "sha256": "a0b9d76aa6a582d334a2e40b96cf64797b346066c0cca1bd937b1b969692e0be"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_b/alignment_stats/source_stats.pt",
+      "sha256": "25c8b2ac0f160e331657c23bab5e5dc584ca1ecb562858bcf88c462689d143b8"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/provenance.json",
+      "sha256": "2567e1320e253157707294ebc36b472a0535c27d62be4d4de7d0fc756057ee41"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/conformal_thresholds.csv",
+      "sha256": "8abb473c00a348a97da33297f43b57e68417ab28002feada67d883b1efdf0aca"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/source_stats.pt",
+      "sha256": "d8ac2a9414bf0650aa66264f9917ec9e5fbcf38e85aeb32aa806be2632f4b500"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "2e4015ed02be0f10a1a626565868a6b1e8327a8d4152ad0c26578699f833a88f"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "547ca78a936d210028cdfc5f5f70b5b07ad79d0b0edc0767c1a86f289400b7d7"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "5ff7c7856c7112706ef6eb2ec5f7714f229ce64c4e30a02a555d788c545b5232"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "9395ea5d48cff3362e19daa8100251b1a5e8d18ebb081be9115b87b1cb09450a"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "43429084231cdf09ffd0eff0a3da807c316aac6c3eaa9ddcb7ed804b106009ad"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "3519fb869942476c55eb8f9ae5d5b7890cbf4d969f2ff17179ccf1fe3567fc21"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "6e472f0861b5400eb0dc62e0a769602152a5929cbaffe3565d14bd48b6af0bb2"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "6f966f0c6ad7be5bad5e59d8609133fb27527cf9afeb90cf78630941f0ebe716"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "4634c1ef3528232e6d91d4329807d0a45c408fa594322877cdc722104c076f41"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "39eed2bcf2b0312267a14ec416254149b54b15d5a56a70c91f5aa5695e9d5902"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "233ee13c37630fd77942e7a4f4e9433bf2081195c8181e8e6b272c80145dc6d9"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "747f9f77307e1b4ded093a9938505991efdc7617004d36de35b57fd7081a8ac7"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "c855c053a7d14289248acb580ffa4d9fc34d5810aac345d6f7b886e86d779d56"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "95f8faf244fecb611cf3f2ac4f93a20c667f409e01c713675ffe4059cbf88a13"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "82201e78adab32889d89d10c5591e76cd5e4b859afe991a9cf8b76f17a4dede2"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "b90872de9ac7edfb6abd9d7400a71582c592625e86b9dd74758fbf9972702cf0"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "6988f5bf6f9ce41e64ded1b72389c4b17ca05d01603dd503ca6061864c269a23"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "7ea39c07b088f446f3ff3b2e5e805dc8a57c4c8b70a2e30082ccac1b98dc8e74"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "1a612bbf863e337f4c5cb0f097f7bd8a969f49a12584814694b9bd0b069e9fba"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "ebcd7d21431c233bddae2fe78c030365f8ee04d1592d97d5d2a362f8080ff0a3"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "eb7d4713566bca7bb103cb976f81dc6ceef277bcb23639fd7e2cc78273b8bb93"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "27b2333f0cff18039384cb3a4601d314839742a48df82d9b21fa51c310002d75"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "3dbfebca4af216840bfcad4d7307f7a7380bfa3fcd467a633c8af71b20669d47"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "1b23e5d1e7f72462794ce262af6987a8efc566d0dfd38796469d801bb626b4fe"
+    },
+    {
+      "path": "results/b1_b2_b3/bottle/b2_c/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "e93a2d2b31a9b8abfb5111e52a36bc5aab975641a7afbaef09fdcb9a32ae1ef5"
+    },
+    {
+      "path": "artifacts/bottle_memory_bank_b1.pt",
+      "sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/evaluation_config.json",
+      "sha256": "00b00c648c99bd921d4843fbc09c60a50850a56cdbc7100c39464cd68a7b7933"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/run_state.json",
+      "sha256": "9872e256a16e13ee4c0ae24c44bff53206a838c666efc9b07b0d328201ee4253"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/provenance.json",
+      "sha256": "6733c5ad1fc7f17d2434087934679d53f2974c7f9a3abdf16c3605abee098d42"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/evaluation_metrics.csv",
+      "sha256": "1592fd128470402678856d63c95cd870449b8ef49eb9be8913b493a0a9fa0104"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/image_predictions.csv",
+      "sha256": "01e4ca6459df8c7df8395596496a0d082726072f60d6602099e2f081e1a188a6"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/grid/variant_aggregate.csv",
+      "sha256": "4010e16e06d0add62da22f32ee571b5aa6f23901ac1898ad3fa6a7e6622bfce9"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/calibration_config.json",
+      "sha256": "f6acac89b0df8c13489361709d27f491dc3abf626e62dec8dff8907ca8b0a177"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/provenance.json",
+      "sha256": "34afbd37e242ba8e127314082569f823b9704d5ba3a51b77cc7d609487bc8011"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/conformal_thresholds.csv",
+      "sha256": "975bf4b04c8436b33902594a3df299e1e48253323d8ff94f0a68efd28e241e30"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/source_stats.pt",
+      "sha256": "3038cec8d9b2fe7a88c56af139342abcf5642aa8ca01607ca746d6917a55afa5"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "045e55ed391486c9561ad3b987d16abc59a408176861ef4efc125923fd07e0e3"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "b09da6b41b1ebe0d1df62308373450a2b7fdfc86fdd1b2acdef677f5feaaf023"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "ca4cc42cad55435c37dc4798ac7b4ca892251fbc66bed2e2a48c85ba9837a8ca"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "dff8d011cab38f56b441494889f9fb3efa26b8cf76e4acecde11a132752758de"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "fe64191e7688e39862d57bfd8979eb1fb0162f01944475a7f57531db17c508b9"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "1a9bf33757b2ca4ef39c6ee5298677bc90c51b46fd710694afa6fdff8aa4503f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "762a1ed5632cbbde3f02ae9667680f2163bd64a81e360cdb7e16fdba63079da0"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "91aaf84231254979c81efc4da515247707ffc593f14b30ce156339a04b5ee7d8"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "e32d2e5768dd04ee395bd32d3f24f999d2507d32e466d073e0fe937c5415dca6"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "c25cedb9090cc0a8d9bb80ea18b16166243ad244b85064c996e04aaa013f7d06"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "b04f7d25843d580c4276cbd7777ab922d8e6b92eafbdd1c3ff79fbbefa4ffc07"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "baf3fbeb55ca2742d893954f713e2f12361a3e26d7b1f5789c0b00b29d95c3e1"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "23806d72a4a50edd0eca774f68ee456028bccce33f65ec67fd5f59d336f7cc14"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "1003ef40e9bf3b8ee8c3b46993c3e99c21a78619b9c2f05c3364590c2d25887f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "2e681092503e9f58deac5886e88e84cb96924dbf3f5f42f165dcd4ad5a4c7a52"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "b06f9db74ff3af7a6752c85a19dcd0d341b9d000a86d0a50cf9b7b1ea627466f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "99122ed047417a29f9e4ad4f536666b181e7f1d6782164a83053d9dd93c0e663"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "87ad8438f3c03d99857e5df15cade6eaa0d43b94c08efbdd4e83598ecea9415c"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "af5f63491a642125566011980462527617c5ba275dc485f1506a981933ea0f1e"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "97f4a86eecba5a8db9aaa42340ece752085643fd6df135bc977235374bf44a98"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "f5fbadeeed5098d0fa5cd80013d4eabc1d0c43569c63b046e22e8cdaec9051eb"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "865a902e9d32f48bb345b1254257261a451a4482b8cf456218ff9c43a4cba3b1"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "8af5c2191dffdf7f176587d0ba420a5ad8f2109a6245516931076ac7aaf6a8b6"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "dc43dbf80bd471eb8e87fa92b52a3f7b033778606c03e3e58daae6d9e47ca3c0"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_a/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "0542c6da5ed4175e4e00865208bf1a52caead3f313236e2abdf40c5751e8bc9f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_b/provenance.json",
+      "sha256": "a5d5d27a4d2d9e3bda72c33bf30940cd01ed5d73a10c628710705d4b8601e957"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_b/conformal_thresholds.csv",
+      "sha256": "ce08fb29c64d145fec19e0f447a0f515f1d6b4dee96f7cd5278bf0c0c789dfaa"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_b/alignment_stats/source_stats.pt",
+      "sha256": "3038cec8d9b2fe7a88c56af139342abcf5642aa8ca01607ca746d6917a55afa5"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/provenance.json",
+      "sha256": "5937e9a1a26d05ad5afc9f8955888b075cafa6cfbaa9979010273721f7fd2ac8"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/conformal_thresholds.csv",
+      "sha256": "7675cddd01102d207d3186124d9c0d9b01a53811c2e20c4f27180407c28ccb1f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/source_stats.pt",
+      "sha256": "661ec35c67b51c0b6ba72d34ac36c61fceef5a0cbd460242be961f2f8d744af9"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "b0a2969b612bd07129b7432f7f1b31f22d462edf0c3404816e0341f1756c5f4c"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "396b6773ca70ec492bf47d2a1e0fc9821d29a0ffda578022198ad87a9b91c990"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "06e7747931a24aff4730f94a35e1b009677e3582114d1f8c9980923070956c6e"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "5cc1b9e51b595adb68452afa02bc67e86a71cbc19544b7b138e8af70efb08b99"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "aa9800adb61d23fa8896df06842dfa9a1658335eb24c84aa67e3fc413e93e2a5"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "0be7bcddab3bf1070e62d6617adb7f4ab816c7dad7338a6b3705632518796c8d"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "122f00d60d51dc675abb55ea81ecd7ca0ec26769f4e54de3dce607507834464e"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "527a3493b98f88288b6255953ecdd0e0d068a46247503740033e4eb01bb7d169"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "0c7c00a2c1f5540698c83cc8821cd267c389488464e7b157cbe3920c1afb10fd"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "d49e491609f89a0a4cd43b7a3c40b63ae9b04a3c4b52966425d181ef303ef870"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "eb66f493030c9c695c9ed271cf28d3be6366002fe23b70deb9c65ca31f5e7a9f"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "a4a7f3fc0b4837e616896617a7c72d2c1450c4ff30c30e8bd43ba43fb5ae7de0"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "53405ad98bcec3fc3a79b34fcd2b034b6af90464e5b192ab4c6aead27c22a785"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "cd482bc9e1d121c9c07f8105ec49180cf425157f136806f45ecfa82facad3695"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "ba49af2d184c340c738d2bb2bf1bce7cfdf69010f2c7988303efdb7c890b57c7"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "7c5b9af8bed7213921edfbce396c9d403207c8fd916eae4fdc0d24f17582daf6"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "99b2c10547854d0d1468100ab1962e9b87a8f94f63b64843f4ed5b3fab068128"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "b0ff04549390c0a6acfe78a66a2d19e4c63859618d307176aa6cc6ef90cb0244"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "9adfee38d28c3177408509c59180f04dd2119142c60a5290d1eb610aa790a89d"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "8baf1bfdecc260609608da71553f160778ec739ed2f4af5f08fe00cef763dbd5"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "563688173fe94497be9f0f4da82cc6a4025076e2fbf6b502cd6a35d7605fe0e0"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "2d3bcb55f068277726ee36b795e57cc84cd2abc7003134f6792d836f6f6da680"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "1918f9a4634ffe38bddc620ac0efb423da608f3d78f7c9c008e7c84064553570"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "c6b45c8d97128a89a74488554cb561739e941ee50eab3202d622cfe50166e949"
+    },
+    {
+      "path": "results/b1_b2_b3/grid/b2_c/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "c8efec7a30034476a11ae75f4dd1e68975afcbdd83c3d42bed78d18709051d5d"
+    },
+    {
+      "path": "artifacts/grid_memory_bank_b1.pt",
+      "sha256": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/evaluation_config.json",
+      "sha256": "d97dc5c26b5ca1c4a74b995546d4a53ffa07a8c051b99fda7654114d0e2128bc"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/run_state.json",
+      "sha256": "17f15762043e87dffb4e79394dce18e8567e311249ec91f74968f156928ee8b5"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/provenance.json",
+      "sha256": "f1183d45826ed864d3b6a10a594dabdab53055e5dac9ef9af9b29ca3c5ad333f"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/evaluation_metrics.csv",
+      "sha256": "3d53be3de38753c079453b09c97d1b1e3698062760d5e1f902962033a3bcd414"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/image_predictions.csv",
+      "sha256": "7c538f6a6847f4b8edcb3b08abb49a1ceb6bd72d6b5edbaa06a46e8a81b6945f"
+    },
+    {
+      "path": "results/b1_b2_b3_evaluation/toothbrush/variant_aggregate.csv",
+      "sha256": "54a4b96ee261cdaaac42197b3625a11597441d216f4177aa8d1747fd114206fe"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/calibration_config.json",
+      "sha256": "aab5b90880c3170133782e2f7585f6640c06c287856d70bc10801d741f796637"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/provenance.json",
+      "sha256": "4a95b8fb935ab9b3f83709a6503bb0e86a47f0503dcaad53def97b6fd5b4a077"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/conformal_thresholds.csv",
+      "sha256": "8e0b270445b2238d2165117ee118f6e68d72c73a5937e375b69503e4c0f4d750"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/source_stats.pt",
+      "sha256": "45679f185ea5bcf6c9c864974b567ec6d3d642308f8d72ad6c5df9790b951d67"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "0afb2d1698efdf7399adf4f0bbb389913fd6367e3595b79634d49041f481f8cd"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "94d0b7382b6d0b54207b4230c4ec494ccafcab170949bfa4de69ae80e3daa224"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "629f607cfba7ef95b25a0d5d1cb4868f4d0b660fed71a32ebaf0cce65460112c"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "9b75680276bc87c921cdb26a72eb25c5bc5cf05ab6811fcaeb1f73e2810bc6cd"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "25f84d703aac325e92d291171863aff408786f975eea2cb66cf0464557bd6def"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "2400813875dbbdaa7e360f68eb86e4c475b73fef658d13aca3ebf160972c2a0c"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "9bc0302e00e27d306429d1de9cde0511afe7bd39556a059ce714d3aaa8a737e6"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "323915d3d2fe8b3f2fdeb1308287e88e18052209416146d7536ea1cca7d9e0cc"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "6f68c7d45e347a37703ffaf0de980647c868bc3591dde609b9676cdfeb45f3d2"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "c985c21bf771c281d83fa0e9a0633122fda7266b8b82243df520e5ae139e4def"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "f8be5de75ee6578bc452fefb3022a6a51278415ee0ce5b0fe5996ba22565bb68"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "9fe3db8883446654428f563a433bb8ed6a0f726078eb41368de36b97e0ed4892"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "8bdea467792948d2fbfb2e52b9a078618714bc2f2a663a8140a635c0249b60df"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "3cfd19a130086c3f8433860f9a78961b289879d9aab5eb09ce946ede9e8357e2"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "cac8a5714de98e9d8b48106331c1bfa9b47731832f22edd377922617bb7ea385"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "7539f28d505790ebc19b5a75cefb1492da9a9e04dd0367808e68266658e3659a"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "c4d9829e44f34be40480785c223397c1c0fb9a76f8c209fbd3eeaa7babf0c992"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "a317f7de9119980aef155d375683c3f940946302927140f8c08b4e3dc8ae983b"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "fcf96d8318fd088020beb149d4e1490e75d4f6750dfa721fbee1ac7b8ef09e12"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "0b2989809988894d41ddd45689a76598fda2aa12106c4243b3ed051b2a34ead4"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "3a282fad23727f8aae1dc58706a550935f0e7b145ebf794f32c735f382f51d64"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "3d0be35925d4687e31f15fb948622b197ef18a249782d679dc1cae500503526e"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "a5c895ef67ffb1b00c21be2d4898815583171b31ec51b44f4989168a3fa2a588"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "1871730b2d78efd12076c37eb4174e51b502a6ce6a009db983a7852cadf08a4e"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_a/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "eaab4ea0a3ed94c4700c7508e972496f8eb2aba6b090c9480f204c34f69b07cd"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_b/provenance.json",
+      "sha256": "0bea2c375187b10a30c7207ab5e8406d588b2a5517f8b6286268ccedc7f72123"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_b/conformal_thresholds.csv",
+      "sha256": "1b66b2b9505af8f105c86c1b57831aaa1741823104cccd8259b1b27f0df17432"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_b/alignment_stats/source_stats.pt",
+      "sha256": "45679f185ea5bcf6c9c864974b567ec6d3d642308f8d72ad6c5df9790b951d67"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/provenance.json",
+      "sha256": "ec7d94cc754e41d5efa0d77dd49c7f80fe0ed11dac95302d2879196fa94b6916"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/conformal_thresholds.csv",
+      "sha256": "7d65bd8c415a31ce7f93e3323f78731d56f8ae8855d148bcda4c9c4e64854c28"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/source_stats.pt",
+      "sha256": "8f52801e8bce9c822663fd948098e3460133ead7deea28c326da8e9268fedfa4"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_brightness_0p5.pt",
+      "sha256": "a7cffe6f70a00fec19de03621e64881884d72b47f188e129461860f6d247b3df"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_brightness_0p7.pt",
+      "sha256": "d0625bf21d11a9a7d032b9721fd499bdc1e0f5fe41293084f31dab1514d640f8"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_brightness_1.pt",
+      "sha256": "ed1805787376cd6817641edf76db1c52712640d0f1d991216661b3e2d54162d0"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_brightness_1p3.pt",
+      "sha256": "d3aeef8e66e783a4599a98b2699b4b3dfe37b56552f10899f971ed1628297418"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_brightness_1p5.pt",
+      "sha256": "5b1b0e3a68f5a9c72875f2dc05dcf0e840dc532bd1f6d4e85e958fc5878e95e5"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_contrast_0p5.pt",
+      "sha256": "f66d1957722d9cbbbe70ef4ffdb75fabfec0027fbd682abdf1a32cb40f54f75a"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_contrast_0p7.pt",
+      "sha256": "acbf22ce9debccad4ff58ec6b7f4790d744b7857dacb1916e89a42afb58e0b2a"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_contrast_1.pt",
+      "sha256": "70956c8e1389031d8708eb8c0172dd1c7b93b7c859783463ec8bf47657a70b57"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_contrast_1p3.pt",
+      "sha256": "c6b04c52cfbbde3b8ab339788c696b0e8a55409592884eb2bf3da967bfc715ea"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_contrast_1p5.pt",
+      "sha256": "24cbd44477eae44dde6a50d85ae60437f7637ead70286f65dfaff44375dcf1c3"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_gamma_0p5.pt",
+      "sha256": "87874fac90bbf7c28bce3dc6893ceb1de14c7eb3633cd43e2de11fc0f0333666"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_gamma_0p7.pt",
+      "sha256": "87c215e4e717e48c0a3d8823cdc99ed189c61048f8f6036ae6a90f209ffd5421"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_gamma_1.pt",
+      "sha256": "2396295d6b96bdb75d73efe34f30c7ca93422f7390a0781d13b030ee92208f81"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_gamma_1p5.pt",
+      "sha256": "7b924775c9dd31d5db1b82925d35c58e8471e692a7081dd16a0ac22d10d8f80d"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_gamma_2.pt",
+      "sha256": "d778c2b80bdedd77e928289dad71b073e5fb327e987636dd930b300c66676bfd"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_color_temperature_m0p3.pt",
+      "sha256": "6ef5550d2d244a803860f04a1ecbc3300c5ae6e5432d8aacb92113fbdad000c1"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_color_temperature_m0p15.pt",
+      "sha256": "cb2dc098c886f409248dac41636acb8937586bba7872c7c7da35a58bd348edd7"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_color_temperature_0.pt",
+      "sha256": "a1c46620d9f0c0056bc16cd6a60395248518ff7d5c31678aa18318f26b57ce88"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_color_temperature_0p15.pt",
+      "sha256": "011501de332f371d37d2ae7e1d4100b616ae6bc4a49ab6fb0fc108fa58accb8c"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_color_temperature_0p3.pt",
+      "sha256": "8ab14c99384d36e51e6bef9644279edb69729cec531f07ba6041a207c103774b"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_directional_shading_0.pt",
+      "sha256": "f46d2fd9b118b7b0db64ec3270d2081221992746d3e8f5a2db1767ac04777e64"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_directional_shading_0p2.pt",
+      "sha256": "6ba531b33ca0e3349b0773d187b64c3784ea84f1f3c8e95add0e0028e7e82d53"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_directional_shading_0p4.pt",
+      "sha256": "4b29e92c6690a440ec3f8d32d851aee047dd34564a156570b2239e0e97254ad5"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_directional_shading_0p6.pt",
+      "sha256": "4c1f80a16b00d5b095d2af4acd0aa0b29207e179045f13655059ea0c14906c43"
+    },
+    {
+      "path": "results/b1_b2_b3/toothbrush/b2_c/alignment_stats/target_b2_directional_shading_0p8.pt",
+      "sha256": "9053795efae0ce50b18681b7ee5f7d4116a4f4aef05faeee28031575370d8333"
+    },
+    {
+      "path": "artifacts/toothbrush_memory_bank_b1.pt",
+      "sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0"
+    }
+  ],
+  "calibration_target_b3_image_counts": {
+    "bottle": 50,
+    "grid": 50,
+    "toothbrush": 19
+  },
+  "test_image_counts": {
+    "bottle": 83,
+    "grid": 78,
+    "toothbrush": 42
+  },
+  "all_categories_validated": true,
+  "test_used_for_calibration_or_selection": false
+}

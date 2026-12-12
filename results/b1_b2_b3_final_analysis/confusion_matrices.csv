@@ -1,0 +1,10 @@
+category,variant,tn,fp,fn,tp,condition_image_decisions,n_test_images_unique,n_conditions,aggregation_note,target_b3_calibration_images,test_images_unique
+bottle,b2_a,486,14,0,1575,2075,83,25,"sum over conditions; test images are repeated, rows are not independent",50,83
+bottle,b2_b,490,10,0,1575,2075,83,25,"sum over conditions; test images are repeated, rows are not independent",50,83
+bottle,b2_c,477,23,0,1575,2075,83,25,"sum over conditions; test images are repeated, rows are not independent",50,83
+grid,b2_a,500,25,570,855,1950,78,25,"sum over conditions; test images are repeated, rows are not independent",50,78
+grid,b2_b,525,0,1103,322,1950,78,25,"sum over conditions; test images are repeated, rows are not independent",50,78
+grid,b2_c,516,9,1364,61,1950,78,25,"sum over conditions; test images are repeated, rows are not independent",50,78
+toothbrush,b2_a,229,71,56,694,1050,42,25,"sum over conditions; test images are repeated, rows are not independent",19,42
+toothbrush,b2_b,250,50,97,653,1050,42,25,"sum over conditions; test images are repeated, rows are not independent",19,42
+toothbrush,b2_c,299,1,261,489,1050,42,25,"sum over conditions; test images are repeated, rows are not independent",19,42

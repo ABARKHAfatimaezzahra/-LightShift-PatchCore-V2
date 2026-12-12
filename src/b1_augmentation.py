@@ -17,7 +17,7 @@ from src.lighting_shift import TRANSFORMATIONS
 from src.preprocessing import load_image
 
 
-# Les dix options modérées retenues pour le premier protocole B1 Bottle.
+# Les dix options modérées retenues pour le protocole B1.
 # Chaque option est représentée par le nom du dictionnaire TRANSFORMATIONS
 # et le facteur transmis à sa fonction.
 B1_AUGMENTATION_OPTIONS: tuple[tuple[str, float], ...] = (

@@ -48,7 +48,7 @@ SPLITS = ("reference", "validation", "calibration_source", "target_b2", "target_
 
 
 def verified_splits(category, splits_path=None):
-    """Load and prove the category's train partitions are disjoint and complete."""
+    """Validate train partitions without accessing the test directory."""
     category = str(category).lower()
     if category not in CATEGORIES:
         raise ValueError(f"Catégorie inconnue : {category}")
@@ -70,10 +70,6 @@ def verified_splits(category, splits_path=None):
         raise ValueError("Les partitions ne couvrent pas exactement train/good.")
     if not all(path.is_file() for values in groups.values() for path in values):
         raise FileNotFoundError("Au moins un chemin du CSV de partitions est absent.")
-
-    test_paths = {path.resolve() for path in (DATA_DIR / category / "test").rglob("*.png")}
-    if partition_paths & test_paths:
-        raise ValueError("Fuite détectée entre les partitions train et le test final.")
 
     return groups
 
