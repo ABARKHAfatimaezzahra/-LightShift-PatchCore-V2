@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "project": "LightShift-PatchCore V2 — B3 Extended Scientific Validation",
+  "generated_utc": "2026-12-12T11:51:59.545925+00:00",
+  "root_directory": "results/b3_extended",
+  "primary_alpha": 0.05,
+  "historical_integrity_verified": true,
+  "protected_files_verified_count": 848,
+  "global_summary_files": [
+    "results/b3_extended/global_summary/study_status_overview.csv",
+    "results/b3_extended/global_summary/executive_key_findings.json",
+    "results/b3_extended/global_summary/protected_artifacts_integrity_sha256.json"
+  ],
+  "studies": {
+    "sample_size": {
+      "title": "QR4 — Influence de la taille de calibration n",
+      "status": "completed",
+      "data_provenance": "reused_historical_target_b3_calibration_scores_and_paired_test_scores",
+      "directory": "results/b3_extended/sample_size",
+      "config_file": "results/b3_extended/sample_size/config.json",
+      "elapsed_seconds": 17.84,
+      "seeds": [
+        42,
+        101,
+        202,
+        303,
+        404,
+        505,
+        606,
+        707,
+        808,
+        909
+      ],
+      "limitations": [
+        "Toothbrush est plafonné à n = 19 (taille maximale disponible dans target_b3) ; l'agrégation globale pour n >= 20 ne couvre que Bottle et Grid.",
+        "Le coût de calibration est estimé linéairement à partir des durées de scoring CPU mesurées sur target_b3 complet ; le temps de fit B2 n'est pas isolé dans l'historique.",
+        "Les scores B2-A et B2-C conservent des statistiques target_b2 fixes (n_B2 = 20/20/5) pendant que seul n_B3 varie."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/sample_size/baseline_reference_by_condition.csv",
+          "results/b3_extended/sample_size/baseline_reference_summary.csv",
+          "results/b3_extended/sample_size/sample_size_aggregated_by_category.csv",
+          "results/b3_extended/sample_size/sample_size_aggregated_global.csv",
+          "results/b3_extended/sample_size/sample_size_by_seed.csv",
+          "results/b3_extended/sample_size/sample_size_detailed.csv"
+        ],
+        "json": [
+          "results/b3_extended/sample_size/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/sample_size/figures/b2_b3_budget_comparison.png",
+          "results/b3_extended/sample_size/figures/calibration_cost_vs_sample_size.png",
+          "results/b3_extended/sample_size/figures/f1_score_vs_sample_size.png",
+          "results/b3_extended/sample_size/figures/fpr_vs_sample_size.png",
+          "results/b3_extended/sample_size/figures/recall_vs_sample_size.png",
+          "results/b3_extended/sample_size/figures/threshold_vs_sample_size.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "sample_size_detailed.csv",
+        "seed_level_csv": "sample_size_by_seed.csv",
+        "aggregated_by_category_csv": "sample_size_aggregated_by_category.csv",
+        "aggregated_global_csv": "sample_size_aggregated_global.csv",
+        "baseline_reference_csv": "baseline_reference_summary.csv",
+        "figures": [
+          "figures/fpr_vs_sample_size.png",
+          "figures/recall_vs_sample_size.png",
+          "figures/f1_score_vs_sample_size.png",
+          "figures/threshold_vs_sample_size.png",
+          "figures/calibration_cost_vs_sample_size.png",
+          "figures/b2_b3_budget_comparison.png"
+        ]
+      }
+    },
+    "beta_analysis": {
+      "title": "Analyse statistique théorique par loi Beta(n+1-k, k)",
+      "status": "completed",
+      "data_provenance": "exact_analytical_mathematical_derivation",
+      "directory": "results/b3_extended/beta_analysis",
+      "config_file": "results/b3_extended/beta_analysis/config.json",
+      "elapsed_seconds": 9.662,
+      "seeds": [],
+      "limitations": [
+        "Exact Beta distribution requires exchangeability and continuity; real MVTec AD lighting shifts or train/test normal mismatch can violate exchangeability.",
+        "Does not account for repeated evaluations of the same physical test images across 25 photometric conditions."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/beta_analysis/beta_binomial_finite_test_summary.csv",
+          "results/b3_extended/beta_analysis/beta_detailed_grid.csv",
+          "results/b3_extended/beta_analysis/beta_summary_alpha005.csv",
+          "results/b3_extended/beta_analysis/min_sample_size_by_alpha.csv"
+        ],
+        "json": [
+          "results/b3_extended/beta_analysis/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/beta_analysis/figures/beta_cdf_curves.png",
+          "results/b3_extended/beta_analysis/figures/beta_pdf_curves.png",
+          "results/b3_extended/beta_analysis/figures/conditional_fpr_intervals.png",
+          "results/b3_extended/beta_analysis/figures/prob_exceed_alpha_vs_n.png",
+          "results/b3_extended/beta_analysis/figures/uncertainty_vs_n.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "beta_detailed_grid.csv",
+        "aggregated_csv": "beta_summary_alpha005.csv",
+        "finite_test_csv": "beta_binomial_finite_test_summary.csv",
+        "min_sample_size_csv": "min_sample_size_by_alpha.csv",
+        "figures": [
+          "figures/beta_pdf_curves.png",
+          "figures/beta_cdf_curves.png",
+          "figures/uncertainty_vs_n.png",
+          "figures/prob_exceed_alpha_vs_n.png",
+          "figures/conditional_fpr_intervals.png"
+        ]
+      }
+    },
+    "monte_carlo": {
+      "title": "Simulations Monte-Carlo de validation conforme",
+      "status": "completed",
+      "data_provenance": "synthetic_monte_carlo_simulation",
+      "directory": "results/b3_extended/monte_carlo",
+      "config_file": "results/b3_extended/monte_carlo/config.json",
+      "elapsed_seconds": 10.35,
+      "seeds": [
+        20261212,
+        20261213,
+        20261214,
+        20261215,
+        20261216,
+        20261217,
+        20261218,
+        20261219,
+        20261220,
+        20261221,
+        20261222,
+        20261223,
+        20261224,
+        20261225,
+        20261226,
+        20261227,
+        20261228,
+        20261229,
+        20261230
+      ],
+      "limitations": [
+        "Simulations i.i.d. idéalisées destinées à vérifier la théorie conforme ; les images industrielles peuvent présenter des dérives résiduelles ou des structures de dépendance."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/monte_carlo/monte_carlo_detailed.csv",
+          "results/b3_extended/monte_carlo/monte_carlo_summary_alpha005.csv"
+        ],
+        "json": [
+          "results/b3_extended/monte_carlo/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/monte_carlo/figures/mc_conditional_fpr_vs_beta.png",
+          "results/b3_extended/monte_carlo/figures/mc_finite_test_variability.png",
+          "results/b3_extended/monte_carlo/figures/mc_marginal_fpr_vs_bound.png",
+          "results/b3_extended/monte_carlo/figures/mc_qq_beta_validation.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "monte_carlo_detailed.csv",
+        "aggregated_csv": "monte_carlo_summary_alpha005.csv",
+        "figures": [
+          "figures/mc_conditional_fpr_vs_beta.png",
+          "figures/mc_marginal_fpr_vs_bound.png",
+          "figures/mc_finite_test_variability.png",
+          "figures/mc_qq_beta_validation.png"
+        ]
+      }
+    },
+    "alpha_sensitivity": {
+      "title": "Analyse exploratoire de sensibilité à alpha",
+      "status": "completed",
+      "data_provenance": "reused_historical_target_b3_calibration_scores_and_paired_test_scores",
+      "directory": "results/b3_extended/alpha_sensitivity",
+      "config_file": "results/b3_extended/alpha_sensitivity/config.json",
+      "elapsed_seconds": 14.414,
+      "seeds": [],
+      "limitations": [
+        "Analyse strictement exploratoire menée sur les scores du test historique ; α = 0,05 demeure l'unique configuration principale pré-enregistrée.",
+        "Aucune sélection d'hyperparamètre n'est autorisée à partir de ces courbes."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/alpha_sensitivity/alpha_sensitivity_by_category.csv",
+          "results/b3_extended/alpha_sensitivity/alpha_sensitivity_detailed.csv",
+          "results/b3_extended/alpha_sensitivity/alpha_sensitivity_global.csv"
+        ],
+        "json": [
+          "results/b3_extended/alpha_sensitivity/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/alpha_sensitivity/figures/alpha_vs_f1.png",
+          "results/b3_extended/alpha_sensitivity/figures/alpha_vs_fpr.png",
+          "results/b3_extended/alpha_sensitivity/figures/alpha_vs_recall.png",
+          "results/b3_extended/alpha_sensitivity/figures/alpha_vs_threshold.png",
+          "results/b3_extended/alpha_sensitivity/figures/fpr_vs_recall.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "alpha_sensitivity_detailed.csv",
+        "aggregated_by_category_csv": "alpha_sensitivity_by_category.csv",
+        "aggregated_global_csv": "alpha_sensitivity_global.csv",
+        "figures": [
+          "figures/alpha_vs_fpr.png",
+          "figures/alpha_vs_recall.png",
+          "figures/alpha_vs_f1.png",
+          "figures/alpha_vs_threshold.png",
+          "figures/fpr_vs_recall.png"
+        ]
+      }
+    },
+    "toothbrush_analysis": {
+      "title": "Analyse diagnostique approfondie de Toothbrush",
+      "status": "completed",
+      "data_provenance": "reused_historical_calibration_and_test_scores_no_threshold_modified",
+      "directory": "results/b3_extended/toothbrush_analysis",
+      "config_file": "results/b3_extended/toothbrush_analysis/config.json",
+      "elapsed_seconds": 19.402,
+      "seeds": [],
+      "limitations": [
+        "Analyse diagnostique sur données existantes ; ne modifie aucun seuil et ne prétend pas expliquer de façon causale la capture physique du dataset MVTec AD."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/toothbrush_analysis/category_partition_and_theory_comparison.csv",
+          "results/b3_extended/toothbrush_analysis/category_summary_comparison.csv",
+          "results/b3_extended/toothbrush_analysis/condition_diagnostics_all_categories.csv",
+          "results/b3_extended/toothbrush_analysis/toothbrush_anomaly_image_fn_profile.csv",
+          "results/b3_extended/toothbrush_analysis/toothbrush_by_family.csv",
+          "results/b3_extended/toothbrush_analysis/toothbrush_by_severity.csv",
+          "results/b3_extended/toothbrush_analysis/toothbrush_condition_diagnostics.csv",
+          "results/b3_extended/toothbrush_analysis/toothbrush_normal_image_fp_profile.csv"
+        ],
+        "json": [
+          "results/b3_extended/toothbrush_analysis/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/toothbrush_analysis/figures/category_comparison_diagnostic.png",
+          "results/b3_extended/toothbrush_analysis/figures/fpr_by_severity_and_family_toothbrush.png",
+          "results/b3_extended/toothbrush_analysis/figures/score_boxplots_comparison.png",
+          "results/b3_extended/toothbrush_analysis/figures/score_ecdf_comparison.png",
+          "results/b3_extended/toothbrush_analysis/figures/score_histograms_toothbrush.png",
+          "results/b3_extended/toothbrush_analysis/figures/thresholds_by_condition_toothbrush.png"
+        ]
+      },
+      "key_outputs": {
+        "partition_theory_csv": "category_partition_and_theory_comparison.csv",
+        "detailed_csv": "condition_diagnostics_all_categories.csv",
+        "toothbrush_conditions_csv": "toothbrush_condition_diagnostics.csv",
+        "aggregated_csv": "category_summary_comparison.csv",
+        "toothbrush_fp_profile_csv": "toothbrush_normal_image_fp_profile.csv",
+        "toothbrush_fn_profile_csv": "toothbrush_anomaly_image_fn_profile.csv",
+        "toothbrush_by_family_csv": "toothbrush_by_family.csv",
+        "toothbrush_by_severity_csv": "toothbrush_by_severity.csv",
+        "figures": [
+          "figures/score_histograms_toothbrush.png",
+          "figures/score_boxplots_comparison.png",
+          "figures/score_ecdf_comparison.png",
+          "figures/thresholds_by_condition_toothbrush.png",
+          "figures/fpr_by_severity_and_family_toothbrush.png",
+          "figures/category_comparison_diagnostic.png"
+        ]
+      }
+    },
+    "bootstrap": {
+      "title": "Validation statistique par bootstrap apparié en grappes",
+      "status": "completed",
+      "data_provenance": "reused_historical_8_method_paired_test_predictions",
+      "directory": "results/b3_extended/bootstrap",
+      "config_file": "results/b3_extended/bootstrap/config.json",
+      "elapsed_seconds": 15.927,
+      "seeds": [],
+      "limitations": [
+        "Effectifs de grappes normales modestes (Bottle=20, Grid=21, Toothbrush=12) : les intervalles percentiles sur petits échantillons peuvent sous-estimer légèrement la couverture nominale.",
+        "Seuils et statistiques B2 fixés (conditionnels à la calibration historique) ; incertitude conjointe calibration+test non couverte par un seul bootstrap test.",
+        "Multiplicité des comparaisons (4 paires × 3 catégories × 4 métriques) : ne pas conclure à une supériorité statistique universelle sans prudence."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/bootstrap/bootstrap_method_cis.csv",
+          "results/b3_extended/bootstrap/bootstrap_paired_differences.csv",
+          "results/b3_extended/bootstrap/bootstrap_primary_pairs_perturbed_summary.csv"
+        ],
+        "json": [
+          "results/b3_extended/bootstrap/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/bootstrap/figures/bootstrap_ci_metrics_global.png",
+          "results/b3_extended/bootstrap/figures/bootstrap_distributions_density.png",
+          "results/b3_extended/bootstrap/figures/bootstrap_paired_differences_by_category.png",
+          "results/b3_extended/bootstrap/figures/bootstrap_paired_differences_global.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "bootstrap_method_cis.csv",
+        "paired_differences_csv": "bootstrap_paired_differences.csv",
+        "aggregated_csv": "bootstrap_primary_pairs_perturbed_summary.csv",
+        "figures": [
+          "figures/bootstrap_ci_metrics_global.png",
+          "figures/bootstrap_paired_differences_global.png",
+          "figures/bootstrap_paired_differences_by_category.png",
+          "figures/bootstrap_distributions_density.png"
+        ]
+      }
+    },
+    "contamination": {
+      "title": "Robustesse face à la contamination (simulation statistique)",
+      "status": "completed_statistical_simulation",
+      "data_provenance": "statistical_simulation_no_independent_anomaly_split",
+      "directory": "results/b3_extended/contamination",
+      "config_file": "results/b3_extended/contamination/config.json",
+      "elapsed_seconds": 5.85,
+      "seeds": [
+        20261214,
+        20261215,
+        20261216,
+        20261217,
+        20261218,
+        20261219,
+        20261220,
+        20261221,
+        20261222,
+        20261223,
+        20261224,
+        20261225,
+        20261226,
+        20261227,
+        20261228,
+        20261229,
+        20261230,
+        20261231,
+        20261232,
+        20261233,
+        20261234,
+        20261235,
+        20261236,
+        20261237,
+        20261238,
+        20261239,
+        20261240,
+        20261241,
+        20261242,
+        20261243,
+        20261244,
+        20261245,
+        20261246,
+        20261247,
+        20261248,
+        20261249,
+        20261250,
+        20261251,
+        20261252,
+        20261253,
+        20261254,
+        20261255,
+        20261256,
+        20261257,
+        20261258,
+        20261259,
+        20261260,
+        20261261
+      ],
+      "limitations": [
+        "Simulation gaussienne paramétrique synthétique ; ne remplace pas une validation industrielle réelle avec anomalies de calibration indépendantes.",
+        "Pour n=19 et n=50, les taux nominaux de 5 % correspondent aux entiers exacts 1/19 (5,26 %) et 2/50 (4,00 %), documentés explicitement."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/contamination/contamination_simulation_detailed.csv",
+          "results/b3_extended/contamination/contamination_simulation_strong_regime_summary.csv"
+        ],
+        "json": [
+          "results/b3_extended/contamination/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/contamination/figures/contamination_fn_introduced.png",
+          "results/b3_extended/contamination/figures/contamination_recall_and_f1.png",
+          "results/b3_extended/contamination/figures/contamination_threshold_and_fpr.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "contamination_simulation_detailed.csv",
+        "aggregated_csv": "contamination_simulation_strong_regime_summary.csv",
+        "figures": [
+          "figures/contamination_threshold_and_fpr.png",
+          "figures/contamination_recall_and_f1.png",
+          "figures/contamination_fn_introduced.png"
+        ]
+      }
+    },
+    "post_calibration_drift": {
+      "title": "Dérive photométrique après calibration (matrices 25×25)",
+      "status": "completed",
+      "data_provenance": "reused_historical_target_b3_calibration_thresholds_and_paired_test_scores",
+      "directory": "results/b3_extended/post_calibration_drift",
+      "config_file": "results/b3_extended/post_calibration_drift/config.json",
+      "elapsed_seconds": 15.396,
+      "seeds": [],
+      "limitations": [
+        "Les 25 conditions d'évaluation répètent les mêmes images test originales par catégorie.",
+        "Pour B2-A+B3 et B2-C+B3, les statistiques B2 restent appariées à C_eval afin de réutiliser les scores existants sans recalcul CNN coûteux."
+      ],
+      "files": {
+        "csv": [
+          "results/b3_extended/post_calibration_drift/post_calibration_drift_matrix_detailed.csv",
+          "results/b3_extended/post_calibration_drift/post_calibration_drift_summary_by_category.csv",
+          "results/b3_extended/post_calibration_drift/post_calibration_drift_summary_global.csv",
+          "results/b3_extended/post_calibration_drift/post_calibration_worst_drift_cases.csv"
+        ],
+        "json": [
+          "results/b3_extended/post_calibration_drift/config.json"
+        ],
+        "figures": [
+          "results/b3_extended/post_calibration_drift/figures/drift_matched_vs_mismatched_summary.png",
+          "results/b3_extended/post_calibration_drift/figures/drift_matrix_fpr_comparison_methods.png",
+          "results/b3_extended/post_calibration_drift/figures/drift_matrix_fpr_vanilla_b3.png",
+          "results/b3_extended/post_calibration_drift/figures/drift_matrix_recall_vanilla_b3.png",
+          "results/b3_extended/post_calibration_drift/figures/drift_score_shift_vs_fpr.png"
+        ]
+      },
+      "key_outputs": {
+        "detailed_csv": "post_calibration_drift_matrix_detailed.csv",
+        "aggregated_by_category_csv": "post_calibration_drift_summary_by_category.csv",
+        "aggregated_global_csv": "post_calibration_drift_summary_global.csv",
+        "worst_cases_csv": "post_calibration_worst_drift_cases.csv",
+        "figures": [
+          "figures/drift_matrix_fpr_vanilla_b3.png",
+          "figures/drift_matrix_recall_vanilla_b3.png",
+          "figures/drift_matrix_fpr_comparison_methods.png",
+          "figures/drift_matched_vs_mismatched_summary.png",
+          "figures/drift_score_shift_vs_fpr.png"
+        ]
+      }
+    }
+  }
+}

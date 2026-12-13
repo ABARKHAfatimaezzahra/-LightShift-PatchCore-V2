@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "category": "toothbrush",
+  "split": "calibration_source",
+  "num_calibration_images": 5,
+  "alpha": 0.05,
+  "quantile": 0.95,
+  "seed": 42,
+  "scoring": "max_nearest_neighbor_distance",
+  "decision_rule": "anomaly_score > threshold",
+  "source_stats_mode": "original_reference",
+  "splits_csv_path": "artifacts/toothbrush_splits.csv",
+  "splits_csv_sha256": "fd3f19562adb2c9dd9e42ddb9d1cb51e51c81921531964b3c18e6439a5f286b0",
+  "memory_bank_path": "artifacts/toothbrush_memory_bank_b1.pt",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "memory_bank_shape": [
+    2038,
+    384
+  ],
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "b8080d20ad4d1e3e247325bbb4970ea4ace9aa73cf655a5a062c497c2f9c8732",
+    "b2_c_source_stats_sha256": "a731f9396e94eb953d645d46e064555973f7be6fdca7589773296a8d6c9f8d12",
+    "target_b2_a_sha256": "43d09977940a198b6d23340a791e95b144bdc748d18f1c6484678f69e22ffa1a",
+    "target_b2_c_sha256": "a3ce6ff97692844c7df9bcdc9ffa6aba3b7d6c05b11100dc0d2c272f12cc82c6"
+  },
+  "scores_csv_sha256": "eb25e0643884aacfd1aebe24af0f232911ad35e42628e2864208d2d864792d46",
+  "b1_source_threshold": 1.7427770376205445,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.7427770376205445,
+    "b1_b2_a": 1.7301612377166748,
+    "b1_b2_b": 1.8210613250732421,
+    "b1_b2_c": 2.306436824798584
+  },
+  "calibration_image_paths": [
+    "data/mvtec_ad/toothbrush/train/good/028.png",
+    "data/mvtec_ad/toothbrush/train/good/039.png",
+    "data/mvtec_ad/toothbrush/train/good/026.png",
+    "data/mvtec_ad/toothbrush/train/good/048.png",
+    "data/mvtec_ad/toothbrush/train/good/012.png"
+  ],
+  "small_sample_limitation_note": "Source threshold estimated as empirical 0.95 quantile on n=5 clean calibration_source images for toothbrush; finite-sample quantile variance is particularly high on Toothbrush (n=5).",
+  "test_data_opened": false
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "phase": "b1_shared_conformal_calibration",
+  "category": "bottle",
+  "alpha": 0.05,
+  "seed": 42,
+  "source_stats_mode": "original_reference",
+  "scoring_variants": [
+    "b1",
+    "b1_b2_a",
+    "b1_b2_b",
+    "b1_b2_c"
+  ],
+  "n_conditions": 25,
+  "n_target_b3": 50,
+  "conformal_rank": 49,
+  "n_calibration_source": 20,
+  "n_target_b2": 20,
+  "n_reference": 99,
+  "memory_bank_path": "artifacts/bottle_memory_bank_b1.pt",
+  "memory_bank_sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+  "memory_bank_shape": [
+    7761,
+    384
+  ],
+  "b1_source_threshold": 1.385233348608017,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.385233348608017,
+    "b1_b2_a": 1.3762869000434876,
+    "b1_b2_b": 1.3104570031166078,
+    "b1_b2_c": 1.389754730463028
+  },
+  "test_data_opened": false,
+  "decision_rule": "anomaly_score > threshold",
+  "conformal_formula": "k = ceil((n + 1) * (1 - alpha)); kth ascending score; +inf if k > n",
+  "conformal_guarantee_note": "Marginal guarantee under exchangeability; conditional and finite-sample test FPR follow Beta(n+1-k, k) and Beta-Binomial(m, n+1-k, k) variability.",
+  "fresh_conditions_computed": 0,
+  "reused_checkpoint_conditions": 25
+}

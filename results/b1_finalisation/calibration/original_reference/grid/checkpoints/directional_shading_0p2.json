@@ -1,0 +1,56 @@
+{
+  "category": "grid",
+  "transformation": "Directional Shading",
+  "factor": 0.2,
+  "condition_slug": "directional_shading_0p2",
+  "neutral": false,
+  "alpha": 0.05,
+  "seed": 42,
+  "n": 50,
+  "rank_ascending_1based": 49,
+  "source_stats_mode": "original_reference",
+  "memory_bank_sha256": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a",
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "d4aac5b75351990de2d52161cafb3377c3b9a3499e99067aac506d073ec1d146",
+    "b2_c_source_stats_sha256": "a0ea380e16f420d6b1ff491663ec31faa4d64274f491c40eca28655a8e03d2c8",
+    "target_b2_a_sha256": "323e9921396326e036e341fcca7dc662c23b8b2e8729229625126247fa37e618",
+    "target_b2_c_sha256": "e74dd038834fbcd3b4523b3593321d6248f8293914c823d7a15d9714f86fdc5d"
+  },
+  "elapsed_seconds": 29.9452,
+  "thresholds": {
+    "b1": {
+      "method": "B1+B3",
+      "threshold": 1.8602967262268066,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 49,
+      "n": 50,
+      "calibration_scores_strictly_above_threshold": 1
+    },
+    "b1_b2_a": {
+      "method": "B1+B2-A+B3",
+      "threshold": 1.9438798427581787,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 49,
+      "n": 50,
+      "calibration_scores_strictly_above_threshold": 1
+    },
+    "b1_b2_b": {
+      "method": "B1+B2-B+B3",
+      "threshold": 2.617644786834717,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 49,
+      "n": 50,
+      "calibration_scores_strictly_above_threshold": 1
+    },
+    "b1_b2_c": {
+      "method": "B1+B2-C+B3",
+      "threshold": 3.152299404144287,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 49,
+      "n": 50,
+      "calibration_scores_strictly_above_threshold": 1
+    }
+  }
+}

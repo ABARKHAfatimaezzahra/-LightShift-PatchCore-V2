@@ -1,0 +1,1251 @@
+category,variant,method,transformation,factor,alpha,n,rank,seed,image,path,score,elapsed_seconds
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.9347140789031982,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.810002565383911,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.055462121963501,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.6533076763153076,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.923505425453186,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.8660842180252075,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7933634519577026,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6133508682250977,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.527012348175049,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3150477409362793,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.2252705097198486,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.508558988571167,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.072916030883789,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.7164573669433594,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.8691505193710327,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4500751495361328,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,2.895602226257324,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.5735020637512207,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8346147537231445,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.033817768096924,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7439135313034058,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.869502305984497,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7269060611724854,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.48762047290802,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.017481565475464,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.5801092386245728,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7631068229675293,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4258091449737549,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,2.7792680263519287,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5534745454788208,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9218393564224243,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.9374220371246338,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5835121870040894,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4851008653640747,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.4575400352478027,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6632450819015503,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7495176792144775,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0569796562194824,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.7395082712173462,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9088603258132935,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.416640043258667,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.441171169281006,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.6422585248947144,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.9794948101043701,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7275317907333374,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.63111412525177,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.5278165340423584,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.2257437705993652,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.7119990587234497,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.809444546699524,20.51187390019186
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8229644298553467,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.991607427597046,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.0338921546936035,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.5391802787780762,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9468611478805542,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.8416672945022583,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7800086736679077,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5665651559829712,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.573878288269043,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.2867307662963867,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.335463047027588,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.50877046585083,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.018284559249878,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5849374532699585,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.790703535079956,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4487402439117432,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.1218066215515137,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.753462553024292,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8072775602340698,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.065260887145996,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7572083473205566,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7959469556808472,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.6749523878097534,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4455987215042114,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.93950617313385,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.594705581665039,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7458324432373047,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.451606035232544,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,2.9344654083251953,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.497846245765686,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9045467376708984,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.8576023578643799,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5127776861190796,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4633543491363525,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.522814989089966,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6344854831695557,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.690950632095337,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0879461765289307,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.8221333026885986,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.8593488931655884,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3634217977523804,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.3443660736083984,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5775007009506226,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.020731210708618,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7260887622833252,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5808695554733276,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.5188653469085693,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.257188558578491,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.6049169301986694,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.8706194162368774,21.176238700048998
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8748661279678345,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.223369598388672,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1332242488861084,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4470832347869873,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.920111894607544,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9569129943847656,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8561540842056274,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5953112840652466,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.50107741355896,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.4229824542999268,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.4169397354125977,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.577849268913269,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.005528211593628,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.563043236732483,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6645519733428955,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4821882247924805,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5652501583099365,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8707633018493652,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8041220903396606,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9260988235473633,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.787007451057434,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7067993879318237,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.735666036605835,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4388688802719116,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9298350811004639,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6531745195388794,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7356683015823364,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.471318006515503,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.253981590270996,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4974881410598755,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9231853485107422,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7943781614303589,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.4805842638015747,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4668325185775757,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.553941488265991,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6679571866989136,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6297228336334229,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0377111434936523,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9493523836135864,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9236335754394531,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3505356311798096,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.330691337585449,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5071600675582886,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0858802795410156,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7392122745513916,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.576738715171814,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.467362880706787,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3141517639160156,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.691023826599121,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9985898733139038,21.01561880018562
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.9388573169708252,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.379523754119873,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1746795177459717,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4815561771392822,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.8664743900299072,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.3087310791015625,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.154917001724243,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.662424087524414,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.6665470600128174,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3788318634033203,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.31795597076416,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.7104945182800293,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.191427230834961,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5824512243270874,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7255321741104126,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5193005800247192,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.73618483543396,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,3.192674160003662,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,2.0585033893585205,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.063857316970825,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7915027141571045,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.9687914848327637,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.8571553230285645,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.5265765190124512,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.1170156002044678,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.757212519645691,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.8725049495697021,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5501357316970825,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.613731861114502,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5211515426635742,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.166550397872925,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,2.0211620330810547,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.629241704940796,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5433013439178467,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.927457094192505,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.7104246616363525,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7302085161209106,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.2111141681671143,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.297433853149414,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,2.0242302417755127,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.4006502628326416,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.8038835525512695,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.6226532459259033,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.983180284500122,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.847579836845398,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6548025608062744,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4634302854537964,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.4739890098571777,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.8902101516723633,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.1058802604675293,21.99877639999613
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.9782185554504395,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.3920183181762695,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,1.955808162689209,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.658661127090454,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.7739289999008179,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.9229018688201904,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.2687249183654785,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6238211393356323,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.269256830215454,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3265247344970703,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.173914670944214,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.6180624961853027,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.0905120372772217,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5856091976165771,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7529783248901367,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5339760780334473,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.471783399581909,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.6956870555877686,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.7845221757888794,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.134533166885376,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7299871444702148,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.820121169090271,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.8788108825683594,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.6600372791290283,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.204385280609131,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.7919188737869263,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.999991536140442,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.7659990787506104,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.77333664894104,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5626397132873535,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.6885976791381836,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,2.1055915355682373,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5349339246749878,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5308403968811035,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,3.1133577823638916,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.812433123588562,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.8386329412460327,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.524266242980957,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.8755813837051392,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,2.224897861480713,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.4009147882461548,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.6363465785980225,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.774886131286621,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.8755569458007812,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.8592243194580078,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.7115134000778198,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.703220248222351,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.580327272415161,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.650226354598999,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.3470630645751953,21.65873230015859
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.911694884300232,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.6554691791534424,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.2361793518066406,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.5785810947418213,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9877028465270996,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.85673987865448,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7352731227874756,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5856424570083618,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.46040415763855,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3942906856536865,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.313971757888794,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5144251585006714,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.8673319816589355,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.6556216478347778,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7845464944839478,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4930212497711182,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,2.8220865726470947,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.4503276348114014,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.865548849105835,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.145169496536255,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.6557945013046265,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.8387491703033447,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7426608800888062,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4460973739624023,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9519875049591064,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.586515188217163,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.9682230949401855,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4798856973648071,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,2.644223928451538,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.598567008972168,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.7744715213775635,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.891370177268982,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.7419204711914062,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.521620512008667,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.3493740558624268,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.7048147916793823,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7718849182128906,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,1.955269455909729,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.6707793474197388,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9918423891067505,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3840854167938232,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.209813356399536,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5430389642715454,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.9403204917907715,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7467234134674072,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5668938159942627,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.5354279279708862,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,1.9907418489456177,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.6199182271957397,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.8330016136169434,20.24234479991719
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.854282021522522,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.910123586654663,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.0588901042938232,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.513670563697815,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9321794509887695,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9110445976257324,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7232060432434082,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.533984661102295,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.503859043121338,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.27825665473938,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.3730015754699707,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5031086206436157,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.8729702234268188,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5972050428390503,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7546062469482422,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4719280004501343,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.125544786453247,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.5613222122192383,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.7968308925628662,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.0308749675750732,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7261167764663696,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7615008354187012,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7150852680206299,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4258999824523926,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.89817476272583,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6246639490127563,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.8136595487594604,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.489333987236023,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,2.8692314624786377,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5425008535385132,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.7943830490112305,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.8322370052337646,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5808049440383911,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.469785451889038,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.3808436393737793,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.671979546546936,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6901746988296509,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,1.9972747564315796,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.7043938636779785,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9289618730545044,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3597215414047241,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.186645030975342,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5035834312438965,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.060061454772949,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7454835176467896,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5551388263702393,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4517782926559448,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.1137893199920654,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.5919328927993774,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9016257524490356,17.963769299909472
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8748661279678345,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.223369598388672,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1332242488861084,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4470832347869873,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.920111894607544,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9569129943847656,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8561540842056274,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5953112840652466,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.50107741355896,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.4229824542999268,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.4169397354125977,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.577849268913269,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.005528211593628,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.563043236732483,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6645519733428955,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4821882247924805,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5652501583099365,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8707633018493652,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8041220903396606,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9260988235473633,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.787007451057434,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7067993879318237,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.735666036605835,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4388688802719116,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9298350811004639,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6531745195388794,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7356683015823364,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.471318006515503,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.253981590270996,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4974881410598755,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9231853485107422,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7943781614303589,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.4805842638015747,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4668325185775757,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.553941488265991,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6679571866989136,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6297228336334229,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0377111434936523,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9493523836135864,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9236335754394531,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3505356311798096,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.330691337585449,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5071600675582886,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0858802795410156,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7392122745513916,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.576738715171814,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.467362880706787,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3141517639160156,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.691023826599121,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9985898733139038,17.645777399884537
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.9130851030349731,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.6010947227478027,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.279038906097412,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4274739027023315,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9049036502838135,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.093048334121704,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.0417797565460205,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6203241348266602,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.4985594749450684,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.595923662185669,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.414855718612671,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.6242022514343262,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.0785393714904785,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5366454124450684,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6437325477600098,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4994356632232666,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.9619812965393066,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,3.1149144172668457,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8179265260696411,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.834344744682312,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.9203563928604126,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7457467317581177,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.8695712089538574,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4801089763641357,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.0634262561798096,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.658172845840454,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.776991605758667,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4703173637390137,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.640331983566284,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5217519998550415,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.185619831085205,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7921483516693115,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5414975881576538,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5095798969268799,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.817878246307373,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6417917013168335,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.64496648311615,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0515990257263184,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.1869661808013916,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9053819179534912,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.349282145500183,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.515450954437256,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.553157091140747,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0649256706237793,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.772836685180664,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5897694826126099,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4591119289398193,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.541593313217163,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.7687746286392212,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9336625337600708,18.643987599993125
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.9304614067077637,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.7695438861846924,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.268120050430298,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4498820304870605,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.940147042274475,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.196131706237793,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.9402589797973633,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6562583446502686,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.4400813579559326,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.577871799468994,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.3792378902435303,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.6432355642318726,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.1078758239746094,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.586378574371338,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6839500665664673,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5042039155960083,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,4.13315486907959,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,3.2361671924591064,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.876375675201416,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.8838149309158325,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,2.0177857875823975,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.867592215538025,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.9937937259674072,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.5412137508392334,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.140439510345459,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6766810417175293,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.8384759426116943,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.509526252746582,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.8605315685272217,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5528723001480103,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.3377909660339355,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.8592103719711304,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.6042755842208862,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5138275623321533,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.9637815952301025,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6211419105529785,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7068777084350586,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.1581180095672607,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.3931853771209717,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.8994497060775757,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.401509404182434,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.635079860687256,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.6085041761398315,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0434186458587646,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.8216519355773926,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6196917295455933,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4861985445022583,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.6739163398742676,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.8001151084899902,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.999211311340332,20.434308300027624
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8399280309677124,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.1059885025024414,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1129331588745117,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.5298357009887695,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.990466594696045,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.91757333278656,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7913942337036133,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.605163812637329,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.4210331439971924,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.450347900390625,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.412323474884033,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5797063112258911,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9750455617904663,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5410441160202026,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7091633081436157,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4438142776489258,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.264698028564453,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.7141735553741455,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.7729730606079102,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.060788154602051,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.744899868965149,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7166658639907837,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7206584215164185,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4030535221099854,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9008493423461914,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6785835027694702,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7829780578613281,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4660872220993042,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.099133253097534,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.512569785118103,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9436836242675781,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7887473106384277,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.6266928911209106,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5270705223083496,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.666567802429199,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.669176697731018,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.676632285118103,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.025973320007324,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.7814284563064575,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,2.0711331367492676,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.366188645362854,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.3873865604400635,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5348241329193115,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.1178553104400635,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7611089944839478,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.568792462348938,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4885929822921753,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3008198738098145,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.7225182056427002,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9172091484069824,24.432337100151926
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.844811201095581,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.1409449577331543,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.109276294708252,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.5018712282180786,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.948627233505249,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9212526082992554,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8513699769973755,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.573687195777893,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.46622633934021,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.433312177658081,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.379784345626831,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5697954893112183,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9775623083114624,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5338047742843628,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6326053142547607,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4716593027114868,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.409531354904175,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.795952320098877,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.777211308479309,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9603151082992554,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7420430183410645,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7091830968856812,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.6965093612670898,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4023354053497314,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9156256914138794,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.674208402633667,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.754742980003357,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4530659914016724,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.2124006748199463,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5239228010177612,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9423185586929321,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7702401876449585,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.545717477798462,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5097395181655884,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.588487386703491,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6840640306472778,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6433463096618652,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,1.9954185485839844,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.8356724977493286,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9753786325454712,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3525031805038452,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.346392869949341,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.515905737876892,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.1470141410827637,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7683521509170532,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5789912939071655,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4497767686843872,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.26054048538208,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.6633061170578003,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.946259617805481,24.36946179997176
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8748661279678345,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.223369598388672,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1332242488861084,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4470832347869873,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.920111894607544,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9569129943847656,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8561540842056274,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5953112840652466,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.50107741355896,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.4229824542999268,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.4169397354125977,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.577849268913269,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.005528211593628,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.563043236732483,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6645519733428955,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4821882247924805,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5652501583099365,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8707633018493652,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8041220903396606,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9260988235473633,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.787007451057434,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7067993879318237,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.735666036605835,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4388688802719116,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9298350811004639,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6531745195388794,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7356683015823364,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.471318006515503,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.253981590270996,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4974881410598755,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9231853485107422,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7943781614303589,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.4805842638015747,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4668325185775757,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.553941488265991,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6679571866989136,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6297228336334229,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0377111434936523,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9493523836135864,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9236335754394531,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3505356311798096,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.330691337585449,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5071600675582886,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0858802795410156,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7392122745513916,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.576738715171814,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.467362880706787,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3141517639160156,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.691023826599121,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9985898733139038,22.339204099960625
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.85910165309906,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.18772029876709,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1112656593322754,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4163953065872192,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9408050775527954,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9711369276046753,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.922229290008545,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.663749098777771,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.5211591720581055,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3473544120788574,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.454392910003662,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.6078954935073853,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.0077896118164062,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5619643926620483,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7388070821762085,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4828060865402222,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5019147396087646,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8510165214538574,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.776208758354187,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.8659638166427612,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7694238424301147,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7405959367752075,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.748989224433899,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4898041486740112,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.0060033798217773,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6062586307525635,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.6682898998260498,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5085225105285645,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.133209228515625,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4712352752685547,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9473986625671387,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.8496376276016235,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.492846965789795,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4626017808914185,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.5762829780578613,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.602776288986206,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6773483753204346,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0738070011138916,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.0274457931518555,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.8871426582336426,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.343155860900879,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.349867105484009,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5262967348098755,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.047819137573242,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7119923830032349,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6213128566741943,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4973902702331543,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3329670429229736,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.6861882209777832,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9372994899749756,23.732848500134423
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.921278953552246,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.131037950515747,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.0460410118103027,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.451159119606018,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9061939716339111,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.883561372756958,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.9432764053344727,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.7118088006973267,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.4263601303100586,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.157538652420044,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.346790075302124,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.758255124092102,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.10671067237854,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.5945544242858887,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7437371015548706,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4909002780914307,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.3927290439605713,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.531554698944092,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.7393749952316284,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.8162710666656494,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.8008278608322144,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7766916751861572,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7464927434921265,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.5791068077087402,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.1182820796966553,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.5455445051193237,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.6890417337417603,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5423753261566162,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.010573148727417,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5383422374725342,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9427961111068726,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.867983102798462,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5313416719436646,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4385794401168823,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.4790549278259277,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6501950025558472,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6850106716156006,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.1035220623016357,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.0015006065368652,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.8887100219726562,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.4032686948776245,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.4273626804351807,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.6016557216644287,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0870420932769775,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.709731936454773,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6281037330627441,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.5158439874649048,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.288024425506592,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.7391529083251953,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9866161346435547,24.645417700055987
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8849653005599976,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.9957330226898193,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.0765888690948486,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.580893635749817,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9324508905410767,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.0677146911621094,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.794634461402893,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6952422857284546,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.519484519958496,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.460712194442749,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.1645328998565674,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5545673370361328,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.1476967334747314,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.625822901725769,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.711268424987793,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5013833045959473,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.387881278991699,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.874440908432007,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8194798231124878,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.2241270542144775,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.751220941543579,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.850404143333435,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.862654209136963,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4742803573608398,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.8751415014266968,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6573472023010254,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7771855592727661,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5382694005966187,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.2582080364227295,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.6374716758728027,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.0734357833862305,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.865243673324585,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.70218026638031,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5414775609970093,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.6190056800842285,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.7432518005371094,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6807429790496826,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0380640029907227,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9802863597869873,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9295331239700317,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3734782934188843,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.6719090938568115,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5476667881011963,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0835328102111816,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7966302633285522,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.607529878616333,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4559215307235718,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.431661605834961,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.8735331296920776,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.941838264465332,23.697542399866506
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.85164475440979,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,2.9891273975372314,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.137547254562378,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4745969772338867,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9426606893539429,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.0377140045166016,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.7232701778411865,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.7238918542861938,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.488581895828247,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.5154130458831787,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.2868521213531494,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5311524868011475,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.00079083442688,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.6228629350662231,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6780471801757812,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4991140365600586,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.374722957611084,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.5612552165985107,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.779022216796875,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.1665897369384766,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7539578676223755,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.8055243492126465,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7873209714889526,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4369382858276367,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.8347628116607666,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.626693844795227,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7271164655685425,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5021995306015015,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.2169439792633057,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5708858966827393,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.995650291442871,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.820880651473999,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5588794946670532,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.475073218345642,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.52156138420105,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.7286187410354614,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6474663019180298,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0325605869293213,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9594192504882812,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9117748737335205,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.360404133796692,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.5162529945373535,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5374640226364136,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.1157796382904053,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7764029502868652,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5816442966461182,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4678245782852173,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.373147487640381,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.8690484762191772,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.8585137128829956,21.770933100022376
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8748661279678345,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.223369598388672,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1332242488861084,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4470832347869873,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.920111894607544,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9569129943847656,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8561540842056274,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5953112840652466,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.50107741355896,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.4229824542999268,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.4169397354125977,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.577849268913269,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.005528211593628,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.563043236732483,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6645519733428955,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4821882247924805,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5652501583099365,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8707633018493652,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8041220903396606,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9260988235473633,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.787007451057434,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7067993879318237,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.735666036605835,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4388688802719116,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9298350811004639,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6531745195388794,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7356683015823364,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.471318006515503,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.253981590270996,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4974881410598755,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9231853485107422,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7943781614303589,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.4805842638015747,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4668325185775757,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.553941488265991,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6679571866989136,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6297228336334229,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0377111434936523,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9493523836135864,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9236335754394531,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3505356311798096,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.330691337585449,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5071600675582886,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0858802795410156,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7392122745513916,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.576738715171814,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.467362880706787,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3141517639160156,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.691023826599121,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9985898733139038,22.458086900180206
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8486948013305664,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.3830642700195312,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.0207037925720215,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.5100932121276855,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9672410488128662,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.105558156967163,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8153574466705322,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6248252391815186,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.568178415298462,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.3039536476135254,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.386124849319458,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5831923484802246,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.057544231414795,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.638408899307251,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.719497561454773,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.461746096611023,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.667858600616455,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8534951210021973,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.9727789163589478,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9082201719284058,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7927221059799194,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.9217802286148071,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.767472267150879,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.48526132106781,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9750760793685913,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6722822189331055,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7459936141967773,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5037628412246704,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.2381722927093506,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.515378475189209,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.167987108230591,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.774727463722229,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5242266654968262,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.460978388786316,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.5752851963043213,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.697730541229248,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6678950786590576,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.097937822341919,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.100666046142578,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.8811538219451904,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3350402116775513,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.606107711791992,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5214436054229736,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.032396078109741,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7662934064865112,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6965607404708862,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4979828596115112,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.39982008934021,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.6607543230056763,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.867775559425354,22.00430419994518
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8729021549224854,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.3904502391815186,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,1.9802746772766113,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.493086814880371,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,2.0031943321228027,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.2621967792510986,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8944854736328125,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6587390899658203,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.4505722522735596,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.273620843887329,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.1898136138916016,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.6134201288223267,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.192800998687744,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.6726765632629395,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7259838581085205,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5117195844650269,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.689032554626465,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,3.2312681674957275,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,2.095587730407715,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9782861471176147,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7889853715896606,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,2.074794054031372,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.8561396598815918,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.5508325099945068,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.0324769020080566,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.7036118507385254,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7717655897140503,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5948665142059326,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.358107328414917,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.575833797454834,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.2236905097961426,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.85837721824646,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.5760387182235718,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4726451635360718,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.7210235595703125,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6420719623565674,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7690621614456177,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.221313714981079,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.1833372116088867,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9454785585403442,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.39542555809021,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.887389898300171,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5775913000106812,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.9078104496002197,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7732481956481934,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.7044765949249268,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.5122944116592407,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.4596433639526367,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.7173641920089722,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.8505680561065674,20.971875099930912
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8748661279678345,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.223369598388672,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.1332242488861084,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4470832347869873,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.920111894607544,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9569129943847656,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,1.8561540842056274,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.5953112840652466,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.50107741355896,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.4229824542999268,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.4169397354125977,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.577849268913269,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,2.005528211593628,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.563043236732483,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.6645519733428955,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.4821882247924805,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.5652501583099365,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.8707633018493652,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.8041220903396606,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,1.9260988235473633,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.787007451057434,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.7067993879318237,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.735666036605835,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4388688802719116,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,1.9298350811004639,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6531745195388794,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.7356683015823364,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.471318006515503,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.253981590270996,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4974881410598755,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9231853485107422,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7943781614303589,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.4805842638015747,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4668325185775757,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.553941488265991,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6679571866989136,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.6297228336334229,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0377111434936523,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,1.9493523836135864,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.9236335754394531,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3505356311798096,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.330691337585449,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5071600675582886,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.0858802795410156,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.7392122745513916,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.576738715171814,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.467362880706787,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.3141517639160156,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.691023826599121,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,1.9985898733139038,22.25602289987728
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.790500521659851,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.143178701400757,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.5831785202026367,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.4954020977020264,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9444149732589722,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9138416051864624,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.078508138656616,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.7365682125091553,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.639714479446411,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.6733179092407227,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.652113914489746,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5198853015899658,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9623496532440186,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.576836347579956,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.7361714839935303,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5044933557510376,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.4894299507141113,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.852475881576538,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.9231950044631958,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.087454319000244,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7642735242843628,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,1.8027902841567993,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.7807444334030151,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.4190020561218262,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.012561798095703,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.617645025253296,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,1.8995493650436401,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.438659429550171,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.21366024017334,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.4796314239501953,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9469788074493408,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7575560808181763,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.67728853225708,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4776397943496704,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.532203197479248,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6558796167373657,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.5984197854995728,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.024845838546753,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.074322462081909,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.904786467552185,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3595634698867798,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.347102642059326,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.5643256902694702,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.140735626220703,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.8220850229263306,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5767958164215088,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.4554740190505981,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.2567875385284424,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.8710622787475586,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.041577100753784,21.229327999986708
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,1.8557908535003662,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.0856773853302,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.4917259216308594,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.6271307468414307,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,2.000150442123413,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,1.9155915975570679,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.059154748916626,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.712278127670288,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,3.0342016220092773,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.749377727508545,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.659334182739258,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.4908698797225952,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9724278450012207,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.7087761163711548,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.8210188150405884,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5149202346801758,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.426917314529419,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,3.0714192390441895,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,2.04681658744812,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.299095630645752,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.7756937742233276,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,2.0815255641937256,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.823115348815918,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.458819031715393,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.111832857131958,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.5679816007614136,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,2.1553611755371094,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4593188762664795,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.1732213497161865,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.5014513731002808,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,1.9825971126556396,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.745930790901184,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.7920033931732178,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.4809356927871704,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.5509865283966064,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.6423306465148926,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.650228500366211,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.061655282974243,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.2713801860809326,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,1.895754098892212,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3526440858840942,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.5933313369750977,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.7285821437835693,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.160355806350708,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.9221285581588745,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.5900380611419678,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.549981951713562,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.2135493755340576,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,2.005200147628784,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.0483877658843994,23.491002999944612
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,2.0435523986816406,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.0293498039245605,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.49565052986145,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.6398570537567139,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.9486894607543945,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.0088696479797363,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.104308605194092,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.7152259349822998,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.9172472953796387,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.660108804702759,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.588088035583496,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5373108386993408,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9849539995193481,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.6344650983810425,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.8999056816101074,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.5747601985931396,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.286318302154541,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.9363787174224854,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,2.0381569862365723,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.2139852046966553,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.8204892873764038,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,2.1593682765960693,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.8585718870162964,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.5079916715621948,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.129732847213745,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.6820509433746338,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,2.2771825790405273,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.4990254640579224,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.148479700088501,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.540040373802185,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.077770233154297,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.7824572324752808,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.6944292783737183,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.5751855373382568,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.4947474002838135,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.681273341178894,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.7120016813278198,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.0499823093414307,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.0996592044830322,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,2.044081926345825,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.3852336406707764,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.5360639095306396,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.798078179359436,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,2.102574110031128,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.9370924234390259,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6087960004806519,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.571990966796875,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.2136003971099854,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.886475920677185,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.029353380203247,23.377760600065812
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,248.png,data/mvtec_ad/grid/train/good/248.png,2.06473708152771,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,088.png,data/mvtec_ad/grid/train/good/088.png,3.0010478496551514,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,255.png,data/mvtec_ad/grid/train/good/255.png,2.4612085819244385,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,091.png,data/mvtec_ad/grid/train/good/091.png,1.649941086769104,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,024.png,data/mvtec_ad/grid/train/good/024.png,1.946243405342102,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,097.png,data/mvtec_ad/grid/train/good/097.png,2.1122519969940186,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,252.png,data/mvtec_ad/grid/train/good/252.png,2.126781702041626,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,026.png,data/mvtec_ad/grid/train/good/026.png,1.6611196994781494,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,086.png,data/mvtec_ad/grid/train/good/086.png,2.7141754627227783,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,195.png,data/mvtec_ad/grid/train/good/195.png,2.6330626010894775,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,251.png,data/mvtec_ad/grid/train/good/251.png,2.6349666118621826,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,039.png,data/mvtec_ad/grid/train/good/039.png,1.5420584678649902,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,236.png,data/mvtec_ad/grid/train/good/236.png,1.9673774242401123,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,087.png,data/mvtec_ad/grid/train/good/087.png,1.7115799188613892,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,108.png,data/mvtec_ad/grid/train/good/108.png,1.9790618419647217,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,178.png,data/mvtec_ad/grid/train/good/178.png,1.6452854871749878,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,040.png,data/mvtec_ad/grid/train/good/040.png,3.132129192352295,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,206.png,data/mvtec_ad/grid/train/good/206.png,2.9213578701019287,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,194.png,data/mvtec_ad/grid/train/good/194.png,1.9512990713119507,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,001.png,data/mvtec_ad/grid/train/good/001.png,2.3340649604797363,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,222.png,data/mvtec_ad/grid/train/good/222.png,1.8563648462295532,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,207.png,data/mvtec_ad/grid/train/good/207.png,2.142483949661255,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,258.png,data/mvtec_ad/grid/train/good/258.png,1.944975733757019,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,150.png,data/mvtec_ad/grid/train/good/150.png,1.6361629962921143,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,259.png,data/mvtec_ad/grid/train/good/259.png,2.062706232070923,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,056.png,data/mvtec_ad/grid/train/good/056.png,1.5814573764801025,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,107.png,data/mvtec_ad/grid/train/good/107.png,2.280709743499756,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,139.png,data/mvtec_ad/grid/train/good/139.png,1.5623514652252197,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,179.png,data/mvtec_ad/grid/train/good/179.png,3.1333892345428467,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,166.png,data/mvtec_ad/grid/train/good/166.png,1.608817458152771,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,183.png,data/mvtec_ad/grid/train/good/183.png,2.102728843688965,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,050.png,data/mvtec_ad/grid/train/good/050.png,1.8730533123016357,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,143.png,data/mvtec_ad/grid/train/good/143.png,1.805628776550293,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,006.png,data/mvtec_ad/grid/train/good/006.png,1.6465436220169067,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,154.png,data/mvtec_ad/grid/train/good/154.png,2.4243412017822266,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,129.png,data/mvtec_ad/grid/train/good/129.png,1.707703709602356,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,059.png,data/mvtec_ad/grid/train/good/059.png,1.8406201601028442,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,055.png,data/mvtec_ad/grid/train/good/055.png,2.017183303833008,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,023.png,data/mvtec_ad/grid/train/good/023.png,2.095292806625366,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,007.png,data/mvtec_ad/grid/train/good/007.png,2.1005311012268066,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,008.png,data/mvtec_ad/grid/train/good/008.png,1.4791115522384644,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,216.png,data/mvtec_ad/grid/train/good/216.png,2.627467632293701,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,044.png,data/mvtec_ad/grid/train/good/044.png,1.7251806259155273,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,052.png,data/mvtec_ad/grid/train/good/052.png,1.9972078800201416,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,071.png,data/mvtec_ad/grid/train/good/071.png,1.787083387374878,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,114.png,data/mvtec_ad/grid/train/good/114.png,1.6313120126724243,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,125.png,data/mvtec_ad/grid/train/good/125.png,1.7025704383850098,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,140.png,data/mvtec_ad/grid/train/good/140.png,2.276212692260742,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,012.png,data/mvtec_ad/grid/train/good/012.png,1.9829524755477905,21.51576970005408
+grid,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,42,057.png,data/mvtec_ad/grid/train/good/057.png,2.0999932289123535,21.51576970005408

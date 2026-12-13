@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-13T02:01:35.365885+00:00",
+  "k_seeds": 3,
+  "df": 2,
+  "t_crit_95": 4.302652729749462,
+  "bootstrap_reps": 5000,
+  "bootstrap_unit": "203 original test images (stratified by category x label, paired across all 3 seeds, 16 methods, and 20 perturbed conditions)",
+  "uncertainty_distinction": {
+    "inter_seed_student_ci": "Captures bank construction (coreset projection, greedy start, B1 augmentation assignment) and recalibration across K=3 seeds; wide (t=4.303) and must be interpreted cautiously.",
+    "clustered_bootstrap_ci": "Captures test-set image sampling uncertainty at fixed thresholds on the 3-seed-averaged performance; does not measure calibration variance.",
+    "external_validity_note": "Benchmark MVTec AD (3 categories) already consulted in Phase C; not an independent external validation."
+  },
+  "files_written": [
+    "statistical_validation/multiseed_method_summary_global.csv",
+    "statistical_validation/multiseed_method_summary_by_category.csv",
+    "statistical_validation/multiseed_bootstrap_paired_contrasts.csv",
+    "ablations/multiseed_factorial_ablations.csv",
+    "ablations/multiseed_factorial_interactions.csv",
+    "global_summary/figures/fig_d01_multiseed_16_methods_mean_std.png",
+    "global_summary/figures/fig_d02_multiseed_by_category_stability.png",
+    "global_summary/figures/fig_d03_multiseed_ablation_stability_forest.png",
+    "global_summary/figures/fig_d04_multiseed_interactions_3seeds.png"
+  ]
+}

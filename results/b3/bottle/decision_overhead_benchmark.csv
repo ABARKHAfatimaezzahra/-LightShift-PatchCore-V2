@@ -1,0 +1,4 @@
+category,scope,n_image_condition,repetitions,vanilla_median_us_per_decision,vanilla_p95_us_per_decision,b3_median_us_per_decision,b3_p95_us_per_decision,b3_minus_vanilla_median_us,timing_scope
+bottle,all_conditions,2075,60,0.06197590361445784,0.07804096385542167,0.07942168674698795,0.09737831325301204,0.01744578313253011,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"
+bottle,neutral_conditions,415,60,0.08096385542168674,0.08920481927710844,0.10289156626506024,0.11351807228915663,0.0219277108433735,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"
+bottle,photometric_shifts,1660,60,0.06253012048192771,0.10000602409638554,0.08,0.13714759036144578,0.017469879518072287,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"

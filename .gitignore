@@ -18,3 +18,4 @@ __pycache__/
 # Configuration locale
 .vscode/
 .env
+data/platform/

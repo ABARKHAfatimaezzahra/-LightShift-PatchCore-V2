@@ -1,0 +1,38 @@
+{
+  "categories": {
+    "bottle": {
+      "shared_inference_outputs_used_for_both_methods": true,
+      "score_max_absolute_difference": 0.0,
+      "heatmap_max_absolute_difference": 0.0,
+      "image_auroc_max_absolute_difference": 0.0,
+      "average_precision_max_absolute_difference": 0.0,
+      "pixel_auroc_max_absolute_difference": 0.0,
+      "aupro_max_absolute_difference": 0.0,
+      "test_used_for_threshold_calibration_or_selection": false,
+      "note": "Scores and heatmaps are computed once and reused; exact equality is architectural, not a second independent inference."
+    },
+    "grid": {
+      "shared_inference_outputs_used_for_both_methods": true,
+      "score_max_absolute_difference": 0.0,
+      "heatmap_max_absolute_difference": 0.0,
+      "image_auroc_max_absolute_difference": 0.0,
+      "average_precision_max_absolute_difference": 0.0,
+      "pixel_auroc_max_absolute_difference": 0.0,
+      "aupro_max_absolute_difference": 0.0,
+      "test_used_for_threshold_calibration_or_selection": false,
+      "note": "Scores and heatmaps are computed once and reused; exact equality is architectural, not a second independent inference."
+    },
+    "toothbrush": {
+      "shared_inference_outputs_used_for_both_methods": true,
+      "score_max_absolute_difference": 0.0,
+      "heatmap_max_absolute_difference": 0.0,
+      "image_auroc_max_absolute_difference": 0.0,
+      "average_precision_max_absolute_difference": 0.0,
+      "pixel_auroc_max_absolute_difference": 0.0,
+      "aupro_max_absolute_difference": 0.0,
+      "test_used_for_threshold_calibration_or_selection": false,
+      "note": "Scores and heatmaps are computed once and reused; exact equality is architectural, not a second independent inference."
+    }
+  },
+  "all_threshold_independent_metrics_identical": true
+}

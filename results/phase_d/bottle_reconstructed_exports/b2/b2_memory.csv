@@ -1,0 +1,3 @@
+method,num_patches,memory_bank_mib,alignment_stats_mib
+Sans B2,7761,11.36865234375,0.0
+B2-A,7761,11.36865234375,0.1048269271850586

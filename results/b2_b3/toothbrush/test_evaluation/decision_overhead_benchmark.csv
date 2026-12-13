@@ -1,0 +1,25 @@
+category,scope,method,n_image_condition,repetitions,median_us_per_decision,p95_us_per_decision,timing_scope
+toothbrush,all_conditions,Vanilla,1050,60,0.10923809523809525,0.12168571428571429,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-A,1050,60,0.1049047619047619,0.11439047619047618,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-B,1050,60,0.10828571428571429,0.1523904761904761,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-C,1050,60,0.10500000000000001,0.11036190476190476,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B3,1050,60,0.12471428571428572,0.23742857142857132,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-A+B3,1050,60,0.1351904761904762,0.1640047619047619,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-B+B3,1050,60,0.11023809523809525,0.3567428571428571,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,all_conditions,Vanilla+B2-C+B3,1050,60,0.10861904761904762,0.11599047619047614,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla,210,60,0.12261904761904763,0.16411904761904755,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-A,210,60,0.12047619047619049,0.14121428571428563,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-B,210,60,0.11285714285714286,0.12169047619047617,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-C,210,60,0.11238095238095237,0.12107142857142857,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B3,210,60,0.11142857142857143,0.1142857142857143,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-A+B3,210,60,0.11214285714285713,0.11526190476190476,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-B+B3,210,60,0.11238095238095237,0.11952380952380952,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,neutral_conditions,Vanilla+B2-C+B3,210,60,0.1119047619047619,0.11476190476190476,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla,840,60,0.11047619047619048,0.11606547619047618,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-A,840,60,0.10547619047619049,0.11195833333333333,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-B,840,60,0.14875,0.2502261904761903,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-C,840,60,0.12220238095238095,0.1469345238095238,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B3,840,60,0.10464285714285713,0.10974404761904762,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-A+B3,840,60,0.10607142857142857,0.11592261904761904,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-B+B3,840,60,0.105,0.11383333333333333,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+toothbrush,photometric_shifts,Vanilla+B2-C+B3,840,60,0.1099404761904762,0.22088095238095237,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions

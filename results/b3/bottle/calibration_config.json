@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "category": "bottle",
+  "method": "PatchCore-Vanilla+SplitConformal-B3",
+  "alpha": 0.05,
+  "seed": 42,
+  "source_split": "target_b3",
+  "calibration_image_paths": [
+    "data/mvtec_ad/bottle/train/good/067.png",
+    "data/mvtec_ad/bottle/train/good/186.png",
+    "data/mvtec_ad/bottle/train/good/088.png",
+    "data/mvtec_ad/bottle/train/good/091.png",
+    "data/mvtec_ad/bottle/train/good/024.png",
+    "data/mvtec_ad/bottle/train/good/097.png",
+    "data/mvtec_ad/bottle/train/good/190.png",
+    "data/mvtec_ad/bottle/train/good/199.png",
+    "data/mvtec_ad/bottle/train/good/086.png",
+    "data/mvtec_ad/bottle/train/good/197.png",
+    "data/mvtec_ad/bottle/train/good/039.png",
+    "data/mvtec_ad/bottle/train/good/175.png",
+    "data/mvtec_ad/bottle/train/good/087.png",
+    "data/mvtec_ad/bottle/train/good/193.png",
+    "data/mvtec_ad/bottle/train/good/040.png",
+    "data/mvtec_ad/bottle/train/good/001.png",
+    "data/mvtec_ad/bottle/train/good/071.png",
+    "data/mvtec_ad/bottle/train/good/150.png",
+    "data/mvtec_ad/bottle/train/good/114.png",
+    "data/mvtec_ad/bottle/train/good/056.png",
+    "data/mvtec_ad/bottle/train/good/107.png",
+    "data/mvtec_ad/bottle/train/good/196.png",
+    "data/mvtec_ad/bottle/train/good/179.png",
+    "data/mvtec_ad/bottle/train/good/166.png",
+    "data/mvtec_ad/bottle/train/good/050.png",
+    "data/mvtec_ad/bottle/train/good/143.png",
+    "data/mvtec_ad/bottle/train/good/206.png",
+    "data/mvtec_ad/bottle/train/good/154.png",
+    "data/mvtec_ad/bottle/train/good/129.png",
+    "data/mvtec_ad/bottle/train/good/059.png",
+    "data/mvtec_ad/bottle/train/good/055.png",
+    "data/mvtec_ad/bottle/train/good/023.png",
+    "data/mvtec_ad/bottle/train/good/007.png",
+    "data/mvtec_ad/bottle/train/good/008.png",
+    "data/mvtec_ad/bottle/train/good/108.png",
+    "data/mvtec_ad/bottle/train/good/151.png",
+    "data/mvtec_ad/bottle/train/good/022.png",
+    "data/mvtec_ad/bottle/train/good/139.png",
+    "data/mvtec_ad/bottle/train/good/205.png",
+    "data/mvtec_ad/bottle/train/good/173.png",
+    "data/mvtec_ad/bottle/train/good/026.png",
+    "data/mvtec_ad/bottle/train/good/188.png",
+    "data/mvtec_ad/bottle/train/good/035.png",
+    "data/mvtec_ad/bottle/train/good/057.png",
+    "data/mvtec_ad/bottle/train/good/062.png",
+    "data/mvtec_ad/bottle/train/good/070.png",
+    "data/mvtec_ad/bottle/train/good/189.png",
+    "data/mvtec_ad/bottle/train/good/006.png",
+    "data/mvtec_ad/bottle/train/good/028.png",
+    "data/mvtec_ad/bottle/train/good/163.png"
+  ],
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "backbone": "Torchvision ResNet18_Weights.DEFAULT (IMAGENET1K_V1)",
+  "features": [
+    "layer2",
+    "layer3"
+  ],
+  "image_size": 224,
+  "memory_bank": "artifacts/bottle_memory_bank.pt",
+  "scoring": "maximum_euclidean_1nn_patch_distance",
+  "calibration_method": "split_conformal_upper_order_statistic_ascending",
+  "rank_rule": "k=ceil((n+1)*(1-alpha)); threshold is kth-smallest if k<=n, otherwise +inf",
+  "decision_rule": "anomaly_score > threshold",
+  "infinite_threshold_json_encoding": {
+    "threshold": null,
+    "threshold_is_infinite": true
+  },
+  "test_used_for_calibration_or_selection": false
+}

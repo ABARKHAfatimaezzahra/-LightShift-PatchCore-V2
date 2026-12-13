@@ -1,0 +1,156 @@
+{
+  "protocol_version": 1,
+  "status": "pre-registered-before-test-inference",
+  "alpha": 0.05,
+  "categories": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "hypotheses": {
+    "H1": "B3 reduces false positives under photometric shifts; this may fail on some finite test lots.",
+    "H2": "B3 may improve F1 without changing anomaly scores, heatmaps, image AUROC/AP, pixel AUROC, or AUPRO.",
+    "H3": "An increased threshold may reduce recall and increase false negatives.",
+    "H4": "Empirical FPR can exceed alpha on a finite lot even when calibration/test exchangeability is plausible."
+  },
+  "protocol": {
+    "backbone": "Torchvision ResNet18_Weights.DEFAULT (IMAGENET1K_V1), existing official weights",
+    "features": [
+      "Layer2",
+      "Layer3"
+    ],
+    "input_size": [
+      224,
+      224
+    ],
+    "memory_banks": "existing artifacts/<category>_memory_bank.pt; do not rebuild",
+    "coreset_ratio": 0.1,
+    "scoring": "existing PatchCore max of 1-NN Euclidean patch distances",
+    "vanilla_threshold": "existing artifacts/<category>_threshold.json, strict score > threshold",
+    "b3_threshold": "existing results/b3/<category>/conformal_thresholds.csv keyed by condition, strict score > threshold",
+    "calibration_source": "target_b3 only; calibration is not re-fit on test",
+    "test_data_usage": "one final evaluation only; no parameter or threshold selection",
+    "pairing": "one shared score vector and anomaly map per image-condition used by both thresholds",
+    "condition_neutrality": "neutral factors are recorded separately; perturbed scope excludes them",
+    "macro": "equal-weight arithmetic mean of condition metrics within category, then equal-weight mean of category means globally",
+    "micro": "pooled TP/TN/FP/FN over image-condition rows; samples repeat across conditions and are not independent",
+    "ranking_aggregation": "macro only across conditions/categories; raw score micro-AUROC across categories is omitted because category score scales need not be comparable",
+    "pixel_metrics": "existing src.metrics.compute_pixel_metrics: AUROC plus AUPRO with max_fpr=0.30 and 200 thresholds",
+    "system_latency": "per-image preprocessing+feature extraction+kNN+map; separately timed scalar decision; model/bank loading excluded"
+  },
+  "test_used_for_calibration_or_selection": false,
+  "categories_complete": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "images_per_category": {
+    "bottle": 83,
+    "grid": 78,
+    "toothbrush": 42
+  },
+  "image_condition_rows": 5075,
+  "aggregation": "macro across conditions then equal-weight categories; pooled micro confusion counts also reported"
+}

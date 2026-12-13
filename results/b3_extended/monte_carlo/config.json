@@ -1,0 +1,48 @@
+{
+  "study": "monte_carlo",
+  "status": "completed",
+  "data_provenance": "synthetic_monte_carlo_simulation",
+  "warning_not_real_mvtec": "Ces résultats proviennent exclusivement de simulations statistiques synthétiques sous échangeabilité exacte ; ils ne représentent pas des mesures industrielles MVTec AD.",
+  "repetitions": 20000,
+  "base_seed": 20261212,
+  "seeds": [
+    20261212,
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225,
+    20261226,
+    20261227,
+    20261228,
+    20261229,
+    20261230
+  ],
+  "distributions_tested": [
+    "normal_0_1",
+    "exponential_1",
+    "lognormal_0_0p5",
+    "discrete_rounded_1dp"
+  ],
+  "limitations": [
+    "Simulations i.i.d. idéalisées destinées à vérifier la théorie conforme ; les images industrielles peuvent présenter des dérives résiduelles ou des structures de dépendance."
+  ],
+  "outputs": {
+    "detailed_csv": "monte_carlo_detailed.csv",
+    "aggregated_csv": "monte_carlo_summary_alpha005.csv",
+    "figures": [
+      "figures/mc_conditional_fpr_vs_beta.png",
+      "figures/mc_marginal_fpr_vs_bound.png",
+      "figures/mc_finite_test_variability.png",
+      "figures/mc_qq_beta_validation.png"
+    ]
+  }
+}

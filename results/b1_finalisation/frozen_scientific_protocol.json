@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-12-12T22:02:15.452164+00:00",
+  "phase": "Phase C — B1 Scientific Finalisation & 16-Configuration Validation",
+  "test_data_accessed_at_freeze": false,
+  "decisions": {
+    "reuse_latifa_b1_memory_banks": true,
+    "source_stats_mode": "original_reference",
+    "run_b1_augmented_reference_ablation": false,
+    "b2_source_threshold_mode_primary": "shared_b1_source",
+    "produce_variant_aligned_source_secondary_analysis": true,
+    "never_reuse_vanilla_threshold_for_b1": true,
+    "conformal_alpha": 0.05,
+    "conformal_formula": "k = ceil((n+1)*(1-alpha)); kth ascending score; +inf if k > n; strict score > threshold"
+  },
+  "seeds": {
+    "global_seed": 42,
+    "b1_augmentation_seed": 42,
+    "bootstrap_seed": 20261214,
+    "b3_subsampling_seeds": [
+      42,
+      101,
+      202,
+      303,
+      404,
+      505,
+      606,
+      707,
+      808,
+      909
+    ]
+  },
+  "partitions": {
+    "bottle": {
+      "splits_csv": "artifacts/bottle_splits.csv",
+      "splits_csv_sha256": "ef673c2e44baad704eb8adea449796e4888ce518a5d5525bf950b3e4688bc8b8",
+      "verified_train_counts": {
+        "reference": 99,
+        "validation": 20,
+        "calibration_source": 20,
+        "target_b2": 20,
+        "target_b3": 50
+      },
+      "expected_test_count_declared_only": 83,
+      "test_directory_accessed": false
+    },
+    "grid": {
+      "splits_csv": "artifacts/grid_splits.csv",
+      "splits_csv_sha256": "2a88f923a8240cf075f3711110eee395faf403754ba3a08c080a3b3a6da287d4",
+      "verified_train_counts": {
+        "reference": 154,
+        "validation": 20,
+        "calibration_source": 20,
+        "target_b2": 20,
+        "target_b3": 50
+      },
+      "expected_test_count_declared_only": 78,
+      "test_directory_accessed": false
+    },
+    "toothbrush": {
+      "splits_csv": "artifacts/toothbrush_splits.csv",
+      "splits_csv_sha256": "fd3f19562adb2c9dd9e42ddb9d1cb51e51c81921531964b3c18e6439a5f286b0",
+      "verified_train_counts": {
+        "reference": 26,
+        "validation": 5,
+        "calibration_source": 5,
+        "target_b2": 5,
+        "target_b3": 19
+      },
+      "expected_test_count_declared_only": 42,
+      "test_directory_accessed": false
+    }
+  },
+  "memory_banks": {
+    "bottle": {
+      "b1_path": "artifacts/bottle_memory_bank_b1.pt",
+      "b1_sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+      "b1_shape": [
+        7761,
+        384
+      ],
+      "b1_memory_mib": 11.3687,
+      "vanilla_path": "artifacts/bottle_memory_bank.pt",
+      "vanilla_sha256": "ed3c10fdebdda19720a850ef9f327c8d50413c16338631ff1df7ce4b27dd1ec6",
+      "equal_budget_verified": true,
+      "verification_level": "technical_characteristics_and_provenance_sha256_verified_no_full_bitwise_rebuild"
+    },
+    "grid": {
+      "b1_path": "artifacts/grid_memory_bank_b1.pt",
+      "b1_sha256": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a",
+      "b1_shape": [
+        12073,
+        384
+      ],
+      "b1_memory_mib": 17.6851,
+      "vanilla_path": "artifacts/grid_memory_bank.pt",
+      "vanilla_sha256": "1f3c3464ee5349eb4331c9796b3664b898ab163a35f410c59f00fb7d87a43483",
+      "equal_budget_verified": true,
+      "verification_level": "technical_characteristics_and_provenance_sha256_verified_no_full_bitwise_rebuild"
+    },
+    "toothbrush": {
+      "b1_path": "artifacts/toothbrush_memory_bank_b1.pt",
+      "b1_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+      "b1_shape": [
+        2038,
+        384
+      ],
+      "b1_memory_mib": 2.9854,
+      "vanilla_path": "artifacts/toothbrush_memory_bank.pt",
+      "vanilla_sha256": "ce608404a8759077290777aa20283e6cec31fad408baee94d0103f81a15c1524",
+      "equal_budget_verified": true,
+      "verification_level": "technical_fingerprint_and_exact_bitwise_reconstruction_demonstrated"
+    }
+  },
+  "historical_b2_stats_files_reused": {
+    "per_category": {
+      "bottle": 53,
+      "grid": 53,
+      "toothbrush": 53
+    },
+    "total": 159
+  },
+  "photometric_conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5,
+      "condition_slug": "brightness_0p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7,
+      "condition_slug": "brightness_0p7",
+      "neutral": false
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0,
+      "condition_slug": "brightness_1",
+      "neutral": true
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3,
+      "condition_slug": "brightness_1p3",
+      "neutral": false
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5,
+      "condition_slug": "brightness_1p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5,
+      "condition_slug": "contrast_0p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7,
+      "condition_slug": "contrast_0p7",
+      "neutral": false
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0,
+      "condition_slug": "contrast_1",
+      "neutral": true
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3,
+      "condition_slug": "contrast_1p3",
+      "neutral": false
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5,
+      "condition_slug": "contrast_1p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5,
+      "condition_slug": "gamma_0p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7,
+      "condition_slug": "gamma_0p7",
+      "neutral": false
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0,
+      "condition_slug": "gamma_1",
+      "neutral": true
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5,
+      "condition_slug": "gamma_1p5",
+      "neutral": false
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0,
+      "condition_slug": "gamma_2",
+      "neutral": false
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3,
+      "condition_slug": "color_temperature_m0p3",
+      "neutral": false
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15,
+      "condition_slug": "color_temperature_m0p15",
+      "neutral": false
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0,
+      "condition_slug": "color_temperature_0",
+      "neutral": true
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15,
+      "condition_slug": "color_temperature_0p15",
+      "neutral": false
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3,
+      "condition_slug": "color_temperature_0p3",
+      "neutral": false
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0,
+      "condition_slug": "directional_shading_0",
+      "neutral": true
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2,
+      "condition_slug": "directional_shading_0p2",
+      "neutral": false
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4,
+      "condition_slug": "directional_shading_0p4",
+      "neutral": false
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6,
+      "condition_slug": "directional_shading_0p6",
+      "neutral": false
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8,
+      "condition_slug": "directional_shading_0p8",
+      "neutral": false
+    }
+  ],
+  "scopes": [
+    "photometric_shifts",
+    "all_conditions",
+    "neutral_conditions"
+  ],
+  "sixteen_methods": [
+    "Vanilla",
+    "Vanilla+B2-A",
+    "Vanilla+B2-B",
+    "Vanilla+B2-C",
+    "Vanilla+B3",
+    "Vanilla+B2-A+B3",
+    "Vanilla+B2-B+B3",
+    "Vanilla+B2-C+B3",
+    "B1",
+    "B1+B2-A",
+    "B1+B2-B",
+    "B1+B2-C",
+    "B1+B3",
+    "B1+B2-A+B3",
+    "B1+B2-B+B3",
+    "B1+B2-C+B3"
+  ],
+  "target_budgets_by_category": {
+    "bottle": {
+      "reference": 99,
+      "target_b2": 20,
+      "target_b3": 50,
+      "bank_patches": 7761,
+      "bank_mib": 11.3687
+    },
+    "grid": {
+      "reference": 154,
+      "target_b2": 20,
+      "target_b3": 50,
+      "bank_patches": 12073,
+      "bank_mib": 17.6851
+    },
+    "toothbrush": {
+      "reference": 26,
+      "target_b2": 5,
+      "target_b3": 19,
+      "bank_patches": 2038,
+      "bank_mib": 2.9854
+    }
+  },
+  "metrics": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1_score",
+    "fpr",
+    "fnr",
+    "specificity",
+    "image_auroc",
+    "average_precision",
+    "pixel_auroc",
+    "aupro",
+    "fpr_minus_alpha",
+    "abs_fpr_minus_alpha"
+  ],
+  "aggregation_conventions": {
+    "macro_global": "Equal average over conditions within each category, then equal average over the 3 categories.",
+    "micro_confusion": "Summed TN/FP/FN/TP across conditions, explicitly annotated as repeated non-independent image-condition observations."
+  },
+  "bootstrap_protocol": {
+    "n_replicates": 5000,
+    "resampling_unit": "original_mvtec_test_image_cluster",
+    "stratification": "category x (normal vs abnormal)",
+    "fixed_thresholds": true,
+    "primary_confirmatory_contrasts": [
+      [
+        "Vanilla",
+        "B1",
+        "B1_effect_no_alignment_no_B3"
+      ],
+      [
+        "Vanilla+B3",
+        "B1+B3",
+        "B1_effect_with_B3"
+      ],
+      [
+        "Vanilla+B2-A",
+        "B1+B2-A",
+        "B1_effect_with_B2A_no_B3"
+      ],
+      [
+        "Vanilla+B2-A+B3",
+        "B1+B2-A+B3",
+        "B1_effect_with_B2A_B3"
+      ],
+      [
+        "B1",
+        "B1+B3",
+        "B3_effect_on_B1"
+      ],
+      [
+        "B1+B2-A",
+        "B1+B2-A+B3",
+        "B3_effect_on_B1_B2A"
+      ],
+      [
+        "B1+B3",
+        "B1+B2-A+B3",
+        "B2A_effect_on_B1_B3"
+      ],
+      [
+        "Vanilla+B2-A+B3",
+        "B1+B3",
+        "B1_B3_vs_Vanilla_B2A_B3_zero_b2_budget"
+      ]
+    ],
+    "secondary_exploratory_contrasts": [
+      [
+        "Vanilla+B2-B",
+        "B1+B2-B",
+        "B1_effect_with_B2B_no_B3"
+      ],
+      [
+        "Vanilla+B2-C",
+        "B1+B2-C",
+        "B1_effect_with_B2C_no_B3"
+      ],
+      [
+        "Vanilla+B2-B+B3",
+        "B1+B2-B+B3",
+        "B1_effect_with_B2B_B3"
+      ],
+      [
+        "Vanilla+B2-C+B3",
+        "B1+B2-C+B3",
+        "B1_effect_with_B2C_B3"
+      ],
+      [
+        "B1+B2-B",
+        "B1+B2-B+B3",
+        "B3_effect_on_B1_B2B"
+      ],
+      [
+        "B1+B2-C",
+        "B1+B2-C+B3",
+        "B3_effect_on_B1_B2C"
+      ],
+      [
+        "B1",
+        "B1+B2-A",
+        "B2A_effect_on_B1_no_B3"
+      ],
+      [
+        "B1",
+        "B1+B2-B",
+        "B2B_effect_on_B1_no_B3"
+      ],
+      [
+        "B1",
+        "B1+B2-C",
+        "B2C_effect_on_B1_no_B3"
+      ],
+      [
+        "B1+B3",
+        "B1+B2-B+B3",
+        "B2B_effect_on_B1_B3"
+      ],
+      [
+        "B1+B3",
+        "B1+B2-C+B3",
+        "B2C_effect_on_B1_B3"
+      ]
+    ],
+    "multiplicity_correction": "Holm-Bonferroni step-down on primary confirmatory contrasts and primary interactions"
+  }
+}

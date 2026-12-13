@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-13T02:00:52.187013+00:00",
+  "protocol_sha256": "da551922cba0acebe1cbdf05f867909eb4ed50846a0461defc610148af3e1c14",
+  "n_condition_rows_new": 2400,
+  "n_decisions_new": 162400,
+  "reused_checkpoints": 0,
+  "computed_checkpoints": 75,
+  "cnn_passes_executed": 5075,
+  "cnn_seconds": 91.91,
+  "knn_seconds": 3096.761,
+  "pixel_metrics_seconds": 2036.911,
+  "elapsed_seconds": 5338.725
+}

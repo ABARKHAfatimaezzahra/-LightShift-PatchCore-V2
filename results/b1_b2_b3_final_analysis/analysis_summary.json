@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "analysis_type": "offline descriptive analysis of saved evaluation and calibration outputs",
+  "inference_rerun": false,
+  "calibration_rerun": false,
+  "categories": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "variants": [
+    "b2_a",
+    "b2_b",
+    "b2_c"
+  ],
+  "conditions_per_variant_category": 25,
+  "category_variant_condition_rows": 225,
+  "image_condition_predictions": 15225,
+  "checkpoints": 225,
+  "test_image_counts": {
+    "bottle": 83,
+    "grid": 78,
+    "toothbrush": 42
+  },
+  "target_b3_calibration_image_counts": {
+    "bottle": 50,
+    "grid": 50,
+    "toothbrush": 19
+  },
+  "conformal_ranks": {
+    "bottle": 49,
+    "grid": 49,
+    "toothbrush": 19
+  },
+  "aggregation_policy": "metrics summarized within each category and variant; no pooled raw scores across categories",
+  "uncertainty_note": "standard deviations and ranges describe variation over the 25 fixed conditions; they are not confidence intervals or sampling uncertainty",
+  "confusion_note": "aggregated counts sum image-condition decisions; images repeat across conditions and are not independent",
+  "results": {
+    "bottle": {
+      "b2_a": {
+        "image_auroc": 0.999968253968254,
+        "average_precision": 0.9999900793650791,
+        "precision": 0.9912692307692308,
+        "recall": 1.0,
+        "f1_score": 0.9955954724409449,
+        "pixel_auroc": 0.9808108382670249,
+        "aupro": 0.9295916516287668
+      },
+      "b2_b": {
+        "image_auroc": 0.9998730158730159,
+        "average_precision": 0.9999593520693623,
+        "precision": 0.9937692307692307,
+        "recall": 1.0,
+        "f1_score": 0.99685531496063,
+        "pixel_auroc": 0.9804211753930087,
+        "aupro": 0.9325479114400317
+      },
+      "b2_c": {
+        "image_auroc": 0.9999047619047619,
+        "average_precision": 0.9999700806248423,
+        "precision": 0.9857019230769231,
+        "recall": 1.0,
+        "f1_score": 0.992775590551181,
+        "pixel_auroc": 0.9809916025050971,
+        "aupro": 0.9260163891108943
+      }
+    },
+    "grid": {
+      "b2_a": {
+        "image_auroc": 0.9212698412698412,
+        "average_precision": 0.9658882362143428,
+        "precision": 0.9720338470633986,
+        "recall": 0.6,
+        "f1_score": 0.7358708808142674,
+        "pixel_auroc": 0.9273123391079465,
+        "aupro": 0.800405375858059
+      },
+      "b2_b": {
+        "image_auroc": 0.7801503759398496,
+        "average_precision": 0.9180460664658754,
+        "precision": 1.0,
+        "recall": 0.22596491228070176,
+        "f1_score": 0.36649051891661194,
+        "pixel_auroc": 0.9308414614233306,
+        "aupro": 0.816988008758494
+      },
+      "b2_c": {
+        "image_auroc": 0.7049958228905598,
+        "average_precision": 0.8307763036416514,
+        "precision": 0.8466666666666666,
+        "recall": 0.04280701754385965,
+        "f1_score": 0.07959624125403439,
+        "pixel_auroc": 0.8255121640968326,
+        "aupro": 0.5090372597998576
+      }
+    },
+    "toothbrush": {
+      "b2_a": {
+        "image_auroc": 0.9304444444444445,
+        "average_precision": 0.970915532123761,
+        "precision": 0.9081974244805169,
+        "recall": 0.9253333333333331,
+        "f1_score": 0.9161230306520776,
+        "pixel_auroc": 0.988684899569218,
+        "aupro": 0.8749618635794006
+      },
+      "b2_b": {
+        "image_auroc": 0.9112222222222224,
+        "average_precision": 0.9651342186962227,
+        "precision": 0.9299534226742234,
+        "recall": 0.8706666666666668,
+        "f1_score": 0.8984820406771736,
+        "pixel_auroc": 0.9890418513363929,
+        "aupro": 0.874154427646931
+      },
+      "b2_c": {
+        "image_auroc": 0.9646666666666668,
+        "average_precision": 0.9856433288347827,
+        "precision": 0.9981818181818182,
+        "recall": 0.652,
+        "f1_score": 0.7853454873807004,
+        "pixel_auroc": 0.9878880922893292,
+        "aupro": 0.8733764597910831
+      }
+    }
+  },
+  "scientific_observations": [
+    "Grid: B2-A has higher mean image AUROC/F1 than B2-B and B2-C in these saved results. Since AUROC uses continuous scores and is independent of the B3 decision threshold, the AUROC gap reflects different score rankings, not only threshold placement. B2-A uses condition-specific target_b2 feature statistics, whereas B2-B uses source-only statistics and B2-C uses covariance alignment; this is consistent with improved adaptation on this Grid test lot, but the experiment does not isolate causality. B2-B has higher mean AUPRO than B2-A, so detection and localization do not rank variants identically.",
+    "Toothbrush: B2-C ranks defects well by continuous image score (higher mean AUROC/AP), while its precision is near one and its recall/F1 are lower than B2-A. This indicates a more conservative operating point; the small 19-score calibration uses the maximum calibration score and has coarser finite-sample resolution. These observations do not establish that calibration size alone caused the difference.",
+    "Bottle: all variants have near-perfect average image AUROC on this finite test set and predefined shifts; this is not evidence of perfect performance under other data or acquisition shifts.",
+    "Image AUROC/AP assess image-level ranking; pixel AUROC/AUPRO assess localization and can show a different condition/variant ordering.",
+    "Most difficult bottle condition by lowest variant result for image_auroc: b2_b/contrast_1p5 (0.996825); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult bottle condition by lowest variant result for f1_score: b2_a/gamma_2 (0.984375); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult bottle condition by lowest variant result for aupro: b2_c/gamma_2 (0.917364); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult grid condition by lowest variant result for image_auroc: b2_c/brightness_1p5 (0.591479); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult grid condition by lowest variant result for f1_score: b2_c/contrast_1p5 (0.000000); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult grid condition by lowest variant result for aupro: b2_c/brightness_1p5 (0.424842); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult toothbrush condition by lowest variant result for image_auroc: b2_b/gamma_0p5 (0.872222); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult toothbrush condition by lowest variant result for f1_score: b2_c/gamma_2 (0.536585); this metric-specific difficulty need not match the hardest localization condition.",
+    "Most difficult toothbrush condition by lowest variant result for aupro: b2_c/color_temperature_0p3 (0.839706); this metric-specific difficulty need not match the hardest localization condition."
+  ],
+  "limits": [
+    "Only three MVTec AD categories are included; conclusions do not establish universal variant superiority.",
+    "Toothbrush uses 19 target_b3 calibration images (rank 19 / maximum score), versus 50 for Bottle and Grid (rank 49).",
+    "Test lots contain 83 Bottle, 78 Grid and 42 Toothbrush images; category-level estimates have different sample sizes.",
+    "The 25 lighting conditions are fixed transformations of the same test images, not 25 independent samples.",
+    "Condition standard deviations quantify sensitivity across the predefined shifts and are not confidence intervals.",
+    "Lighting transformations probe photometric robustness; they do not cover all acquisition or defect distribution shifts."
+  ]
+}

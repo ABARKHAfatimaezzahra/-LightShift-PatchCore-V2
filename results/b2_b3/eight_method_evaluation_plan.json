@@ -1,0 +1,24 @@
+{
+  "status": "protocol preparation only; final test not evaluated in this phase",
+  "methods": [
+    "Vanilla", "Vanilla+B2-A", "Vanilla+B2-B", "Vanilla+B2-C",
+    "Vanilla+B3", "Vanilla+B2-A+B3", "Vanilla+B2-B+B3", "Vanilla+B2-C+B3"
+  ],
+  "paired_design": {
+    "same_original_test_image_and_condition_across_methods": true,
+    "share_each_B2_score_and_heatmap_between_B2_and_B2+B3": true,
+    "bootstrap_unit": "original image, clustered across its photometric transformations; stratify by category and normal/anomaly status",
+    "report": ["category", "condition", "photometric_family", "severity", "macro", "micro with clustered uncertainty"],
+    "metrics": ["image AUROC", "average precision", "FPR", "FNR", "precision", "recall", "specificity", "F1", "pixel AUROC", "AUPRO", "latency p50/p95", "calibration time", "memory size"],
+    "failure_analysis": ["false positives", "false negatives", "score and threshold margins", "localization maps", "paired per-image method differences"],
+    "selection_on_final_test": false
+  },
+  "target_normal_data_budget_by_category": {
+    "bottle": {"reference": 99, "target_b2": 20, "target_b3": 50, "vanilla_additional": 0, "b2_a_or_c_only": 20, "b2_b_batch_fit": 0, "b3_only": 50, "b2_a_or_c_plus_b3_distinct": 70, "b2_b_plus_b3_distinct": 50},
+    "grid": {"reference": 154, "target_b2": 20, "target_b3": 50, "vanilla_additional": 0, "b2_a_or_c_only": 20, "b2_b_batch_fit": 0, "b3_only": 50, "b2_a_or_c_plus_b3_distinct": 70, "b2_b_plus_b3_distinct": 50},
+    "toothbrush": {"reference": 26, "target_b2": 5, "target_b3": 19, "vanilla_additional": 0, "b2_a_or_c_only": 5, "b2_b_batch_fit": 0, "b3_only": 19, "b2_a_or_c_plus_b3_distinct": 24, "b2_b_plus_b3_distinct": 19}
+  },
+  "budget_note": "B2-B uses each query image's own spatial statistics and has no target batch fitting set. The counts above are distinct normal images consumed for fitting/calibration; reference images are separately listed and shared. This plan is descriptive and does not claim equal-cost methods.",
+  "methods_not_yet_evaluated_in_final_phase": ["Vanilla+B2-A+B3", "Vanilla+B2-B+B3", "Vanilla+B2-C+B3"],
+  "remaining_protocol_items": ["QR1 feature-shift association", "QR2 ranking versus calibration", "QR3 ablation and contribution", "QR4 target-count sensitivity n in {0,1,5,20,50}", "QR5 p95 latency and calibration/memory cost", "QR6 non-photometric shifts", "paired clustered bootstrap", "multiple seeds for stochastic components", "required ablations", "external MVTec AD 2 validation subject to access"]
+}

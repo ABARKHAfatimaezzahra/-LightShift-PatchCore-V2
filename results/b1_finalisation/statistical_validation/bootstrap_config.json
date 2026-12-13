@@ -1,0 +1,14 @@
+{
+  "n_replicates": 5000,
+  "seed": 20261214,
+  "scopes": [
+    "photometric_shifts",
+    "all_conditions",
+    "neutral_conditions"
+  ],
+  "resampling_unit": "original_mvtec_test_image_cluster",
+  "stratification": "category x (normal vs abnormal)",
+  "pvalue_method": "paired_two_sided_bootstrap_with_plus_one_continuity_correction",
+  "multiplicity_adjustment": "Step-down Holm-Bonferroni across pre-registered primary_confirmatory contrasts (8 contrasts) and separately across primary_interaction terms (5 interactions) per (scope, category, metric)",
+  "uncertainty_scope_note": "Bootstrap intervals capture finite test-set sampling uncertainty at fixed calibrated thresholds; they do NOT capture calibration-sample variance or memory-bank construction variance. A 95% CI containing zero is NOT proof of statistical equivalence."
+}

@@ -1,0 +1,9 @@
+study_id,title,status,data_provenance,elapsed_seconds,n_csv_files,n_json_files,n_png_figures,directory
+sample_size,QR4 — Influence de la taille de calibration n,completed,reused_historical_target_b3_calibration_scores_and_paired_test_scores,17.84,6,1,6,results/b3_extended/sample_size
+beta_analysis,"Analyse statistique théorique par loi Beta(n+1-k, k)",completed,exact_analytical_mathematical_derivation,9.662,4,1,5,results/b3_extended/beta_analysis
+monte_carlo,Simulations Monte-Carlo de validation conforme,completed,synthetic_monte_carlo_simulation,10.35,2,1,4,results/b3_extended/monte_carlo
+alpha_sensitivity,Analyse exploratoire de sensibilité à alpha,completed,reused_historical_target_b3_calibration_scores_and_paired_test_scores,14.414,3,1,5,results/b3_extended/alpha_sensitivity
+toothbrush_analysis,Analyse diagnostique approfondie de Toothbrush,completed,reused_historical_calibration_and_test_scores_no_threshold_modified,19.402,8,1,6,results/b3_extended/toothbrush_analysis
+bootstrap,Validation statistique par bootstrap apparié en grappes,completed,reused_historical_8_method_paired_test_predictions,15.927,3,1,4,results/b3_extended/bootstrap
+contamination,Robustesse face à la contamination (simulation statistique),completed_statistical_simulation,statistical_simulation_no_independent_anomaly_split,5.85,2,1,3,results/b3_extended/contamination
+post_calibration_drift,Dérive photométrique après calibration (matrices 25×25),completed,reused_historical_target_b3_calibration_thresholds_and_paired_test_scores,15.396,4,1,5,results/b3_extended/post_calibration_drift

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "phase": "Phase_D_Multiseed_Option_A_Complete",
+  "frozen_at_utc": "2026-12-12T23:26:03.811474+00:00",
+  "test_data_accessed_at_freeze": false,
+  "phase_c_reference_commit": "8ad952098ed4ffb85706d50a1cdff0728a16c23b",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "reused_seed": 42,
+  "new_seeds": [
+    123,
+    456
+  ],
+  "categories": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "bank_families": [
+    "Vanilla",
+    "B1"
+  ],
+  "alignments": [
+    "None",
+    "B2-A",
+    "B2-B",
+    "B2-C"
+  ],
+  "methods_16": [
+    "Vanilla",
+    "Vanilla+B2-A",
+    "Vanilla+B2-B",
+    "Vanilla+B2-C",
+    "Vanilla+B3",
+    "Vanilla+B2-A+B3",
+    "Vanilla+B2-B+B3",
+    "Vanilla+B2-C+B3",
+    "B1",
+    "B1+B2-A",
+    "B1+B2-B",
+    "B1+B2-C",
+    "B1+B3",
+    "B1+B2-A+B3",
+    "B1+B2-B+B3",
+    "B1+B2-C+B3"
+  ],
+  "source_stats_mode": "original_reference",
+  "b2_source_threshold_mode": "shared_family_source",
+  "alpha": 0.05,
+  "conformal_rule": "k = ceil((n+1)*(1-alpha)); +inf if k > n; strict score > threshold",
+  "memory_budgets_rows": {
+    "bottle": 7761,
+    "grid": 12073,
+    "toothbrush": 2038
+  },
+  "feature_dim": 384,
+  "backbone": "ResNet18 (layer2 + layer3, ImageNet pretrained, frozen)",
+  "stochastic_components_varying_by_seed": [
+    "Gaussian random projection matrix (384 x 32): torch.Generator().manual_seed(seed)",
+    "Greedy coreset initial index: np.random.default_rng(seed).integers(0, n)",
+    "B1 balanced photometric augmentation assignment & shuffle: random.Random(seed)"
+  ],
+  "fixed_invariants": [
+    "Exact same 5 disjoint train partitions (artifacts/*_splits.csv)",
+    "Exact same test images (203) and 25 photometric conditions",
+    "Exact same ResNet18 frozen backbone, layer2+layer3, Resize(224,224), ImageNet norm",
+    "Exact same memory budgets (7761/12073/2038 x 384 float32) and target budgets",
+    "Exact same 159 historical B2 alignment statistics (original_reference, independent of memory banks)",
+    "Exact same 1-NN brute Euclidean scoring, metric definitions, and 3-scope aggregations"
+  ],
+  "expected_volumes": {
+    "n_seeds": 3,
+    "n_methods_per_seed": 16,
+    "n_seed_method_pairs": 48,
+    "n_condition_rows_total": 3600,
+    "n_decisions_total": 243600,
+    "n_decisions_reused_seed42": 81200,
+    "n_decisions_new_seeds_123_456": 162400
+  },
+  "splits_sha256": {
+    "bottle": "ef673c2e44baad704eb8adea449796e4888ce518a5d5525bf950b3e4688bc8b8",
+    "grid": "2a88f923a8240cf075f3711110eee395faf403754ba3a08c080a3b3a6da287d4",
+    "toothbrush": "fd3f19562adb2c9dd9e42ddb9d1cb51e51c81921531964b3c18e6439a5f286b0"
+  },
+  "seed42_banks_sha256": {
+    "bottle_vanilla": "ed3c10fdebdda19720a850ef9f327c8d50413c16338631ff1df7ce4b27dd1ec6",
+    "bottle_b1": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+    "grid_vanilla": "1f3c3464ee5349eb4331c9796b3664b898ab163a35f410c59f00fb7d87a43483",
+    "grid_b1": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a",
+    "toothbrush_vanilla": "ce608404a8759077290777aa20283e6cec31fad408baee94d0103f81a15c1524",
+    "toothbrush_b1": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0"
+  },
+  "protocol_sha256": "da551922cba0acebe1cbdf05f867909eb4ed50846a0461defc610148af3e1c14"
+}

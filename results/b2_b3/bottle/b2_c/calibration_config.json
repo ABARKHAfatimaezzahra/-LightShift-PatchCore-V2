@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "category": "bottle",
+  "methods": {
+    "b2_a": "PatchCore+B2-A+SplitConformal-B3",
+    "b2_b": "PatchCore+B2-B+SplitConformal-B3",
+    "b2_c": "PatchCore+B2-C+SplitConformal-B3"
+  },
+  "alpha": 0.05,
+  "seed": 42,
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "source_split": "reference",
+  "target_fit_split": "target_b2",
+  "calibration_split": "target_b3",
+  "test_used": false,
+  "counts": {
+    "reference": 99,
+    "target_b2": 20,
+    "target_b3": 50
+  },
+  "backbone": "Torchvision ResNet18_Weights.DEFAULT (IMAGENET1K_V1)",
+  "features": [
+    "layer2",
+    "layer3"
+  ],
+  "input_size": [
+    224,
+    224
+  ],
+  "memory_bank_path": "artifacts/bottle_memory_bank.pt",
+  "memory_bank_sha256": "ed3c10fdebdda19720a850ef9f327c8d50413c16338631ff1df7ce4b27dd1ec6",
+  "memory_bank_rebuilt": false,
+  "scoring": "max Euclidean distance to 1-NN over 784 pooled patches",
+  "threshold_rule": "k=ceil((n+1)*(1-alpha)); kth ascending score; +inf if k>n",
+  "decision_rule": "anomaly_score > threshold",
+  "b2_a_low_variance": "target channel std <= 1e-4 leaves feature channel unchanged",
+  "b2_b_low_variance": "per-image channel spatial std <= 1e-4 leaves feature channel unchanged",
+  "coral_regularization": "ridge=max(1e-8, 1e-3*mean(diag(source_covariance))); eigh negative eigenvalues clamped to zero",
+  "variant": "b2_c"
+}

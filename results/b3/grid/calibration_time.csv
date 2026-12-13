@@ -1,0 +1,26 @@
+category,method,transformation,factor,n,elapsed_seconds,scope,seed
+grid,PatchCore-Vanilla+SplitConformal-B3,Brightness,0.5,50,14.855466700159013,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Brightness,0.7,50,15.81450659991242,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.0,50,14.518905099947006,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.3,50,9.0457643000409,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.5,50,8.146264199865982,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Contrast,0.5,50,8.142383000114933,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Contrast,0.7,50,8.285720999818295,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.0,50,8.141276999842376,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.3,50,8.645716600120068,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.5,50,8.255873700138181,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Gamma,0.5,50,9.780731899896637,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Gamma,0.7,50,10.255500699859113,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Gamma,1.0,50,9.823024599812925,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Gamma,1.5,50,10.60166719998233,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Gamma,2.0,50,9.806960700079799,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,-0.3,50,9.226352500030771,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,-0.15,50,8.812582300044596,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.0,50,8.797762000001967,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.15,50,9.316060199867934,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.3,50,9.494478899985552,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.0,50,9.836471799993888,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.2,50,9.50045290007256,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.4,50,9.394341100007296,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.6,50,10.074846199946478,target_b3 image scoring; excludes model/knn loading and file writing,42
+grid,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.8,50,12.193617600016296,target_b3 image scoring; excludes model/knn loading and file writing,42

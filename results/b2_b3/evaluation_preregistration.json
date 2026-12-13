@@ -1,0 +1,46 @@
+{
+  "created_date": "2026-12-08",
+  "phase": "B2 plus split-conformal B3 calibration; no final-test evaluation",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "After fixing a B2 variant, calibrating its aligned scores on disjoint target_b3 images may reduce false positives relative to using a threshold not calibrated to the aligned score distribution.",
+      "status": "hypothesis; not a result"
+    },
+    {
+      "id": "H2",
+      "statement": "B2 changes PatchCore scores and anomaly maps; B3 changes only the decision threshold and binary decision when applied to those fixed B2 scores.",
+      "status": "hypothesis to verify numerically"
+    },
+    {
+      "id": "H3",
+      "statement": "B2 plus B3 may limit the recall loss observed with Vanilla plus B3, particularly for Grid, but no improvement is assumed.",
+      "status": "hypothesis; no performance claim"
+    },
+    {
+      "id": "H4",
+      "statement": "Finite-sample empirical FPR can exceed alpha on an observed target_b3 calibration sample; the conformal statement is marginal under exchangeability, not a per-condition deterministic cap.",
+      "status": "methodological caveat"
+    }
+  ],
+  "protocol": {
+    "categories": ["bottle", "grid", "toothbrush"],
+    "variants": ["b2_a", "b2_b", "b2_c"],
+    "conditions": 25,
+    "alpha": 0.05,
+    "feature_extractor": "Torchvision ResNet18_Weights.DEFAULT / IMAGENET1K_V1",
+    "layers": ["layer2", "layer3"],
+    "input_size": [224, 224],
+    "memory_bank": "existing Vanilla coreset; do not rebuild",
+    "b2_source_split": "reference",
+    "b2_target_fit_split": "target_b2 (B2-A and B2-C only)",
+    "b2_b_target_fit": "per-image spatial channel statistics only",
+    "conformal_calibration_split": "target_b3, disjoint from target_b2",
+    "test_final_opened_or_used": false,
+    "threshold_rule": "ascending k-th order statistic, k=ceil((n+1)*(1-alpha)); +inf if k>n",
+    "decision_rule": "anomaly_score > threshold",
+    "planned_scores": 8925,
+    "planned_thresholds": 225
+  },
+  "selection_rule": "No hyperparameter selection and no test-final access in this phase. Existing B2 equations and Vanilla memory banks are fixed."
+}

@@ -1,0 +1,26 @@
+category,transformation,factor,condition_slug,n_images,reused_checkpoint,elapsed_seconds,median_total_ms
+toothbrush,Brightness,0.5,brightness_0p5,19,True,4.4201,146.32650000021383
+toothbrush,Brightness,0.7,brightness_0p7,19,True,4.2332,144.48570000013206
+toothbrush,Brightness,1.0,brightness_1,19,True,3.9806,146.19459999994433
+toothbrush,Brightness,1.3,brightness_1p3,19,True,4.1539,141.58309999993435
+toothbrush,Brightness,1.5,brightness_1p5,19,True,4.139,140.61889999993582
+toothbrush,Contrast,0.5,contrast_0p5,19,True,4.6003,151.05270000003657
+toothbrush,Contrast,0.7,contrast_0p7,19,True,5.0321,157.72980000019743
+toothbrush,Contrast,1.0,contrast_1,19,True,4.3875,157.74519999968106
+toothbrush,Contrast,1.3,contrast_1p3,19,True,4.8542,162.71089999963806
+toothbrush,Contrast,1.5,contrast_1p5,19,True,4.6199,146.94379999991725
+toothbrush,Gamma,0.5,gamma_0p5,19,True,4.4993,110.48359999995228
+toothbrush,Gamma,0.7,gamma_0p7,19,True,4.9912,116.68490000010934
+toothbrush,Gamma,1.0,gamma_1,19,True,4.3937,124.00789999992412
+toothbrush,Gamma,1.5,gamma_1p5,19,True,4.8543,94.14920000017446
+toothbrush,Gamma,2.0,gamma_2,19,True,4.7228,126.61759999991772
+toothbrush,Color Temperature,-0.3,color_temperature_m0p3,19,True,4.5077,130.2325000001474
+toothbrush,Color Temperature,-0.15,color_temperature_m0p15,19,True,4.3377,127.66710000005332
+toothbrush,Color Temperature,0.0,color_temperature_0,19,True,4.2284,126.30269999999656
+toothbrush,Color Temperature,0.15,color_temperature_0p15,19,True,4.3124,125.24249999978564
+toothbrush,Color Temperature,0.3,color_temperature_0p3,19,True,4.2329,122.76800000017828
+toothbrush,Directional Shading,0.0,directional_shading_0,19,True,4.4378,113.02699999987452
+toothbrush,Directional Shading,0.2,directional_shading_0p2,19,True,4.3244,102.20460000027742
+toothbrush,Directional Shading,0.4,directional_shading_0p4,19,True,4.6698,125.09959999988496
+toothbrush,Directional Shading,0.6,directional_shading_0p6,19,True,4.3551,106.2869000002138
+toothbrush,Directional Shading,0.8,directional_shading_0p8,19,True,4.5106,120.28820000023188

@@ -1,0 +1,26 @@
+category,variant,transformation,factor,n,elapsed_seconds,scope,seed
+grid,b2_c,Brightness,0.5,50,20.51187390019186,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Brightness,0.7,50,21.176238700049,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Brightness,1.0,50,21.01561880018562,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Brightness,1.3,50,21.99877639999613,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Brightness,1.5,50,21.65873230015859,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Contrast,0.5,50,20.24234479991719,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Contrast,0.7,50,17.963769299909472,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Contrast,1.0,50,17.645777399884537,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Contrast,1.3,50,18.643987599993125,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Contrast,1.5,50,20.434308300027624,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Gamma,0.5,50,24.432337100151926,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Gamma,0.7,50,24.36946179997176,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Gamma,1.0,50,22.339204099960625,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Gamma,1.5,50,23.732848500134423,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Gamma,2.0,50,24.645417700055987,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Color Temperature,-0.3,50,23.697542399866503,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Color Temperature,-0.15,50,21.770933100022376,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Color Temperature,0.0,50,22.45808690018021,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Color Temperature,0.15,50,22.00430419994518,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Color Temperature,0.3,50,20.971875099930912,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Directional Shading,0.0,50,22.25602289987728,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Directional Shading,0.2,50,21.229327999986708,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Directional Shading,0.4,50,23.49100299994461,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Directional Shading,0.6,50,23.37776060006581,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42
+grid,b2_c,Directional Shading,0.8,50,21.51576970005408,shared target_b3 feature extraction plus scoring for all three B2 variants; excludes B2 statistic fitting and model/bank loading; not additive across variants,42

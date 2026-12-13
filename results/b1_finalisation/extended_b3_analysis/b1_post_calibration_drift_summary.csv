@@ -1,0 +1,13 @@
+category,method,b2_alignment_drift_scope,matched_diagonal_perturbed_fpr,all_off_diagonal_600_fpr,all_off_diagonal_pct_gt_alpha,neutral_cal_to_perturbed_eval_fpr,neutral_cal_to_perturbed_pct_gt_alpha
+bottle,B1+B3,b3_threshold_only_no_target_b2_stats,0.0425,0.11133333333333333,0.3016666666666667,0.16,0.45
+bottle,B1+B2-A+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.035,0.06091666666666669,0.23666666666666666,0.13499999999999998,0.5
+bottle,B1+B2-B+B3,b3_threshold_only_no_target_b2_stats,0.025000000000000005,0.07091666666666666,0.25,0.12749999999999997,0.55
+bottle,B1+B2-C+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.045,0.11900000000000001,0.38,0.3350000000000001,0.95
+grid,B1+B3,b3_threshold_only_no_target_b2_stats,0.040476190476190485,0.12468253968253969,0.34,0.24761904761904757,0.7
+grid,B1+B2-A+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.04761904761904763,0.07174603174603174,0.19666666666666666,0.09523809523809523,0.35
+grid,B1+B2-B+B3,b3_threshold_only_no_target_b2_stats,0.0,0.001111111111111111,0.0,0.0,0.0
+grid,B1+B2-C+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.02142857142857143,0.02436507936507936,0.13666666666666666,0.014285714285714285,0.05
+toothbrush,B1+B3,b3_threshold_only_no_target_b2_stats,0.19583333333333333,0.3269444444444444,0.9583333333333334,0.5,1.0
+toothbrush,B1+B2-A+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.21249999999999997,0.30041666666666667,0.9883333333333333,0.4625,1.0
+toothbrush,B1+B2-B+B3,b3_threshold_only_no_target_b2_stats,0.16666666666666666,0.19680555555555557,0.9783333333333334,0.2125,1.0
+toothbrush,B1+B2-C+B3,b3_threshold_only_b2_stats_matched_to_eval_condition,0.004166666666666667,0.012361111111111111,0.11,0.025,0.2

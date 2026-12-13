@@ -1,0 +1,64 @@
+{
+  "status": "pre-registered before new eight-method test inference",
+  "created_date": "2026-12-08",
+  "authorization": "explicit user authorization in current mission",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "After fixing a B2 variant, calibrating its aligned scores on disjoint target_b3 images may reduce false positives relative to using a threshold not calibrated to the aligned score distribution.",
+      "status": "hypothesis; not a result"
+    },
+    {
+      "id": "H2",
+      "statement": "B2 changes PatchCore scores and anomaly maps; B3 changes only the decision threshold and binary decision when applied to those fixed B2 scores.",
+      "status": "hypothesis to verify numerically"
+    },
+    {
+      "id": "H3",
+      "statement": "B2 plus B3 may limit the recall loss observed with Vanilla plus B3, particularly for Grid, but no improvement is assumed.",
+      "status": "hypothesis; no performance claim"
+    },
+    {
+      "id": "H4",
+      "statement": "Finite-sample empirical FPR can exceed alpha on an observed target_b3 calibration sample; the conformal statement is marginal under exchangeability, not a per-condition deterministic cap.",
+      "status": "methodological caveat"
+    }
+  ],
+  "methods": [
+    "Vanilla",
+    "Vanilla+B2-A",
+    "Vanilla+B2-B",
+    "Vanilla+B2-C",
+    "Vanilla+B3",
+    "Vanilla+B2-A+B3",
+    "Vanilla+B2-B+B3",
+    "Vanilla+B2-C+B3"
+  ],
+  "categories": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "images": {
+    "bottle": 83,
+    "grid": 78,
+    "toothbrush": 42
+  },
+  "conditions_per_category": 25,
+  "expected_image_condition_rows": 5075,
+  "expected_aligned_b2_scores": 15225,
+  "expected_method_decisions": 40600,
+  "thresholds_fixed": true,
+  "b2_statistics_fixed": true,
+  "memory_banks_fixed": true,
+  "parameter_or_method_selection_on_test": false,
+  "b2_only_threshold": "existing artifacts/<category>_threshold.json (source Vanilla threshold), strict score > threshold",
+  "b2_b3_threshold": "fixed, condition-keyed conformal threshold from target_b3 calibration; never refitted",
+  "vanilla_and_vanilla_b3": "reuse only after exact test path/condition/threshold/config checks",
+  "macro": "mean across conditions within category; equal-weight category means globally",
+  "micro": "pooled image-condition confusion counts; originals repeat across transformations and are not independent",
+  "bootstrap_unit": "original image, clustered across its photometric transformations; stratify by category and normal/anomaly status",
+  "ranking": "image AUROC and AP per condition; global summary macro only (no cross-category raw-score micro AUROC)",
+  "pixel": "Pixel AUROC plus AUPRO max_fpr=0.30, 200 thresholds, using fixed masks and stored maps",
+  "test_final_used_for_calibration_or_selection": false
+}

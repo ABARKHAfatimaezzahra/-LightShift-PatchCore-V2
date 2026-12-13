@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "phase": "b1_eight_methods_test_evaluation",
+  "category": "toothbrush",
+  "alpha": 0.05,
+  "source_stats_mode": "original_reference",
+  "b2_source_threshold_mode": "shared_b1_source",
+  "b1_source_threshold": 1.7427770376205445,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.7427770376205445,
+    "b1_b2_a": 1.7301612377166748,
+    "b1_b2_b": 1.8210613250732421,
+    "b1_b2_c": 2.306436824798584
+  },
+  "n_test_images": 42,
+  "n_conditions": 25,
+  "n_prediction_rows_long": 8400,
+  "n_metric_rows": 200,
+  "memory_bank_path": "artifacts/toothbrush_memory_bank_b1.pt",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "memory_bank_shape": [
+    2038,
+    384
+  ],
+  "test_used_for_calibration_or_selection": false,
+  "invariance_all_exact_zero": true
+}

@@ -1,0 +1,26 @@
+category,transformation,factor,condition_slug,n_images,reused_checkpoint,elapsed_seconds,median_total_ms
+grid,Brightness,0.5,brightness_0p5,50,True,27.2219,475.0955999998041
+grid,Brightness,0.7,brightness_0p7,50,True,25.5039,458.0379000001358
+grid,Brightness,1.0,brightness_1,50,True,25.6186,465.93475000008766
+grid,Brightness,1.3,brightness_1p3,50,True,28.5591,487.3614999999063
+grid,Brightness,1.5,brightness_1p5,50,True,26.0087,470.76815000013994
+grid,Contrast,0.5,contrast_0p5,50,True,24.3277,430.118850000099
+grid,Contrast,0.7,contrast_0p7,50,True,23.6497,421.8736999998782
+grid,Contrast,1.0,contrast_1,50,True,23.5492,428.82220000001325
+grid,Contrast,1.3,contrast_1p3,50,True,24.1487,425.10375000006206
+grid,Contrast,1.5,contrast_1p5,50,True,24.2421,431.8601499999204
+grid,Gamma,0.5,gamma_0p5,50,True,24.6983,411.24325000009776
+grid,Gamma,0.7,gamma_0p7,50,True,35.112,503.97130000010293
+grid,Gamma,1.0,gamma_1,50,True,27.0682,449.230949999901
+grid,Gamma,1.5,gamma_1p5,50,True,29.1467,440.7706499998767
+grid,Gamma,2.0,gamma_2,50,True,26.8672,445.32140000001164
+grid,Color Temperature,-0.3,color_temperature_m0p3,50,True,27.7735,478.95455000002585
+grid,Color Temperature,-0.15,color_temperature_m0p15,50,True,28.0598,480.0273499997729
+grid,Color Temperature,0.0,color_temperature_0,50,True,26.1445,448.0253500000799
+grid,Color Temperature,0.15,color_temperature_0p15,50,True,25.8202,446.39760000018214
+grid,Color Temperature,0.3,color_temperature_0p3,50,True,26.0688,455.5324999998902
+grid,Directional Shading,0.0,directional_shading_0,50,True,30.6051,500.80594999985806
+grid,Directional Shading,0.2,directional_shading_0p2,50,True,29.9452,493.09770000013486
+grid,Directional Shading,0.4,directional_shading_0p4,50,True,29.6779,487.95510000013564
+grid,Directional Shading,0.6,directional_shading_0p6,50,True,29.5,481.45560000011756
+grid,Directional Shading,0.8,directional_shading_0p8,50,True,28.5012,469.99604999996336

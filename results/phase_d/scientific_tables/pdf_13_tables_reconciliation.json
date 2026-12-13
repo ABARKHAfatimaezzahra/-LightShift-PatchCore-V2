@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "pdf_source": "reports/LightShift_Rapport_Avancement_Final.pdf",
+  "reconciliation": [
+    {
+      "pdf_table": "Tableau 1 (p. 7)",
+      "title": "Taille des banques nominales",
+      "status": "reconstructed_and_extended_to_16",
+      "generated_stem": "tab_budgets_memory_and_target"
+    },
+    {
+      "pdf_table": "Tableau 2 (p. 10)",
+      "title": "Effectifs des partitions nominales et test",
+      "status": "reconstructed_from_splits_csv",
+      "generated_stem": "tab_budgets_memory_and_target"
+    },
+    {
+      "pdf_table": "Tableau 3 (p. 10)",
+      "title": "Statistiques photométriques sur le train nominal",
+      "status": "static_dataset_metadata_not_evaluation_csv",
+      "generated_stem": null
+    },
+    {
+      "pdf_table": "Tableau 4 (p. 13)",
+      "title": "Facteurs de perturbation",
+      "status": "static_protocol_config_in_src_lighting_shift",
+      "generated_stem": null
+    },
+    {
+      "pdf_table": "Tableau 5 (p. 15)",
+      "title": "Performances Vanilla sous éclairage original",
+      "status": "reproduced_exact_from_baseline_csv",
+      "generated_stem": "tab_pdf05_vanilla_original_baseline"
+    },
+    {
+      "pdf_table": "Tableau 6 (p. 16)",
+      "title": "Réduction relative de dérive B2-A",
+      "status": "reconstructible_via_bottle_reconstructed_exports_and_b2_drift",
+      "generated_stem": null
+    },
+    {
+      "pdf_table": "Tableau 7 (p. 17)",
+      "title": "Bottle sous ombrage 0,8",
+      "status": "reproduced_and_extended_to_16",
+      "generated_stem": "tab_pdf07_bottle_shading_0p8"
+    },
+    {
+      "pdf_table": "Tableau 8 (p. 18)",
+      "title": "F1 initial, F1 oracle et gain",
+      "status": "reproduced_from_historical_oracle_csv",
+      "generated_stem": "tab_pdf08_oracle_f1_comparison"
+    },
+    {
+      "pdf_table": "Tableau 9 (p. 19)",
+      "title": "Performances macro sur conditions perturbées",
+      "status": "reproduced_and_extended_to_16_and_3seeds",
+      "generated_stem": "tab_16_methods_global_photometric_shifts"
+    },
+    {
+      "pdf_table": "Tableau 10 (p. 22)",
+      "title": "Bottle avant/après B3",
+      "status": "reproduced_and_extended_to_16",
+      "generated_stem": "tab_category_bottle_photometric_shifts"
+    },
+    {
+      "pdf_table": "Tableau 11 (p. 22)",
+      "title": "Grid avant/après B3 (incl. CORAL+B3 = 4,39 %)",
+      "status": "reproduced_and_extended_to_16",
+      "generated_stem": "tab_category_grid_photometric_shifts"
+    },
+    {
+      "pdf_table": "Tableau 12 (p. 22)",
+      "title": "Toothbrush avant/après B3",
+      "status": "reproduced_and_extended_to_16",
+      "generated_stem": "tab_category_toothbrush_photometric_shifts"
+    },
+    {
+      "pdf_table": "Tableau 13 (p. 27)",
+      "title": "Synthèse exigences, preuves et travaux restants",
+      "status": "superseded_by_PROFESSOR_FEEDBACK_RESPONSE_md",
+      "generated_stem": null
+    }
+  ]
+}

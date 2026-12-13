@@ -1,0 +1,198 @@
+{
+  "schema_version": 2,
+  "total_tables_generated": 19,
+  "include_phase_d": true,
+  "tables": [
+    {
+      "stem": "tab_16_methods_global_photometric_shifts",
+      "title": "16 configurations (seed 42) — 20 conditions perturbées (périmètre principal)",
+      "scope": "photometric_shifts",
+      "aggregation": "macro_equal_category_then_condition (3 catégories)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_16_methods_global_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_16_methods_global_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_16_methods_global_all_conditions",
+      "title": "16 configurations (seed 42) — 25 conditions complètes",
+      "scope": "all_conditions",
+      "aggregation": "macro_equal_category_then_condition (3 catégories)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_16_methods_global_all_conditions.md",
+      "latex": "results/phase_d/scientific_tables/tab_16_methods_global_all_conditions.tex"
+    },
+    {
+      "stem": "tab_16_methods_global_neutral_conditions",
+      "title": "16 configurations (seed 42) — 5 conditions neutres",
+      "scope": "neutral_conditions",
+      "aggregation": "macro_equal_category_then_condition (3 catégories)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_16_methods_global_neutral_conditions.md",
+      "latex": "results/phase_d/scientific_tables/tab_16_methods_global_neutral_conditions.tex"
+    },
+    {
+      "stem": "tab_category_bottle_photometric_shifts",
+      "title": "Bottle — 16 configurations (seed 42, photometric_shifts)",
+      "scope": "photometric_shifts (20 conditions perturbées)",
+      "aggregation": "macro_over_20_perturbed_conditions (bottle)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_by_category_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_category_bottle_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_category_bottle_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_category_grid_photometric_shifts",
+      "title": "Grid — 16 configurations (seed 42, photometric_shifts)",
+      "scope": "photometric_shifts (20 conditions perturbées)",
+      "aggregation": "macro_over_20_perturbed_conditions (grid)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_by_category_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_category_grid_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_category_grid_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_category_toothbrush_photometric_shifts",
+      "title": "Toothbrush — 16 configurations (seed 42, photometric_shifts)",
+      "scope": "photometric_shifts (20 conditions perturbées)",
+      "aggregation": "macro_over_20_perturbed_conditions (toothbrush)",
+      "source": "results/b1_finalisation/sixteen_methods/summary_by_category_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_category_toothbrush_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_category_toothbrush_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_budgets_memory_and_target",
+      "title": "Budgets mémoire et budgets de données cibles (16 configurations × 3 catégories)",
+      "scope": "structural_protocol",
+      "aggregation": "exact_per_category_and_configuration",
+      "source": "results/b1_finalisation/sixteen_methods/budgets_16_methods.csv",
+      "rows": 48,
+      "markdown": "results/phase_d/scientific_tables/tab_budgets_memory_and_target.md",
+      "latex": "results/phase_d/scientific_tables/tab_budgets_memory_and_target.tex"
+    },
+    {
+      "stem": "tab_ablation_b1_seed42_photometric_shifts",
+      "title": "Ablation B1 à budget égal (seed 42, photometric_shifts, Global Macro)",
+      "scope": "photometric_shifts",
+      "aggregation": "paired_factorial_difference_global_macro",
+      "source": "results/b1_finalisation/ablations/factorial_ablations.csv",
+      "rows": 8,
+      "markdown": "results/phase_d/scientific_tables/tab_ablation_b1_seed42_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_ablation_b1_seed42_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_bootstrap_primary_seed42",
+      "title": "Bootstrap apparié (seed 42, B = 5 000, Holm-Bonferroni)",
+      "scope": "photometric_shifts",
+      "aggregation": "paired_clustered_stratified_bootstrap_B5000_fixed_thresholds",
+      "source": "results/b1_finalisation/statistical_validation/bootstrap_paired_contrasts.csv",
+      "rows": 24,
+      "markdown": "results/phase_d/scientific_tables/tab_bootstrap_primary_seed42.md",
+      "latex": "results/phase_d/scientific_tables/tab_bootstrap_primary_seed42.tex"
+    },
+    {
+      "stem": "tab_pdf05_vanilla_original_baseline",
+      "title": "Reconstruction Tableau 5 PDF — Vanilla sous éclairage original",
+      "scope": "original_unperturbed_baseline",
+      "aggregation": "per_category_exact",
+      "source": "results/baseline/{bottle,grid,toothbrush}/baseline_metrics.csv",
+      "rows": 3,
+      "markdown": "results/phase_d/scientific_tables/tab_pdf05_vanilla_original_baseline.md",
+      "latex": "results/phase_d/scientific_tables/tab_pdf05_vanilla_original_baseline.tex"
+    },
+    {
+      "stem": "tab_pdf07_bottle_shading_0p8",
+      "title": "Reconstruction Tableau 7 PDF — Bottle sous ombrage 0,8 (16 méthodes)",
+      "scope": "single_condition: directional_shading_0p8",
+      "aggregation": "exact_condition_metrics (bottle, 83 images test)",
+      "source": "results/b1_finalisation/sixteen_methods/metrics_by_condition_16_methods.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_pdf07_bottle_shading_0p8.md",
+      "latex": "results/phase_d/scientific_tables/tab_pdf07_bottle_shading_0p8.tex"
+    },
+    {
+      "stem": "tab_pdf08_oracle_f1_comparison",
+      "title": "Reconstruction Tableau 8 PDF — F1 initial, F1 oracle et gain (exports globaux historiques)",
+      "scope": "historical_pre_b3_global_comparison",
+      "aggregation": "as_recorded_in_oracle_comparison_csv",
+      "source": "results/global_comparison/oracle_comparison.csv",
+      "rows": 300,
+      "markdown": "results/phase_d/scientific_tables/tab_pdf08_oracle_f1_comparison.md",
+      "latex": "results/phase_d/scientific_tables/tab_pdf08_oracle_f1_comparison.tex"
+    },
+    {
+      "stem": "tab_phase_d_multiseed_global_photometric_shifts",
+      "title": "Phase D — 16 configurations sur 3 graines (42, 123, 456) — 20 conditions perturbées",
+      "scope": "photometric_shifts",
+      "aggregation": "inter_seed_mean_std_K3_global_macro",
+      "source": "results/phase_d/statistical_validation/multiseed_method_summary_global.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_phase_d_multiseed_global_all_conditions",
+      "title": "Phase D — 16 configurations sur 3 graines (42, 123, 456) — 25 conditions",
+      "scope": "all_conditions",
+      "aggregation": "inter_seed_mean_std_K3_global_macro",
+      "source": "results/phase_d/statistical_validation/multiseed_method_summary_global.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_all_conditions.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_all_conditions.tex"
+    },
+    {
+      "stem": "tab_phase_d_per_seed_42_123_456_photometric_shifts",
+      "title": "Phase D — Résultats individuels des 3 graines (42, 123, 456) et IC Student 95 % (K=3, t=4,303)",
+      "scope": "photometric_shifts",
+      "aggregation": "per_seed_global_macro_and_student_t_df2",
+      "source": "results/phase_d/statistical_validation/multiseed_method_summary_global.csv",
+      "rows": 16,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_per_seed_42_123_456_photometric_shifts.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_per_seed_42_123_456_photometric_shifts.tex"
+    },
+    {
+      "stem": "tab_phase_d_multiseed_ablation_b1",
+      "title": "Phase D — Stabilité inter-graines des ablations B1 (photometric_shifts, Global Macro)",
+      "scope": "photometric_shifts",
+      "aggregation": "paired_per_seed_difference_K3",
+      "source": "results/phase_d/ablations/multiseed_factorial_ablations.csv",
+      "rows": 32,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_multiseed_ablation_b1.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_multiseed_ablation_b1.tex"
+    },
+    {
+      "stem": "tab_phase_d_multiseed_bootstrap_contrasts",
+      "title": "Phase D — Bootstrap apparié en grappes d'images sur la moyenne des 3 graines (B = 5 000, Holm-Bonferroni)",
+      "scope": "photometric_shifts",
+      "aggregation": "paired_original_image_clustered_bootstrap_3seeds_B5000",
+      "source": "results/phase_d/statistical_validation/multiseed_bootstrap_paired_contrasts.csv",
+      "rows": 30,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_multiseed_bootstrap_contrasts.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_multiseed_bootstrap_contrasts.tex"
+    },
+    {
+      "stem": "tab_phase_d_grid_recall_by_defect_type",
+      "title": "Phase D — Diagnostic Grid : Recall (%) par type de défaut (8 méthodes B3, photometric_shifts)",
+      "scope": "photometric_shifts (grid, 57 anomalies × 20 conditions)",
+      "aggregation": "exact_recall_per_defect_type",
+      "source": "results/phase_d/grid_diagnostics/grid_fn_by_defect_type.csv",
+      "rows": 8,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_grid_recall_by_defect_type.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_grid_recall_by_defect_type.tex"
+    },
+    {
+      "stem": "tab_phase_d_coral_exploratory_ablations_grid",
+      "title": "Phase D — Ablations diagnostiques exploratoires CORAL sur Grid (B1, moy. 3 conditions)",
+      "scope": "exploratory_3_conditions: brightness_1, brightness_0p5, directional_shading_0p8",
+      "aggregation": "mean_over_3_diagnostic_conditions (exploratory only)",
+      "source": "results/phase_d/grid_diagnostics/coral_diagnostic_ablation_results.csv",
+      "rows": 12,
+      "markdown": "results/phase_d/scientific_tables/tab_phase_d_coral_exploratory_ablations_grid.md",
+      "latex": "results/phase_d/scientific_tables/tab_phase_d_coral_exploratory_ablations_grid.tex"
+    }
+  ],
+  "pdf_13_tables_reconciliation_file": "results/phase_d/scientific_tables/pdf_13_tables_reconciliation.json"
+}

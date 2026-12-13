@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "dpi": 300,
+  "total_figures": 15,
+  "figures": [
+    {
+      "filename": "fig01_global_16_methods_overview.png",
+      "title": "Global 16-Configuration Multi-Metric Comparison",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "recall",
+        "f1_score",
+        "image_auroc",
+        "pixel_auroc",
+        "aupro"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts (20 perturbed conditions)",
+      "categories": "Bottle, Grid, Toothbrush (macro)",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "Methods differ in unlabeled target-domain budgets (0 vs 20/50/70 images); macro hides category heterogeneity."
+    },
+    {
+      "filename": "fig02_fpr_recall_tradeoff_16_methods.png",
+      "title": "FPR vs Recall Trade-off across 16 Configurations",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "recall"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Bottle, Grid, Toothbrush (macro)",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "Lower FPR alone does not indicate superiority if accompanied by severe Recall collapse (e.g. Grid B2-B/C)."
+    },
+    {
+      "filename": "fig03_by_category_16_methods.png",
+      "title": "Category-Level FPR, Recall, F1, and Image AUROC (16 Configurations)",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_by_category_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "recall",
+        "f1_score",
+        "image_auroc"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Bottle, Grid, Toothbrush (separate rows)",
+      "aggregation": "macro_over_20_perturbed_conditions",
+      "interpretation_limits": "Toothbrush has only n_target_b3=19 (k=19 max threshold) and 12 normal test images (FPR step 1/12=8.33%)."
+    },
+    {
+      "filename": "fig04_heatmap_fpr_method_condition.png",
+      "title": "FPR Heatmap (16 Methods x 20 Perturbed Conditions)",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/metrics_by_condition_16_methods.csv",
+      "metrics": [
+        "fpr"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Macro over Bottle, Grid, Toothbrush",
+      "aggregation": "equal_average_across_3_categories_per_condition",
+      "interpretation_limits": "Averaging across categories can smooth out category-specific extreme failures (inspect per-category CSV)."
+    },
+    {
+      "filename": "fig05_heatmap_f1_method_condition.png",
+      "title": "F1_SCORE Heatmap (16 Methods x 20 Perturbed Conditions)",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/metrics_by_condition_16_methods.csv",
+      "metrics": [
+        "f1_score"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Macro over Bottle, Grid, Toothbrush",
+      "aggregation": "equal_average_across_3_categories_per_condition",
+      "interpretation_limits": "Averaging across categories can smooth out category-specific extreme failures (inspect per-category CSV)."
+    },
+    {
+      "filename": "fig06_heatmap_auroc_method_condition.png",
+      "title": "IMAGE_AUROC Heatmap (16 Methods x 20 Perturbed Conditions)",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/metrics_by_condition_16_methods.csv",
+      "metrics": [
+        "image_auroc"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Macro over Bottle, Grid, Toothbrush",
+      "aggregation": "equal_average_across_3_categories_per_condition",
+      "interpretation_limits": "Averaging across categories can smooth out category-specific extreme failures (inspect per-category CSV)."
+    },
+    {
+      "filename": "fig07_bootstrap_forest_primary_contrasts.png",
+      "title": "Bootstrap 95% CI Forest Plot for Primary Confirmatory Contrasts",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/statistical_validation/bootstrap_paired_contrasts.csv",
+      "metrics": [
+        "delta_fpr",
+        "delta_recall",
+        "delta_f1_score"
+      ],
+      "unit": "difference in proportion",
+      "scope": "photometric_shifts",
+      "categories": "Global Macro (Bottle, Grid, Toothbrush)",
+      "aggregation": "paired_original_image_clustered_bootstrap_B5000",
+      "interpretation_limits": "Captures test-set sampling uncertainty at fixed thresholds only; CI containing 0 is not proof of equivalence."
+    },
+    {
+      "filename": "fig08_by_photometric_family_key_methods.png",
+      "title": "FPR and F1-score by Photometric Shift Family",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_by_family_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "f1_score"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts (4 shifted factors per family)",
+      "categories": "Global Macro",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "Shows 8 key configurations (None and B2-A); see CSV for B2-B and B2-C."
+    },
+    {
+      "filename": "fig09_severity_response_vanilla_vs_b1.png",
+      "title": "Response by Photometric Severity (Vanilla vs B1)",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_by_severity_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "f1_score",
+        "image_auroc"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "all_conditions (severity 0=neutral to max)",
+      "categories": "Global Macro",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "Severity orders group heterogeneous photometric families at ordinal severity levels."
+    },
+    {
+      "filename": "fig10_vanilla_vs_b1_equal_budget.png",
+      "title": "Paired Vanilla vs B1 Comparison at Equal Memory Budget",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "recall",
+        "f1_score",
+        "image_auroc",
+        "pixel_auroc",
+        "aupro"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Global Macro",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "Memory bank size is identical (11.37 / 17.69 / 2.99 MiB), while B1 requires 2x offline reference extraction."
+    },
+    {
+      "filename": "fig11_b2_variants_comparison.png",
+      "title": "Comparison of B2 Alignment Variants with/without B1 and B3",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "metrics": [
+        "fpr",
+        "recall",
+        "f1_score",
+        "image_auroc"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Global Macro",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "B2-A and B2-C require target_b2 normal images (20/20/5); B2-B requires 0 target images."
+    },
+    {
+      "filename": "fig12_b3_impact_vanilla_vs_b1.png",
+      "title": "Impact of Conformal Calibration (B3) on Vanilla vs B1",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "metrics": [
+        "delta_fpr",
+        "delta_recall",
+        "delta_precision",
+        "delta_f1_score"
+      ],
+      "unit": "difference in proportion",
+      "scope": "photometric_shifts",
+      "categories": "Global Macro",
+      "aggregation": "macro_equal_category_then_condition",
+      "interpretation_limits": "B3 leaves Image AUROC, AP, Pixel AUROC, and AUPRO strictly invariant (delta = 0.0)."
+    },
+    {
+      "filename": "fig13_factorial_ablation_contrasts.png",
+      "title": "Factorial Ablation Contrasts: Isolated B1 Contribution",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/ablations/factorial_ablations.csv",
+      "metrics": [
+        "delta_fpr",
+        "delta_f1_score",
+        "delta_image_auroc"
+      ],
+      "unit": "difference in proportion",
+      "scope": "photometric_shifts",
+      "categories": "Global Macro",
+      "aggregation": "paired_factorial_difference_at_equal_memory_budget",
+      "interpretation_limits": "Green indicates favorable direction (lower FPR, higher F1/AUROC); verify statistical significance via bootstrap CIs."
+    },
+    {
+      "filename": "fig14_memory_and_latency_costs.png",
+      "title": "Memory Bank Size, Target Data Budgets, and Measured CPU Latency",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/sixteen_methods/budgets_16_methods.csv & test_eval/*/latency_metrics.csv",
+      "metrics": [
+        "bank_mib",
+        "n_target_b2",
+        "n_target_b3",
+        "cnn_median_ms",
+        "knn_4variants_median_ms",
+        "shared_total_median_ms"
+      ],
+      "unit": "MiB, image count, milliseconds",
+      "scope": "all_conditions",
+      "categories": "Bottle, Grid, Toothbrush",
+      "aggregation": "exact_budget_and_median_latency",
+      "interpretation_limits": "CPU-only timings (12 logical cores, no GPU); batched 4-variant k-NN amortizes overhead compared to 4 separate passes."
+    },
+    {
+      "filename": "fig15_b1_extended_b3_sensitivity.png",
+      "title": "B1 Extended B3 Sensitivity to Calibration Size n and Alpha",
+      "dpi": 300,
+      "source_data": "results/b1_finalisation/extended_b3_analysis/b1_sample_size_sensitivity_by_category.csv & b1_alpha_sensitivity_by_category.csv",
+      "metrics": [
+        "fpr",
+        "f1_score"
+      ],
+      "unit": "proportion [0, 1]",
+      "scope": "photometric_shifts",
+      "categories": "Bottle, Grid, Toothbrush",
+      "aggregation": "10_seed_subsampling_mean_std_and_macro_alpha_sweep",
+      "interpretation_limits": "Alpha != 0.05 is strictly exploratory; Toothbrush is capped at n=19 (threshold=+inf for n<=18 at alpha=0.05)."
+    }
+  ]
+}

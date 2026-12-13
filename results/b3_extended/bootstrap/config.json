@@ -1,0 +1,63 @@
+{
+  "study": "paired_clustered_bootstrap",
+  "status": "completed",
+  "data_provenance": "reused_historical_8_method_paired_test_predictions",
+  "n_replicates": 5000,
+  "base_seed": 20261213,
+  "seeds_by_scope_category": {
+    "photometric_shifts:bottle": 20261213,
+    "photometric_shifts:grid": 20261214,
+    "photometric_shifts:toothbrush": 20261215,
+    "all_conditions:bottle": 20261313,
+    "all_conditions:grid": 20261314,
+    "all_conditions:toothbrush": 20261315,
+    "neutral_conditions:bottle": 20261413,
+    "neutral_conditions:grid": 20261414,
+    "neutral_conditions:toothbrush": 20261415
+  },
+  "interval_type": "percentile_95_confidence_interval_[q2.5, q97.5]",
+  "resampling_unit": "Original test images clustered across all photometric conditions (53 normal + 150 anomaly = 203 images total; the 5,075 image-condition rows are NEVER treated as independent observations).",
+  "stratification": "Stratified by (category, normal vs anomaly label) to preserve defined FPR/Recall/Precision/F1 in every replicate.",
+  "pairing": "Exact same multinomial cluster weights applied simultaneously to all eight methods.",
+  "primary_pairs": [
+    {
+      "left": "Vanilla",
+      "right": "Vanilla+B3"
+    },
+    {
+      "left": "Vanilla+B2-A",
+      "right": "Vanilla+B2-A+B3"
+    },
+    {
+      "left": "Vanilla+B2-B",
+      "right": "Vanilla+B2-B+B3"
+    },
+    {
+      "left": "Vanilla+B2-C",
+      "right": "Vanilla+B2-C+B3"
+    }
+  ],
+  "secondary_pairs": [
+    {
+      "left": "Vanilla+B3",
+      "right": "Vanilla+B2-A+B3"
+    }
+  ],
+  "uncertainty_distinction": "Ce bootstrap conditionne sur les seuils calibrés historiques fixes : il quantifie uniquement l'incertitude d'échantillonnage du jeu de test fini, et NON la variance liée au tirage de l'échantillon de calibration target_b3 (étudiée par la loi Beta et QR4).",
+  "limitations": [
+    "Effectifs de grappes normales modestes (Bottle=20, Grid=21, Toothbrush=12) : les intervalles percentiles sur petits échantillons peuvent sous-estimer légèrement la couverture nominale.",
+    "Seuils et statistiques B2 fixés (conditionnels à la calibration historique) ; incertitude conjointe calibration+test non couverte par un seul bootstrap test.",
+    "Multiplicité des comparaisons (4 paires × 3 catégories × 4 métriques) : ne pas conclure à une supériorité statistique universelle sans prudence."
+  ],
+  "outputs": {
+    "detailed_csv": "bootstrap_method_cis.csv",
+    "paired_differences_csv": "bootstrap_paired_differences.csv",
+    "aggregated_csv": "bootstrap_primary_pairs_perturbed_summary.csv",
+    "figures": [
+      "figures/bootstrap_ci_metrics_global.png",
+      "figures/bootstrap_paired_differences_global.png",
+      "figures/bootstrap_paired_differences_by_category.png",
+      "figures/bootstrap_distributions_density.png"
+    ]
+  }
+}

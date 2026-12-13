@@ -1,0 +1,10 @@
+{
+  "verified_at_utc": "2026-12-12T22:49:49.474653+00:00",
+  "baseline_file": "results/b1_finalisation/historical_integrity_baseline.json",
+  "protected_file_count": 1801,
+  "missing_count": 0,
+  "mismatch_count": 0,
+  "all_intact": true,
+  "missing": [],
+  "mismatches": []
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-12-12T23:29:46.301595+00:00",
+  "status": "exploratory_diagnostic_only",
+  "replaces_historical_coral": false,
+  "warning": "Exploratory diagnostic on Grid only; never select best test parameters as an independent validation.",
+  "category": "grid",
+  "conditions": [
+    "brightness_1",
+    "brightness_0p5",
+    "directional_shading_0p8"
+  ],
+  "banks_tested": [
+    "Vanilla (seed 42)",
+    "B1 (seed 42)"
+  ],
+  "ablation_variants": [
+    {
+      "variant_id": "none_baseline",
+      "family": "None",
+      "ridge_scale": null,
+      "active_layers": "none"
+    },
+    {
+      "variant_id": "adabn_b2_a",
+      "family": "B2-A",
+      "ridge_scale": null,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "instancenorm_b2_b",
+      "family": "B2-B",
+      "ridge_scale": null,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-4_l2l3",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.0001,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-3_l2l3_historical",
+      "family": "CORAL_hist",
+      "ridge_scale": 0.001,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-2_l2l3",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.01,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-1_l2l3",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.1,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1p0_l2l3",
+      "family": "CORAL_diag",
+      "ridge_scale": 1.0,
+      "active_layers": "layer2+layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-3_layer2_only",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.001,
+      "active_layers": "layer2"
+    },
+    {
+      "variant_id": "coral_ridge_1e-3_layer3_only",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.001,
+      "active_layers": "layer3"
+    },
+    {
+      "variant_id": "coral_ridge_1e-1_layer2_only",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.1,
+      "active_layers": "layer2"
+    },
+    {
+      "variant_id": "coral_ridge_1e-1_layer3_only",
+      "family": "CORAL_diag",
+      "ridge_scale": 0.1,
+      "active_layers": "layer3"
+    }
+  ]
+}

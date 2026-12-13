@@ -1,0 +1,131 @@
+{
+  "category": "bottle",
+  "methods": [
+    "Vanilla",
+    "Vanilla+B2-A",
+    "Vanilla+B2-B",
+    "Vanilla+B2-C",
+    "Vanilla+B3",
+    "Vanilla+B2-A+B3",
+    "Vanilla+B2-B+B3",
+    "Vanilla+B2-C+B3"
+  ],
+  "run_device": "cpu",
+  "test_images": 83,
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "expected_rows": 2075,
+  "used_existing_vanilla_b3_predictions": true,
+  "b2_test_scores_computed": 6225,
+  "vanilla_threshold": 1.399990051984787,
+  "memory_bank_sha256": "ed3c10fdebdda19720a850ef9f327c8d50413c16338631ff1df7ce4b27dd1ec6",
+  "b2_calibration_config_sha256": {
+    "b2_a": "b75623d872be1ebac5ece0e2b70e838a0dd85405457ef3ea02b1bf450a9bf80c",
+    "b2_b": "dffa7187a50d9d6fe0b38bbd1952c6dc284b0ac4ef16616fc257e1cb7858861d",
+    "b2_c": "e90c5b5d4dd3cd48f285f8a47308ec12b360b788fe1dd218f3c559d1c6b11b9f"
+  },
+  "b3_calibration_thresholds_sha256": "9d5bccdcba35eb76febb0fb96568c28c5c4e917e1125ae71cbc3a0787d6b9209",
+  "test_used_for_calibration_or_selection": false,
+  "inference_timing_scope": "photometric transform and file decode excluded; preprocessing, ResNet feature extraction, B2 alignment, patch pooling, 1-NN scoring and anomaly-map interpolation included; model/bank loading excluded",
+  "prediction_pairing": "one score/map per B2 variant is reused for B2 and B2+B3 decisions"
+}

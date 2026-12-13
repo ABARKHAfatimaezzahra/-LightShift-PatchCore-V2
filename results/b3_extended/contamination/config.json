@@ -1,0 +1,90 @@
+{
+  "study": "contamination_robustness",
+  "status": "completed_statistical_simulation",
+  "data_provenance": "statistical_simulation_no_independent_anomaly_split",
+  "mvtec_test_anomalies_used": false,
+  "experimental_limitation_reason": "MVTec AD ne contient aucune partition d'images anormales indépendante du jeu de test final (train/ ne contient que des images good/). Conformément à la rigueur anti-fuite, aucune anomalie du test final n'a été détournée vers la calibration ; une simulation statistique reproductible est réalisée et explicitement identifiée comme telle.",
+  "mathematical_breakdown_rule": "Pour une calibration de taille n au rang k = ceil((n+1)(1-α)), le nombre de scores strictement supérieurs au rang k est n - k. Dès que le nombre d'anomalies contaminantes c >= n + 1 - k (soit c >= 1 pour n=19 et c >= 2 pour n=50 à α=0,05), si les scores anormaux dominent les scores normaux, le seuil conforme se place directement sur une anomalie, ce qui fait chuter brutalement le Recall et introduit massivement des FN.",
+  "sample_sizes": [
+    19,
+    20,
+    50,
+    100
+  ],
+  "nominal_rates": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "repetitions": 5000,
+  "base_seed": 20261214,
+  "seeds": [
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225,
+    20261226,
+    20261227,
+    20261228,
+    20261229,
+    20261230,
+    20261231,
+    20261232,
+    20261233,
+    20261234,
+    20261235,
+    20261236,
+    20261237,
+    20261238,
+    20261239,
+    20261240,
+    20261241,
+    20261242,
+    20261243,
+    20261244,
+    20261245,
+    20261246,
+    20261247,
+    20261248,
+    20261249,
+    20261250,
+    20261251,
+    20261252,
+    20261253,
+    20261254,
+    20261255,
+    20261256,
+    20261257,
+    20261258,
+    20261259,
+    20261260,
+    20261261
+  ],
+  "separation_regimes": [
+    "moderate_auroc_0p92",
+    "strong_auroc_0p98",
+    "very_strong_auroc_0p998"
+  ],
+  "limitations": [
+    "Simulation gaussienne paramétrique synthétique ; ne remplace pas une validation industrielle réelle avec anomalies de calibration indépendantes.",
+    "Pour n=19 et n=50, les taux nominaux de 5 % correspondent aux entiers exacts 1/19 (5,26 %) et 2/50 (4,00 %), documentés explicitement."
+  ],
+  "outputs": {
+    "detailed_csv": "contamination_simulation_detailed.csv",
+    "aggregated_csv": "contamination_simulation_strong_regime_summary.csv",
+    "figures": [
+      "figures/contamination_threshold_and_fpr.png",
+      "figures/contamination_recall_and_f1.png",
+      "figures/contamination_fn_introduced.png"
+    ]
+  }
+}

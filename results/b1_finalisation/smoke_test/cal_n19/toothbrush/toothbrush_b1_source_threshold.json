@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "category": "toothbrush",
+  "split": "calibration_source",
+  "num_calibration_images": 5,
+  "alpha": 0.05,
+  "quantile": 0.95,
+  "scoring": "max_nearest_neighbor_distance",
+  "decision_rule": "anomaly_score > threshold",
+  "source_stats_mode": "original_reference",
+  "memory_bank_path": "artifacts/toothbrush_memory_bank_b1.pt",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "memory_bank_shape": [
+    2038,
+    384
+  ],
+  "b1_source_threshold": 1.7427770376205445,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.7427770376205445,
+    "b1_b2_a": 1.7301612377166748,
+    "b1_b2_b": 1.8210613250732421,
+    "b1_b2_c": 2.306436824798584
+  },
+  "calibration_image_paths": [
+    "data/mvtec_ad/toothbrush/train/good/028.png",
+    "data/mvtec_ad/toothbrush/train/good/039.png",
+    "data/mvtec_ad/toothbrush/train/good/026.png",
+    "data/mvtec_ad/toothbrush/train/good/048.png",
+    "data/mvtec_ad/toothbrush/train/good/012.png"
+  ],
+  "test_data_opened": false
+}

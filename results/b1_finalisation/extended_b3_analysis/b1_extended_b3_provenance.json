@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "empirical_b1_studies": [
+    "alpha_sensitivity_all_4_b1_variants",
+    "sample_size_qr4_all_4_b1_variants",
+    "toothbrush_and_category_diagnostics",
+    "post_calibration_drift_25x25_all_4_b1_variants",
+    "contamination_breakdown_and_regime_mapping"
+  ],
+  "drift_scope_clarification": "For B1+B3 and B1+B2-B+B3 (no target_b2 stats), drift tests pure B3 threshold transfer across conditions. For B1+B2-A+B3 and B1+B2-C+B3, the evaluated test scores already use eval-condition target_b2 alignment stats while ONLY the B3 conformal threshold is transferred from cal_condition to eval_condition (joint stale-B2 + stale-B3 drift would require new CNN/kNN passes and is documented as future work).",
+  "reused_distribution_free_theory": "results/b3_extended/beta_analysis/, results/b3_extended/monte_carlo/, and results/b3_extended/contamination/ (unchanged; distribution-free for continuous exchangeable scores and exact finite-sample breakdown c >= n + 1 - k regardless of Memory Bank)",
+  "historical_b3_extended_modified": false
+}

@@ -1,0 +1,35 @@
+{
+  "study": "alpha_sensitivity",
+  "status": "completed",
+  "study_type": "exploratory_post_hoc_sensitivity_on_historical_test_scores",
+  "data_provenance": "reused_historical_target_b3_calibration_scores_and_paired_test_scores",
+  "primary_scientific_alpha": 0.05,
+  "alpha_selected_from_test": false,
+  "alphas_evaluated": [
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "seeds": [],
+  "finite_threshold_note": "Pour Toothbrush (n=19), α ∈ {0.01, 0.025} produit k=20 > 19 donc seuil = +∞ (FPR=0, Recall=0). Pour Bottle et Grid (n=50), α = 0.01 produit k=51 > 50 donc seuil = +∞.",
+  "limitations": [
+    "Analyse strictement exploratoire menée sur les scores du test historique ; α = 0,05 demeure l'unique configuration principale pré-enregistrée.",
+    "Aucune sélection d'hyperparamètre n'est autorisée à partir de ces courbes."
+  ],
+  "outputs": {
+    "detailed_csv": "alpha_sensitivity_detailed.csv",
+    "aggregated_by_category_csv": "alpha_sensitivity_by_category.csv",
+    "aggregated_global_csv": "alpha_sensitivity_global.csv",
+    "figures": [
+      "figures/alpha_vs_fpr.png",
+      "figures/alpha_vs_recall.png",
+      "figures/alpha_vs_f1.png",
+      "figures/alpha_vs_threshold.png",
+      "figures/fpr_vs_recall.png"
+    ]
+  }
+}

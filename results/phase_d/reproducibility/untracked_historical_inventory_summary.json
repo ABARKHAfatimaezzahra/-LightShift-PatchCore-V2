@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-12T23:34:56.455286+00:00",
+  "total_untracked_historical_files": 1498,
+  "total_size_mib": 3255.118,
+  "essential_files_total": 523,
+  "essential_mib_total": 110.885,
+  "summary_by_group": {
+    "results_b3": {
+      "total_files": 403,
+      "essential_files": 103,
+      "essential_mib": 14.711,
+      "reconstructible_or_checkpoint_files": 300,
+      "reconstructible_or_checkpoint_mib": 786.214
+    },
+    "results_b2_b3": {
+      "total_files": 1094,
+      "essential_files": 419,
+      "essential_mib": 90.877,
+      "reconstructible_or_checkpoint_files": 675,
+      "reconstructible_or_checkpoint_mib": 2358.02
+    },
+    "results_b3_extended_sample_size_detailed": {
+      "total_files": 1,
+      "essential_files": 1,
+      "essential_mib": 5.297,
+      "reconstructible_or_checkpoint_files": 0,
+      "reconstructible_or_checkpoint_mib": 0.0
+    }
+  },
+  "recommended_stabilization_strategy": "Commit essential CSV/JSON/alignment_stats (.pt) from results/b3/, results/b2_b3/, and results/b3_extended/sample_size/sample_size_detailed.csv in a dedicated stabilization commit (all individual files < 10 MiB, excluding *.npz test_maps which stay ignored by .gitignore), or distribute as a SHA-256-verified release archive paired with fresh-clone reconstruction commands."
+}

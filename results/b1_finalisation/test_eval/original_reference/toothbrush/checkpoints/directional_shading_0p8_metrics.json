@@ -1,0 +1,46 @@
+{
+  "category": "toothbrush",
+  "transformation": "Directional Shading",
+  "factor": 0.8,
+  "condition_slug": "directional_shading_0p8",
+  "neutral": false,
+  "severity_order": 4,
+  "n_images": 42,
+  "source_stats_mode": "original_reference",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "b8080d20ad4d1e3e247325bbb4970ea4ace9aa73cf655a5a062c497c2f9c8732",
+    "b2_c_source_stats_sha256": "a731f9396e94eb953d645d46e064555973f7be6fdca7589773296a8d6c9f8d12",
+    "target_b2_a_sha256": "2a1fa1716674782adab81b2208a0031723cde001697ee5933a2b12865b57e9e9",
+    "target_b2_c_sha256": "9ebd6eb2811c062a0e8224b6766c1042a59c9c97d81e9cb88cf1ab8c5d5ba40c"
+  },
+  "elapsed_seconds": 15.4436,
+  "threshold_free_metrics": {
+    "b1": {
+      "image_auroc": 0.9277777777777778,
+      "average_precision": 0.969049804083695,
+      "pixel_auroc": 0.9887714215818414,
+      "aupro": 0.8763195575276896
+    },
+    "b1_b2_a": {
+      "image_auroc": 0.9305555555555556,
+      "average_precision": 0.9700842868423156,
+      "pixel_auroc": 0.9887466273147523,
+      "aupro": 0.8775328748010965
+    },
+    "b1_b2_b": {
+      "image_auroc": 0.8944444444444445,
+      "average_precision": 0.9569138146720417,
+      "pixel_auroc": 0.9892885028336298,
+      "aupro": 0.8745972338612034
+    },
+    "b1_b2_c": {
+      "image_auroc": 0.9305555555555556,
+      "average_precision": 0.9712667198390768,
+      "pixel_auroc": 0.987876419811334,
+      "aupro": 0.8684976812821603
+    }
+  }
+}

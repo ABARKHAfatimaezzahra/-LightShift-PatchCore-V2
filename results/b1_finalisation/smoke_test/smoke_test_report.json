@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "test_data_opened": false,
+  "elapsed_seconds": 13.96,
+  "toothbrush_b1_source_threshold": 1.7427770376205445,
+  "toothbrush_variant_aligned_source_thresholds": {
+    "b1": 1.7427770376205445,
+    "b1_b2_a": 1.7301612377166748,
+    "b1_b2_b": 1.8210613250732421,
+    "b1_b2_c": 2.306436824798584
+  },
+  "smoke_n5_all_infinite": true,
+  "smoke_n19_all_finite": true,
+  "smoke_n19_resume_reused": true,
+  "sample_n19_thresholds": [
+    {
+      "method": "B1+B3",
+      "condition_slug": "brightness_0p7",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.8280065059661865
+    },
+    {
+      "method": "B1+B2-A+B3",
+      "condition_slug": "brightness_0p7",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.8306852579116821
+    },
+    {
+      "method": "B1+B2-B+B3",
+      "condition_slug": "brightness_0p7",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.9573512077331543
+    },
+    {
+      "method": "B1+B2-C+B3",
+      "condition_slug": "brightness_0p7",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 2.907224178314209
+    },
+    {
+      "method": "B1+B3",
+      "condition_slug": "brightness_1",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.7781611680984497
+    },
+    {
+      "method": "B1+B2-A+B3",
+      "condition_slug": "brightness_1",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.7730809450149536
+    },
+    {
+      "method": "B1+B2-B+B3",
+      "condition_slug": "brightness_1",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 1.9439046382904053
+    },
+    {
+      "method": "B1+B2-C+B3",
+      "condition_slug": "brightness_1",
+      "rank_ascending_1based": 19,
+      "threshold_finite": 2.6106369495391846
+    }
+  ]
+}

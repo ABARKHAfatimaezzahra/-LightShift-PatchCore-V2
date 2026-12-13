@@ -1,0 +1,19 @@
+{
+  "n_perturbed_anomaly_image_conditions": 1140,
+  "n_unique_anomaly_images": 57,
+  "n_unique_normal_images": 21,
+  "missed_by_all_8_b3_methods": 422,
+  "detected_vanilla_b2c_missed_after_b3": 1013,
+  "detected_b1_b2c_missed_after_b3": 1031,
+  "detected_b1_b2a_missed_after_b3": 126,
+  "detected_vanilla_b2a_missed_after_b3": 139,
+  "recovered_by_b1_under_adabn_b3": 61,
+  "lost_by_b1_under_adabn_b3": 18,
+  "coral_b3_fail_adabn_b3_pass_vanilla": 563,
+  "coral_b3_fail_adabn_b3_pass_b1": 604,
+  "coral_b3_fail_adabn_b3_pass_both": 542,
+  "unique_images_zero_det_vanilla_coral_b3": 46,
+  "unique_images_zero_det_b1_coral_b3": 45,
+  "unique_images_zero_det_vanilla_adabn_b3": 13,
+  "unique_images_zero_det_b1_adabn_b3": 8
+}

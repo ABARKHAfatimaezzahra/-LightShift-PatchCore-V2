@@ -1,0 +1,476 @@
+category,variant,method,transformation,factor,alpha,n,rank,seed,image,path,score,elapsed_seconds
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.9040427207946777,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.966782569885254,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.0294928550720215,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.882133722305298,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.171022891998291,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,1.9690508842468262,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.161010980606079,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9852739572525024,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.0856690406799316,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.4673192501068115,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.1119816303253174,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.2157440185546875,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.295130729675293,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.5221970081329346,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1448493003845215,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.0181384086608887,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.4681315422058105,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,3.154797315597534,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.9237840175628662,4.863704599905759
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8481899499893188,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.9005335569381714,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8884798288345337,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.8082730770111084,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.2048304080963135,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.088376998901367,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0233616828918457,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.8616764545440674,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.0380218029022217,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.436300039291382,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.9251078367233276,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.025129795074463,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.3841137886047363,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.4576828479766846,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.196215867996216,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9520771503448486,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.5299723148345947,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,3.007819175720215,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,0.7,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8124654293060303,4.8464786999393255
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7261731624603271,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8484092950820923,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.833767294883728,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5470547676086426,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0526087284088135,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.08357834815979,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9489781856536865,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9371440410614014,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1527013778686523,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2148232460021973,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.891069769859314,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.99077570438385,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.223726749420166,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2517576217651367,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.260455846786499,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8368661403656006,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3151111602783203,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.710036516189575,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8071316480636597,4.763163499999791
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7714744806289673,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.82828688621521,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.874259114265442,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.3128504753112793,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.088383674621582,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.1509344577789307,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0788516998291016,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.8745570182800293,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.18498158454895,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.1623148918151855,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.020000696182251,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9972472190856934,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.081897735595703,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2578907012939453,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.391103744506836,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9163849353790283,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3871426582336426,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.634331703186035,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.3,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.7654751539230347,4.921462700003758
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.9090512990951538,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.105628490447998,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8984686136245728,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.400120973587036,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.246279239654541,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.434082508087158,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.183934211730957,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.8956341743469238,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.143688917160034,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2272684574127197,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.04044246673584,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9481374025344849,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.091506004333496,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.4174530506134033,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.467984437942505,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.961201786994934,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.849468231201172,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.8962979316711426,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Brightness,1.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.9214307069778442,4.872590400045738
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.9565478563308716,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.1090335845947266,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.971060037612915,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.9072179794311523,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.3992581367492676,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.093050718307495,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0754880905151367,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.997298240661621,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.2658090591430664,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.7399966716766357,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.0408239364624023,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.1588027477264404,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.464932441711426,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.73809814453125,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.277873992919922,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.0092062950134277,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.4340202808380127,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,3.2078659534454346,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.9208426475524902,4.7649343002121896
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8773293495178223,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.0241551399230957,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.894108772277832,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.8001184463500977,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.2294163703918457,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.082742214202881,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9795788526535034,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9648486375808716,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1605358123779297,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.5206165313720703,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8929083347320557,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.077240467071533,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.3963217735290527,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.5592827796936035,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.279618263244629,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9336144924163818,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.4393646717071533,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,3.0341100692749023,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,0.7,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8243893384933472,4.949089299887419
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7261731624603271,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8484092950820923,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.833767294883728,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5470547676086426,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0526087284088135,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.08357834815979,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9489781856536865,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9371440410614014,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1527013778686523,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2148232460021973,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.891069769859314,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.99077570438385,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.223726749420166,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2517576217651367,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.260455846786499,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8368661403656006,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3151111602783203,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.710036516189575,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8071316480636597,4.853155700024217
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.741143822669983,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8555967807769775,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8512787818908691,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.274176597595215,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0528724193573,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.1595072746276855,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0581138134002686,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9067007303237915,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1831510066986084,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.0973103046417236,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.017441749572754,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.0152218341827393,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.117800712585449,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.149716854095459,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.3477749824523926,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8937422037124634,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.2989134788513184,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.6849541664123535,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.3,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.794187068939209,5.111379700014368
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8386274576187134,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.002878189086914,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.055370569229126,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.3509788513183594,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.183549642562866,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.5006966590881348,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.2320008277893066,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9453905820846558,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.213907241821289,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.245828628540039,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.0835318565368652,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.06367564201355,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.3256497383117676,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.3912513256073,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.4542081356048584,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.009890556335449,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.393082857131958,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.8730690479278564,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Contrast,1.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8508601188659668,4.979874800192192
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8634885549545288,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.94172203540802,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8788939714431763,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.674081802368164,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.1406922340393066,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,1.8834937810897827,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.1432714462280273,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9917415380477905,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1179609298706055,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.1765124797821045,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8885834217071533,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.8820068836212158,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.0436737537384033,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.278831720352173,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.310903310775757,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9297404289245605,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3155133724212646,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.9620540142059326,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.814677357673645,5.748966300161555
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8026530742645264,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8347853422164917,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.7851859331130981,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.6480777263641357,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.082237958908081,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,1.9951356649398804,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0026471614837646,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.0273196697235107,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.095268726348877,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.1507203578948975,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8435593843460083,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9452725648880005,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.057168483734131,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2256126403808594,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1436805725097656,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8775054216384888,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.403911828994751,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.8991148471832275,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,0.7,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.7720701694488525,6.1308214999735355
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7261731624603271,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8484092950820923,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.833767294883728,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5470547676086426,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0526087284088135,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.08357834815979,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9489781856536865,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9371440410614014,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1527013778686523,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2148232460021973,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.891069769859314,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.99077570438385,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.223726749420166,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2517576217651367,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.260455846786499,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8368661403656006,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3151111602783203,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.710036516189575,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8071316480636597,5.670122400159016
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8598287105560303,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.9756324291229248,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.1959476470947266,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5702309608459473,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.1406633853912354,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.2560880184173584,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.079408645629883,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.101351499557495,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.332777976989746,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.375859260559082,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.1100807189941406,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.184349775314331,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.417966604232788,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.39174485206604,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.4272987842559814,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.934792399406433,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.7681655883789062,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,3.2559428215026855,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,1.5,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.9387108087539673,6.119990000035614
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,2.1872971057891846,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.190467357635498,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.518554925918579,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.420445680618286,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.2235186100006104,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.66196608543396,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.3837900161743164,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.3855857849121094,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.5521745681762695,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.8158504962921143,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.581812858581543,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.6347649097442627,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.457247018814087,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.840146780014038,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.4384124279022217,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.122572422027588,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,3.434236764907837,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,4.109330177307129,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Gamma,2.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,2.1756327152252197,5.7458190999459475
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,2.2328810691833496,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.0392580032348633,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8249174356460571,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.738485097885132,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.201141834259033,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,1.890169382095337,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.1576626300811768,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.2661187648773193,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.086261749267578,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.137826681137085,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.262561082839966,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.09142804145813,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.344586133956909,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.230901002883911,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1630728244781494,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9484970569610596,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3322300910949707,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.899362325668335,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.3,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,2.068233013153076,5.106385399820283
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.9283785820007324,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.9759396314620972,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8604848384857178,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.761565923690796,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.069671154022217,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,1.928062081336975,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.0361430644989014,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.932752013206482,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.0681564807891846,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.191063642501831,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.9995121955871582,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.086599826812744,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.279507637023926,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.3419957160949707,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1641242504119873,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9365265369415283,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.343019723892212,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.7051711082458496,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,-0.15,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8894708156585693,5.498662699945271
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7261731624603271,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8484092950820923,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.833767294883728,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5470547676086426,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0526087284088135,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.08357834815979,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9489781856536865,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9371440410614014,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1527013778686523,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2148232460021973,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.891069769859314,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.99077570438385,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.223726749420166,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2517576217651367,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.260455846786499,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8368661403656006,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3151111602783203,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.710036516189575,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8071316480636597,5.187463800190017
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.8187222480773926,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.9649721384048462,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.0508413314819336,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.2680091857910156,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.29632830619812,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.1450603008270264,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.1171202659606934,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9970029592514038,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.2222938537597656,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.163982391357422,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.0541703701019287,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.8529281616210938,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.2715022563934326,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.216433525085449,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.213002920150757,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.026571750640869,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.2818257808685303,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.4857490062713623,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.15,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.9582284688949585,5.413525199983269
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.95565927028656,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,2.0943217277526855,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,2.3042049407958984,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.224365711212158,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.307359218597412,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.1836912631988525,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.4971086978912354,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.133145332336426,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.2308576107025146,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.3686752319335938,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,2.1781346797943115,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,2.109130620956421,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.3897838592529297,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.461392879486084,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.391857624053955,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,2.4272165298461914,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.4834160804748535,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.794058322906494,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Color Temperature,0.3,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,2.1506073474884033,5.223950299900025
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7261731624603271,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8484092950820923,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.833767294883728,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.5470547676086426,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0526087284088135,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.08357834815979,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9489781856536865,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9371440410614014,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1527013778686523,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.2148232460021973,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.891069769859314,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.99077570438385,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.223726749420166,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.2517576217651367,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.260455846786499,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8368661403656006,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3151111602783203,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.710036516189575,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.0,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8071316480636597,5.7115869000554085
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.715907335281372,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.836739182472229,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.832204818725586,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.478940010070801,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0119714736938477,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.055506944656372,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9442083835601807,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9520713090896606,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.14389705657959,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.1613078117370605,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8657360076904297,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9228763580322266,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.1822359561920166,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.175370931625366,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1773500442504883,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.8608959913253784,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.2749626636505127,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.669177293777466,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.2,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.7931114435195923,5.688644299982116
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.723294734954834,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.836539626121521,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8281205892562866,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.510108709335327,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.0594496726989746,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.0623838901519775,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,1.9682930707931519,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9699211120605469,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.1701226234436035,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.14620304107666,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8741958141326904,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9073606729507446,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.1940388679504395,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.1730830669403076,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1671016216278076,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.879995346069336,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3132128715515137,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.7014570236206055,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.4,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8218570947647095,5.488500100094825
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7399049997329712,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.8709534406661987,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.840484619140625,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.544508695602417,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.1101837158203125,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.099973678588867,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.00272274017334,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,1.9922326803207397,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.201920986175537,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.1680567264556885,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.8829047679901123,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.8974618911743164,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.155341148376465,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.1848816871643066,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.1026859283447266,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.922089695930481,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.3721139430999756,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.784985303878784,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.6,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8352762460708618,5.177397100022063
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,046.png,data/mvtec_ad/toothbrush/train/good/046.png,1.7658555507659912,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,057.png,data/mvtec_ad/toothbrush/train/good/057.png,1.9394476413726807,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,002.png,data/mvtec_ad/toothbrush/train/good/002.png,1.8321304321289062,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,027.png,data/mvtec_ad/toothbrush/train/good/027.png,2.6462197303771973,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,037.png,data/mvtec_ad/toothbrush/train/good/037.png,2.150752067565918,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,005.png,data/mvtec_ad/toothbrush/train/good/005.png,2.0945394039154053,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,034.png,data/mvtec_ad/toothbrush/train/good/034.png,2.030698776245117,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,051.png,data/mvtec_ad/toothbrush/train/good/051.png,2.0663020610809326,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,043.png,data/mvtec_ad/toothbrush/train/good/043.png,2.2397115230560303,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,006.png,data/mvtec_ad/toothbrush/train/good/006.png,2.22686767578125,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,056.png,data/mvtec_ad/toothbrush/train/good/056.png,1.9198366403579712,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,008.png,data/mvtec_ad/toothbrush/train/good/008.png,1.9145344495773315,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,014.png,data/mvtec_ad/toothbrush/train/good/014.png,2.146995782852173,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,015.png,data/mvtec_ad/toothbrush/train/good/015.png,2.243488311767578,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,017.png,data/mvtec_ad/toothbrush/train/good/017.png,2.0924386978149414,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,047.png,data/mvtec_ad/toothbrush/train/good/047.png,1.9254870414733887,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,001.png,data/mvtec_ad/toothbrush/train/good/001.png,2.416475772857666,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,007.png,data/mvtec_ad/toothbrush/train/good/007.png,2.8873066902160645,5.065498200012371
+toothbrush,b2_c,PatchCore+B2-C+SplitConformal-B3,Directional Shading,0.8,0.05,19,19,42,040.png,data/mvtec_ad/toothbrush/train/good/040.png,1.8589513301849365,5.065498200012371

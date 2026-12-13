@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "elapsed_seconds": 2859.21,
+  "elapsed_minutes": 47.65,
+  "step_timings_seconds": {
+    "preflight_sha256_s": 4.715,
+    "freeze_protocol_s": 0.475,
+    "step1_calibration_s": 31.04,
+    "step2_test_eval_s": 2764.67,
+    "step3_consolidation_s": 2.12,
+    "step4_ablations_s": 0.04,
+    "step5_bootstrap_s": 2.67,
+    "step6_extended_b3_s": 19.16,
+    "step7_figures_s": 14.19,
+    "post_integrity_s": 6.055
+  },
+  "cnn_passes": {
+    "calibration_source_fresh": 45,
+    "calibration_target_b3_fresh": 0,
+    "calibration_target_b3_reused_checkpoints": 2975,
+    "test_evaluation_fresh": 5075,
+    "test_evaluation_reused_checkpoints": 0,
+    "total_fresh_cnn_passes": 5120,
+    "total_reused_cnn_passes": 2975,
+    "total_logical_image_conditions_covered": 8095
+  },
+  "resources_start": {
+    "timestamp_utc": "2026-12-12T22:02:10.269709+00:00",
+    "cpu_logical_cores": 12,
+    "disk_free_gb": 51.037,
+    "disk_total_gb": 475.789,
+    "ram_total_gb": 31.661,
+    "ram_available_gb": 15.624,
+    "process_rss_mib": null
+  },
+  "resources_end": {
+    "timestamp_utc": "2026-12-12T22:49:49.474653+00:00",
+    "cpu_logical_cores": 12,
+    "disk_free_gb": 53.599,
+    "disk_total_gb": 475.789,
+    "ram_total_gb": 31.661,
+    "ram_available_gb": 14.856,
+    "process_rss_mib": null
+  },
+  "source_stats_mode": "original_reference",
+  "b2_source_threshold_mode": "shared_b1_source",
+  "bootstrap_reps": 5000,
+  "figures_generated": [
+    "fig01_global_16_methods_overview.png",
+    "fig02_fpr_recall_tradeoff_16_methods.png",
+    "fig03_by_category_16_methods.png",
+    "fig04_heatmap_fpr_method_condition.png",
+    "fig05_heatmap_f1_method_condition.png",
+    "fig06_heatmap_auroc_method_condition.png",
+    "fig07_bootstrap_forest_primary_contrasts.png",
+    "fig08_by_photometric_family_key_methods.png",
+    "fig09_severity_response_vanilla_vs_b1.png",
+    "fig10_vanilla_vs_b1_equal_budget.png",
+    "fig11_b2_variants_comparison.png",
+    "fig12_b3_impact_vanilla_vs_b1.png",
+    "fig13_factorial_ablation_contrasts.png",
+    "fig14_memory_and_latency_costs.png",
+    "fig15_b1_extended_b3_sensitivity.png"
+  ],
+  "historical_integrity_verified": true,
+  "protected_files_verified_count": 1801,
+  "protocol_file": "results/b1_finalisation/frozen_scientific_protocol.json",
+  "rfc8259_json_check": {
+    "json_files_checked": 185,
+    "invalid_count": 0,
+    "all_rfc8259_valid": true
+  },
+  "manifest_total_files": 411,
+  "manifest_total_size_mib": 33.173
+}

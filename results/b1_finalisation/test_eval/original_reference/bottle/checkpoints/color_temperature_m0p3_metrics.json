@@ -1,0 +1,46 @@
+{
+  "category": "bottle",
+  "transformation": "Color Temperature",
+  "factor": -0.3,
+  "condition_slug": "color_temperature_m0p3",
+  "neutral": false,
+  "severity_order": 3,
+  "n_images": 83,
+  "source_stats_mode": "original_reference",
+  "memory_bank_sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "ef8cb9286f3efb6551bfc3c9c11295497707aad1cb437cdbc5fbfca2a524b78d",
+    "b2_c_source_stats_sha256": "ac0a6044365055330e1d3fff34990d2a7fbeff5fcb82aae2884d31b67be32f38",
+    "target_b2_a_sha256": "f7af8af869d0c644a6be4ab419117cbca00b99ef041cc9aaa7f0731d6d5e9786",
+    "target_b2_c_sha256": "cb16a79e5a916a1c373b5530b84f941453711907faa4557f922c49313ecb186b"
+  },
+  "elapsed_seconds": 33.5947,
+  "threshold_free_metrics": {
+    "b1": {
+      "image_auroc": 1.0,
+      "average_precision": 0.9999999999999998,
+      "pixel_auroc": 0.9800644617330653,
+      "aupro": 0.934771983199851
+    },
+    "b1_b2_a": {
+      "image_auroc": 1.0,
+      "average_precision": 0.9999999999999998,
+      "pixel_auroc": 0.9807905876662768,
+      "aupro": 0.9340613831547137
+    },
+    "b1_b2_b": {
+      "image_auroc": 1.0,
+      "average_precision": 0.9999999999999998,
+      "pixel_auroc": 0.9803120362929663,
+      "aupro": 0.9374831506887588
+    },
+    "b1_b2_c": {
+      "image_auroc": 1.0,
+      "average_precision": 0.9999999999999998,
+      "pixel_auroc": 0.980718916281998,
+      "aupro": 0.9231095533797866
+    }
+  }
+}

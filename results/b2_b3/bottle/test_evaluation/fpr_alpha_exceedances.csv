@@ -1,0 +1,13 @@
+category,method,scope,n_conditions,conditions_fpr_gt_alpha,fraction,alpha,criterion
+bottle,Vanilla+B2-A+B3,all_conditions,25,2,0.08,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-A+B3,neutral_conditions,5,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-A+B3,photometric_shifts,20,2,0.1,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-B+B3,all_conditions,25,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-B+B3,neutral_conditions,5,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-B+B3,photometric_shifts,20,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-C+B3,all_conditions,25,2,0.08,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-C+B3,neutral_conditions,5,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B2-C+B3,photometric_shifts,20,2,0.1,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B3,all_conditions,25,1,0.04,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B3,neutral_conditions,5,0,0.0,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"
+bottle,Vanilla+B3,photometric_shifts,20,1,0.05,0.05,"strict empirical FPR > alpha; finite-sample observation, not a conditional guarantee"

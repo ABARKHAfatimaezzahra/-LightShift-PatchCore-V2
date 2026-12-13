@@ -1,0 +1,6 @@
+transformation,min_auroc,min_ap,min_f1,max_fpr,max_fp,max_fn
+Brightness,1.0,1.0,0.9403,0.4,8,0
+Contrast,0.9992,0.9998,0.9474,0.35,7,0
+Gamma,1.0,1.0,0.9618,0.25,5,0
+Color Temperature,1.0,1.0,0.9333,0.45,9,0
+Directional Shading,0.9817,0.9951,0.863,1.0,20,0

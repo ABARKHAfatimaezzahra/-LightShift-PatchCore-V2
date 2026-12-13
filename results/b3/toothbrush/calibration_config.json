@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "category": "toothbrush",
+  "method": "PatchCore-Vanilla+SplitConformal-B3",
+  "alpha": 0.05,
+  "seed": 42,
+  "source_split": "target_b3",
+  "calibration_image_paths": [
+    "data/mvtec_ad/toothbrush/train/good/046.png",
+    "data/mvtec_ad/toothbrush/train/good/057.png",
+    "data/mvtec_ad/toothbrush/train/good/002.png",
+    "data/mvtec_ad/toothbrush/train/good/027.png",
+    "data/mvtec_ad/toothbrush/train/good/037.png",
+    "data/mvtec_ad/toothbrush/train/good/005.png",
+    "data/mvtec_ad/toothbrush/train/good/034.png",
+    "data/mvtec_ad/toothbrush/train/good/051.png",
+    "data/mvtec_ad/toothbrush/train/good/043.png",
+    "data/mvtec_ad/toothbrush/train/good/006.png",
+    "data/mvtec_ad/toothbrush/train/good/056.png",
+    "data/mvtec_ad/toothbrush/train/good/008.png",
+    "data/mvtec_ad/toothbrush/train/good/014.png",
+    "data/mvtec_ad/toothbrush/train/good/015.png",
+    "data/mvtec_ad/toothbrush/train/good/017.png",
+    "data/mvtec_ad/toothbrush/train/good/047.png",
+    "data/mvtec_ad/toothbrush/train/good/001.png",
+    "data/mvtec_ad/toothbrush/train/good/007.png",
+    "data/mvtec_ad/toothbrush/train/good/040.png"
+  ],
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "backbone": "Torchvision ResNet18_Weights.DEFAULT (IMAGENET1K_V1)",
+  "features": [
+    "layer2",
+    "layer3"
+  ],
+  "image_size": 224,
+  "memory_bank": "artifacts/toothbrush_memory_bank.pt",
+  "scoring": "maximum_euclidean_1nn_patch_distance",
+  "calibration_method": "split_conformal_upper_order_statistic_ascending",
+  "rank_rule": "k=ceil((n+1)*(1-alpha)); threshold is kth-smallest if k<=n, otherwise +inf",
+  "decision_rule": "anomaly_score > threshold",
+  "infinite_threshold_json_encoding": {
+    "threshold": null,
+    "threshold_is_infinite": true
+  },
+  "test_used_for_calibration_or_selection": false
+}

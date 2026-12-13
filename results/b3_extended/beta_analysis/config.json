@@ -1,0 +1,69 @@
+{
+  "study": "beta_analysis",
+  "status": "completed",
+  "data_provenance": "exact_analytical_mathematical_derivation",
+  "primary_alpha": 0.05,
+  "alphas": [
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "sample_sizes": [
+    0,
+    1,
+    5,
+    10,
+    15,
+    18,
+    19,
+    20,
+    25,
+    30,
+    40,
+    50,
+    75,
+    100,
+    150,
+    200,
+    300,
+    500,
+    1000
+  ],
+  "seeds": [],
+  "assumptions": [
+    "Calibration scores and future normal test scores are i.i.d. (or exchangeable).",
+    "Score distribution is continuous (probability of ties equals 0).",
+    "Scoring function is fixed prior to split-conformal calibration.",
+    "Finite threshold condition holds: k = ceil((n + 1) * (1 - alpha)) <= n."
+  ],
+  "special_cases": {
+    "infinite_threshold": "When k > n (e.g., n < 19 at alpha = 0.05), threshold is +inf, FPR_cond = 0 identically, and Beta law is NOT applied.",
+    "ties": "Under discrete or tied scores with strict decision score > threshold, conditional FPR is stochastically dominated by Beta(n+1-k, k) (conservative)."
+  },
+  "risk_distinctions": {
+    "marginal_conformal_risk": "E[FPR_cond] = (n + 1 - k) / (n + 1) <= alpha, averaged over both calibration draw and a fresh normal test draw.",
+    "conditional_risk_given_calibration": "R(D_cal) = P(S_new > q_hat_k | D_cal) ~ Beta(n + 1 - k, k), random across calibration draws.",
+    "finite_test_empirical_fpr": "FPR_hat_m = (1/m) * Binomial(m, R(D_cal)) on m i.i.d. normal test images; marginally Beta-Binomial(m, n+1-k, k) / m."
+  },
+  "limitations": [
+    "Exact Beta distribution requires exchangeability and continuity; real MVTec AD lighting shifts or train/test normal mismatch can violate exchangeability.",
+    "Does not account for repeated evaluations of the same physical test images across 25 photometric conditions."
+  ],
+  "outputs": {
+    "detailed_csv": "beta_detailed_grid.csv",
+    "aggregated_csv": "beta_summary_alpha005.csv",
+    "finite_test_csv": "beta_binomial_finite_test_summary.csv",
+    "min_sample_size_csv": "min_sample_size_by_alpha.csv",
+    "figures": [
+      "figures/beta_pdf_curves.png",
+      "figures/beta_cdf_curves.png",
+      "figures/uncertainty_vs_n.png",
+      "figures/prob_exceed_alpha_vs_n.png",
+      "figures/conditional_fpr_intervals.png"
+    ]
+  }
+}

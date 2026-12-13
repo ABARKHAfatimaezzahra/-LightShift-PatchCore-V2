@@ -1,0 +1,26 @@
+category,variant,method,transformation,factor,alpha,n,rank_ascending_1based,threshold,threshold_is_infinite,decision_rule,seed,vanilla_b3_threshold,score_scales_comparable
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Brightness,0.5,0.05,50,49,1.6964797973632812,False,anomaly_score > threshold,42,1.6861865520477295,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Brightness,0.7,0.05,50,49,1.5896741151809692,False,anomaly_score > threshold,42,1.507710099220276,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Brightness,1.0,0.05,50,49,1.468216896057129,False,anomaly_score > threshold,42,1.4559706449508667,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Brightness,1.3,0.05,50,49,1.5463197231292725,False,anomaly_score > threshold,42,1.5450304746627808,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Brightness,1.5,0.05,50,49,1.60529887676239,False,anomaly_score > threshold,42,1.6481393575668335,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Contrast,0.5,0.05,50,49,1.620259404182434,False,anomaly_score > threshold,42,1.6561427116394043,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Contrast,0.7,0.05,50,49,1.5881712436676023,False,anomaly_score > threshold,42,1.625296115875244,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Contrast,1.0,0.05,50,49,1.468216896057129,False,anomaly_score > threshold,42,1.4559706449508667,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Contrast,1.3,0.05,50,49,1.533799648284912,False,anomaly_score > threshold,42,1.6441988945007324,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Contrast,1.5,0.05,50,49,1.6147700548171997,False,anomaly_score > threshold,42,1.8237125873565676,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Gamma,0.5,0.05,50,49,1.6597084999084473,False,anomaly_score > threshold,42,1.7360589504241943,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Gamma,0.7,0.05,50,49,1.6072239875793457,False,anomaly_score > threshold,42,1.5716336965560913,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Gamma,1.0,0.05,50,49,1.468216896057129,False,anomaly_score > threshold,42,1.4559706449508667,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Gamma,1.5,0.05,50,49,1.498976707458496,False,anomaly_score > threshold,42,1.5666483640670776,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Gamma,2.0,0.05,50,49,1.5557693243026731,False,anomaly_score > threshold,42,1.7139239311218262,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Color Temperature,-0.3,0.05,50,49,1.6642439365386963,False,anomaly_score > threshold,42,1.620240569114685,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Color Temperature,-0.15,0.05,50,49,1.5817394256591797,False,anomaly_score > threshold,42,1.6030833721160889,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Color Temperature,0.0,0.05,50,49,1.468216896057129,False,anomaly_score > threshold,42,1.4559706449508667,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Color Temperature,0.15,0.05,50,49,1.5470257997512815,False,anomaly_score > threshold,42,1.611089825630188,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Color Temperature,0.3,0.05,50,49,1.6777985095977783,False,anomaly_score > threshold,42,1.6905131340026855,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Directional Shading,0.0,0.05,50,49,1.468216896057129,False,anomaly_score > threshold,42,1.4559706449508667,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Directional Shading,0.2,0.05,50,49,1.5428180694580078,False,anomaly_score > threshold,42,1.6437419652938845,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Directional Shading,0.4,0.05,50,49,1.8574539422988887,False,anomaly_score > threshold,42,2.375016450881958,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Directional Shading,0.6,0.05,50,49,2.049071788787842,False,anomaly_score > threshold,42,2.7670998573303223,False
+bottle,b2_a,PatchCore+B2-A+SplitConformal-B3,Directional Shading,0.8,0.05,50,49,2.2241365909576416,False,anomaly_score > threshold,42,3.0990867614746094,False

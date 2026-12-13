@@ -1,0 +1,120 @@
+{
+  "categories": {
+    "bottle": {
+      "test_used_for_calibration_or_selection": false,
+      "scores_and_maps_reused": true,
+      "pairs": {
+        "Vanilla vs Vanilla+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-A vs Vanilla+B2-A+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-B vs Vanilla+B2-B+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-C vs Vanilla+B2-C+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        }
+      }
+    },
+    "grid": {
+      "test_used_for_calibration_or_selection": false,
+      "scores_and_maps_reused": true,
+      "pairs": {
+        "Vanilla vs Vanilla+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-A vs Vanilla+B2-A+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-B vs Vanilla+B2-B+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-C vs Vanilla+B2-C+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        }
+      }
+    },
+    "toothbrush": {
+      "test_used_for_calibration_or_selection": false,
+      "scores_and_maps_reused": true,
+      "pairs": {
+        "Vanilla vs Vanilla+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-A vs Vanilla+B2-A+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-B vs Vanilla+B2-B+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        },
+        "Vanilla+B2-C vs Vanilla+B2-C+B3": {
+          "score_max_abs_difference": 0.0,
+          "heatmap_identity_verified_by_shared_map_reference": true,
+          "image_auroc_max_abs_difference": 0.0,
+          "average_precision_max_abs_difference": 0.0,
+          "pixel_auroc_max_abs_difference": 0.0,
+          "aupro_max_abs_difference": 0.0
+        }
+      }
+    }
+  },
+  "all_b2_to_b2b3_threshold_independent_metrics_identical": true,
+  "basis": "same stored score column and same single test map reference per B2 variant-condition; image/pixel ranking metric differences computed from saved metrics."
+}

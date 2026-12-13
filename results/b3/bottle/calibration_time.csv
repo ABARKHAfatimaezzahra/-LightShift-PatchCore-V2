@@ -1,0 +1,26 @@
+category,method,transformation,factor,n,elapsed_seconds,scope,seed
+bottle,PatchCore-Vanilla+SplitConformal-B3,Brightness,0.5,50,12.248385999817401,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Brightness,0.7,50,12.331727399956435,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.0,50,11.298281399998814,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.3,50,11.736591799883172,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Brightness,1.5,50,11.734054900007322,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Contrast,0.5,50,11.464640099788085,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Contrast,0.7,50,11.784077399875969,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.0,50,11.503425299888477,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.3,50,12.014595800079405,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Contrast,1.5,50,12.313236800022423,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Gamma,0.5,50,13.015896700089797,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Gamma,0.7,50,13.95272080018185,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Gamma,1.0,50,12.916343400022015,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Gamma,1.5,50,13.79148059990257,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Gamma,2.0,50,13.223819599952549,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,-0.3,50,12.306495300028473,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,-0.15,50,12.401388899888843,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.0,50,12.731097599957138,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.15,50,12.299538499908522,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Color Temperature,0.3,50,12.126650799997151,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.0,50,12.987245899857953,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.2,50,13.3335712000262,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.4,50,13.280185699928552,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.6,50,12.826863700058311,target_b3 image scoring; excludes model/knn loading and file writing,42
+bottle,PatchCore-Vanilla+SplitConformal-B3,Directional Shading,0.8,50,13.061753999907523,target_b3 image scoring; excludes model/knn loading and file writing,42

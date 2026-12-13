@@ -1,0 +1,173 @@
+{
+  "source_ref": "latifa-audit/latifa",
+  "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+  "common_ancestor": "e681213e0c4a4166834aa31b46b67240162dd83e",
+  "skipped_protected_files": [
+    "README.md",
+    "src/b3_pipeline.py"
+  ],
+  "retrieved_count": 23,
+  "files": [
+    {
+      "path": "artifacts/bottle_memory_bank_b1.pt",
+      "size_bytes": 11922571,
+      "sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "artifacts/grid_memory_bank_b1.pt",
+      "size_bytes": 18546008,
+      "sha256": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "artifacts/toothbrush_memory_bank_b1.pt",
+      "size_bytes": 3132290,
+      "sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "reports/LightShift_Rapport_Avancement_Final.pdf",
+      "size_bytes": 13775749,
+      "sha256": "b63f1a2bd0d4454c439361f4b994b6be39c1f61daceb3e2235fd6e73a9646b61",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/analysis_summary.json",
+      "size_bytes": 7804,
+      "sha256": "52f02c430869e0da1aab0bea086620f6eba5f507693029d8a478d632e379db0a",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/condition_comparison.csv",
+      "size_bytes": 52428,
+      "sha256": "773ffd9f7c4f412d4f092fb7a9bf73e30504f9015c2ff89f76002c799bb5842b",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/condition_extremes.csv",
+      "size_bytes": 5293,
+      "sha256": "a4cf3b4bd25290987ec96c786686e68d2f9f1906388a3b9846547e195ae33d80",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/confusion_matrices.csv",
+      "size_bytes": 1215,
+      "sha256": "f3e5193460b26bdf9e16ce76955cdc9c84b7b9c1f1ff1d8c2318c0b085699c6b",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/global_comparison.csv",
+      "size_bytes": 6016,
+      "sha256": "9ceb1bdd1897ccc71a768e718947b5912b54c96b05b81d6921302f972fea50fe",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/provenance.json",
+      "size_bytes": 37426,
+      "sha256": "90646b18cefc169b6729acd5686fac6bdd86666a57aa7725c9f4d980bb3354d2",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "results/b1_b2_b3_final_analysis/stability_analysis.csv",
+      "size_bytes": 13793,
+      "sha256": "8c38119bf9a36009e9bbb700eff0c543dfa22839a8d2be2854793ff51d43e0d2",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_augmentation.py",
+      "size_bytes": 7631,
+      "sha256": "46d53d939db131be0ba37692cc11729d6d8e3fe2afd0fe7688dce234caadb51a",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_memory_bank.py",
+      "size_bytes": 5982,
+      "sha256": "bf42d0d9efa391da51c18321daa625c0efd0d0eefa96f22615b5f1a25dead793",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_patchcore.py",
+      "size_bytes": 3342,
+      "sha256": "71764048327f55e2ab2cda0a783550d50b5a7dc8dc78f0989b5da3650ad57b00",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_build_memory_banks.py",
+      "size_bytes": 1523,
+      "sha256": "b82bea977a419a4419df35507590ed2a5bae0ac7142d343dec0c73e1edf107d7",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_evaluation.py",
+      "size_bytes": 22673,
+      "sha256": "5a3f92639182e3538b5d4023384da078373dd1fc6299d861cb2851eeeac2bb0d",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_b2_b3_pipeline.py",
+      "size_bytes": 24478,
+      "sha256": "c137b6dcddf19fc5eeecd575aca6b548392c6c4c650302a77ac878cc28e64486",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_b2_b3_evaluation.py",
+      "size_bytes": 29915,
+      "sha256": "e7cd87533a6bd241ade62912e189e6a3a624c304b9efd1b24088651b383ffbbd",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "src/b1_b2_b3_results_analysis.py",
+      "size_bytes": 30186,
+      "sha256": "5505c17e5e41c001c39eada6c25457354e10eec8ca8eb250de633dbcb7efef51",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "tests/test_b1_memory_bank_generation.py",
+      "size_bytes": 7597,
+      "sha256": "f172f3fcd9b25720af0e9b1856157546bcdd6243ddff12422f46bcbd3ba4995c",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "tests/test_b1_b2_b3_pipeline.py",
+      "size_bytes": 4018,
+      "sha256": "ca18c258eeacaac5bf85281f633f999d8a8e3b520db2ccdc852b649aba087356",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "tests/test_b1_b2_b3_evaluation.py",
+      "size_bytes": 11849,
+      "sha256": "db7430c76b17212c61712af3b4c7dd4aeef99c7895a14af3610ad93bb529c78c",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    },
+    {
+      "path": "tests/test_b1_b2_b3_results_analysis.py",
+      "size_bytes": 3650,
+      "sha256": "3e73527e7564d884abb4ac479cd3a91812b6bf016c855f543140361255557592",
+      "source_commit": "f802bbbc1dcce7d0e3abba32ae4c2f8c0dbaa5cf",
+      "status": "retrieved"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "category": "bottle",
+  "split": "calibration_source",
+  "num_calibration_images": 20,
+  "alpha": 0.05,
+  "quantile": 0.95,
+  "seed": 42,
+  "scoring": "max_nearest_neighbor_distance",
+  "decision_rule": "anomaly_score > threshold",
+  "source_stats_mode": "original_reference",
+  "splits_csv_path": "artifacts/bottle_splits.csv",
+  "splits_csv_sha256": "ef673c2e44baad704eb8adea449796e4888ce518a5d5525bf950b3e4688bc8b8",
+  "memory_bank_path": "artifacts/bottle_memory_bank_b1.pt",
+  "memory_bank_sha256": "5113874bf9726af85e6a3cfe4f09ad770a977d3a8895ee71c77a64a68cf3e3ba",
+  "memory_bank_shape": [
+    7761,
+    384
+  ],
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "ef8cb9286f3efb6551bfc3c9c11295497707aad1cb437cdbc5fbfca2a524b78d",
+    "b2_c_source_stats_sha256": "ac0a6044365055330e1d3fff34990d2a7fbeff5fcb82aae2884d31b67be32f38",
+    "target_b2_a_sha256": "ad49ead72734cdd4ba67a5dcc7952080237f1deb64f0fe050c041644b7147716",
+    "target_b2_c_sha256": "5c889e9d48c69a2d93ea775227c6f4287dd1a5fc76703fa408a786dacd0bbbb2"
+  },
+  "scores_csv_sha256": "adcb43315634c83ce4b3618bf9c3b97ae7eb68a9234ded104694f7d9d115dfc4",
+  "b1_source_threshold": 1.385233348608017,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.385233348608017,
+    "b1_b2_a": 1.3762869000434876,
+    "b1_b2_b": 1.3104570031166078,
+    "b1_b2_c": 1.389754730463028
+  },
+  "calibration_image_paths": [
+    "data/mvtec_ad/bottle/train/good/171.png",
+    "data/mvtec_ad/bottle/train/good/207.png",
+    "data/mvtec_ad/bottle/train/good/180.png",
+    "data/mvtec_ad/bottle/train/good/161.png",
+    "data/mvtec_ad/bottle/train/good/081.png",
+    "data/mvtec_ad/bottle/train/good/127.png",
+    "data/mvtec_ad/bottle/train/good/034.png",
+    "data/mvtec_ad/bottle/train/good/048.png",
+    "data/mvtec_ad/bottle/train/good/118.png",
+    "data/mvtec_ad/bottle/train/good/136.png",
+    "data/mvtec_ad/bottle/train/good/203.png",
+    "data/mvtec_ad/bottle/train/good/043.png",
+    "data/mvtec_ad/bottle/train/good/018.png",
+    "data/mvtec_ad/bottle/train/good/068.png",
+    "data/mvtec_ad/bottle/train/good/053.png",
+    "data/mvtec_ad/bottle/train/good/090.png",
+    "data/mvtec_ad/bottle/train/good/094.png",
+    "data/mvtec_ad/bottle/train/good/041.png",
+    "data/mvtec_ad/bottle/train/good/093.png",
+    "data/mvtec_ad/bottle/train/good/116.png"
+  ],
+  "small_sample_limitation_note": "Source threshold estimated as empirical 0.95 quantile on n=20 clean calibration_source images for bottle; finite-sample quantile variance is particularly high on Toothbrush (n=5).",
+  "test_data_opened": false
+}

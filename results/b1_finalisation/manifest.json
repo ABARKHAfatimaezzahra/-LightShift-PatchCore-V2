@@ -1,0 +1,3709 @@
+{
+  "schema_version": 2,
+  "project": "LightShift-PatchCore V2 — B1 Finalisation & 16-Method Evaluation",
+  "generated_at_utc": "2026-12-12T22:49:53.611291+00:00",
+  "root_directory": "results/b1_finalisation",
+  "total_files": 411,
+  "total_size_mib": 33.173,
+  "files": [
+    {
+      "path": "results/b1_finalisation/ablations/factorial_ablations.csv",
+      "role": "factorial_ablation_and_interactions",
+      "format": "csv",
+      "size_bytes": 167878,
+      "sha256": "b13100ccc2310b2fb23008df952de51c458090481f3e51ad091a3e9620c22ebf",
+      "provenance": "phase_c_factorial_ablation",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/ablations/factorial_interactions.csv",
+      "role": "factorial_ablation_and_interactions",
+      "format": "csv",
+      "size_bytes": 26507,
+      "sha256": "4a7ebafcbfae0461951637ffab032407f273a44d828464f9a1bdf64a3cc05545",
+      "provenance": "phase_c_factorial_ablation",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/bank_audit/memory_bank_audit.json",
+      "role": "memory_bank_audit",
+      "format": "json",
+      "size_bytes": 9794,
+      "sha256": "2264caa4046ce665ec8ec6bbd00b90b010cec168a6db3dac1c63796dda92170c",
+      "provenance": "phase_a_bank_audit",
+      "scientific_scope": "reference_memory_banks"
+    },
+    {
+      "path": "results/b1_finalisation/bank_audit/scientific_provenance_and_timing.json",
+      "role": "memory_bank_audit",
+      "format": "json",
+      "size_bytes": 2736,
+      "sha256": "f2005fcaae056eae006239953c5d1d1631e1bae7b970f49ad3640bae9c5730ec",
+      "provenance": "phase_a_bank_audit",
+      "scientific_scope": "reference_memory_banks"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/bottle_b1_calibration_source_scores.csv",
+      "role": "b1_source_calibration",
+      "format": "csv",
+      "size_bytes": 3439,
+      "sha256": "adcb43315634c83ce4b3618bf9c3b97ae7eb68a9234ded104694f7d9d115dfc4",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/bottle_b1_source_threshold.json",
+      "role": "b1_source_calibration",
+      "format": "json",
+      "size_bytes": 2667,
+      "sha256": "2c6adfd672bc1cedcddf6d0fb8a8ddf0a11db540c9e7b852d13202ef3d3b4dfc",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/calibration_config.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 1239,
+      "sha256": "d610b7683069be9ec2f70255101b407fbeaed099f29591c9f38bafbb867fc533",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/calibration_scores.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 320511,
+      "sha256": "81f625c5fd21bf3ffa0bf8d3a3798c4f7f4262aecb3463fb96733210cdb67fbf",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/calibration_timing.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 1970,
+      "sha256": "0bea7876ecbf97644a892e6fe61fbe454442fb34e364d94fb27140c8216a048e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12866,
+      "sha256": "f6d90b638e73d3e4bb7f0f3c24d9e84f3ca4fe0ae3d425bffbf7dc49881d69be",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1817,
+      "sha256": "f462f8ff689d0f70f9b501e50fbfdf5a4a4abe3a4f07cc7076fc1f6fd67c68cc",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12889,
+      "sha256": "dd33d093fe028c6d11e0528b4251d989783b5db0560402c5f1d39609e7339fe7",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1815,
+      "sha256": "a47068d18e10d702149761103afaff88dc8607dad8607992edbddfe964499dd6",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12712,
+      "sha256": "5101c3e5c08d167450fe73094388644ae57f18792f50d28ac7cc39440724ba21",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "fe4d4969c23c617b49030dc45e63b2870096b4fed5ddb8bea2579070fbea9b54",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12883,
+      "sha256": "b81f268c34d8bb825a67eb37a5252bace9aa86154408a6c1fa7623521a55ac90",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1817,
+      "sha256": "2f6dd4d7bd55c3b6124e3767ddd48526fbaaa7b7a5df6268a1f30d0069fb8563",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12876,
+      "sha256": "28525771c1f0371966683fa238a80d4781988f4c730fc1eba58b16ea8b3ee208",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/brightness_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1817,
+      "sha256": "78d52403cd09e47ae7989c1fa4fb0eb5a20263f64e8f4a597c9e45e47df25624",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13390,
+      "sha256": "831309b640bb69a3bee0f1ccf7e21c487e30c71dfa2d622b8239dc5fddff6797",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1827,
+      "sha256": "d0c0f7eb076cf4a2cd5ea972937300f05364e4790ed8711f322004e13c30cf3c",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13642,
+      "sha256": "b6ce775dc0e6f7713adc917c0199002a386dec53803fdaead3ab24ceffcb4523",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1833,
+      "sha256": "5584f06cbc88e27aa4473a4e743479e11c9170a0e3124dab8e2f7c8b8b37d886",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13555,
+      "sha256": "37c1940b4c2c1cead783cf7e270b11c93f2f196b93ad429dacd566bb0f32b5db",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1829,
+      "sha256": "e2d4d3458221e98b6aed97ce39b7be032f20c873bf708eef9db5c652f6b78f47",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_m0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13769,
+      "sha256": "a3c673dbd6342991ba6209ec0fced6c6cd8435038f26feddc7adc34dcf2640fe",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_m0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1835,
+      "sha256": "47f010802315600ad822a1bd91c64e49e1eb1d0a394cdad708c963defc965801",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_m0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13666,
+      "sha256": "3313dd41fe0d553e6244cd5c924c56d7c734362e515e0585534cb5d61def0c4a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/color_temperature_m0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1831,
+      "sha256": "21fef0e1729bb20b1a5eaa0a1cf39c2164a5322b562f699a1fbbfe8f901e8a55",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12695,
+      "sha256": "1c7707c78de73016ca589b860ce0a9836859bac2377167c797d0f3c1fcbe5777",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "79ec2ff23db9ffda1440db1015aca47987c0332182c70bec2492271ff11d12f6",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12668,
+      "sha256": "f65aa155ab5ae0a3f530b87cc2d2757db0a3248eff238593012b622fdf998b88",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1810,
+      "sha256": "01705ecaf54c89606eefdabddc8f4c0ae10b7f464b770178a4cab91c3103172a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12535,
+      "sha256": "35c1de62ffdaae2329ae860e6faa78788ecb0f816cb49af6a54440ce9a2dcef8",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1809,
+      "sha256": "1d27f0568cad66d03d4ee20b014c483738b7a173e03436802dbdd41c73122b1a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12690,
+      "sha256": "a0728febcaf8ade3e148375bedf4cc7587bd5e863a42640937a10df2f2c9c4a5",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "09d77387feb31b24ed7650a24b2694a2ffa3b1dd0345b494fa40f10dd59e5e9b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12687,
+      "sha256": "695ad94000e6008b1592713b519972168093959cb73d2cdb73b7eabb4d0bc012",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/contrast_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1809,
+      "sha256": "000d08e6077363fafd4d6ba1b7a30f7f0381411553665e937bc5619242ddf208",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13578,
+      "sha256": "2fc1b9b745bf970ab4dfc31fe2258ecbfc0f664bf680a58d48d242af6535e59f",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1831,
+      "sha256": "da3a714c61e30aebfdbf247f026c172d8028aa6840a90cb5565650fe51e17c32",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13763,
+      "sha256": "f6270e008e2b3f2d551663fe70c8883d14ed32f4c4762fbc42aae34f7c8ac57f",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1833,
+      "sha256": "0b244d33f92eef301b29267aef2a27a15263ba36802670f8066971bba4385b83",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p4.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13736,
+      "sha256": "99edf840e552ab3e3828d60ea060b3cb4e472eaf8a2c71d82f90c3b51030f165",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p4.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1834,
+      "sha256": "e881608957521e39e62502cc99b572124b2e17f5f0c3bcf1a39abcec3ecda0d9",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p6.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13764,
+      "sha256": "12815e3ba4467881cb502af737679a009537f045a150360320dcd9414140a8bb",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p6.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1835,
+      "sha256": "39cac7c1641752bcf51bbda7c4156b624b8d75e0d3edfeeb8ebe6dc7e9a3e8c1",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p8.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13752,
+      "sha256": "2b33704b259f36156ab59c5e09e445205e1002d55e88a5023a6d69a32ec5aaec",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/directional_shading_0p8.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1833,
+      "sha256": "023599d9d8893bdc7a2fbddaf0919ac7a65dba39a23fecc11d23a4293f9399de",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12363,
+      "sha256": "414c37c7d2bd9e70195aa678eac68387aae3a95941a093fc2a9b3acee6c660a4",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1806,
+      "sha256": "1e974393ed73a38a6f513344c5d91dfa480901bdb21bce0cfd580cd27a2b3e78",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12393,
+      "sha256": "21ec4917e01d827ee2c914b69c9e0ca656eba4e7ca75ed2407ae57ee68d11e35",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1807,
+      "sha256": "d963240093f4f823426e41ab5d61732cbe852db9282302aaae299dfdc0243624",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12218,
+      "sha256": "549b8175e56b596656f021641d77414ded1b11048e0232009e145d99a03af71d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1803,
+      "sha256": "f6e1d5aeab222f859105f80ad7b462d17a401401eea9320494158da51d7b2420",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12362,
+      "sha256": "fc895a597c8d6fcdb49482a8ff639574860b92fed37ddd18417311438aa3518d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1804,
+      "sha256": "81d53e451a477a450503c8101e8f724b4a57cb31835c1a75cc66d8b967d89f28",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12256,
+      "sha256": "8948732462048dca0ca311844fb235f56a50b68ab1de1e6ceaf608983c7f31c2",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/checkpoints/gamma_2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1804,
+      "sha256": "a28bb74e0cb31e631af123fb63d1bd451062ec3d44ace4aaa266985d29855e69",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/conformal_thresholds.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 16925,
+      "sha256": "1651d1955f3be16a61b8a6078508be56d598952ec180b9dc84cbae32c715fd3d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/bottle/conformal_thresholds.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 53125,
+      "sha256": "a45d54d32c2af44e00a315f9a9e90d092dcbc3616c3a168de15d58be32f0d602",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/calibration_config.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 1237,
+      "sha256": "a84629e09c0fa1a875ae747837f26bdba45ad7515736506ca551709363b2f515",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/calibration_scores.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 314305,
+      "sha256": "64be7014110cbbf662218784f9c4ec1cc63c99304e890170118de3fb6e89fa5b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/calibration_timing.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 1924,
+      "sha256": "6d07552662fb3d84b19844325cf1e91c2f43527089db889d86a948435bd8d8ff",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12619,
+      "sha256": "dd2167fdc9ccc28de690137ef8c8d77d1ba4decae3c49bf4dc7d844740fee196",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1814,
+      "sha256": "7c70f850c95945538d69489f637fd87b20b5d0baff29a5ae20e35a2bc91158ed",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12655,
+      "sha256": "f364b4653695445f1008553edfc92c8392616ee3e789a8820e19221bead7a48a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "5871e2d7a4405a77a08e134562e2d0b5d8c26e2127d2ef99f5313277c3f9d0f2",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12483,
+      "sha256": "87ed83d45403e28e6672c9f7a9a659169044473e508a8877aa20bee10fd6749b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1809,
+      "sha256": "76f267fc01a9b62298b9c9bd35bbdd8a54956840e4681c3ef2d8144b2fd8534d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12654,
+      "sha256": "85b3a42d1f0602ffcd2e678fea34557a20632588a73275ec838324b10845624a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "5bd10022b72797bafbd4e4775fecf81db4e1a6d16c646387b08f7d02d37c0f57",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12621,
+      "sha256": "8bfd5cd296d8cad4e9042fe1704505964c1a6368b041cc4356e45c0a9387143b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/brightness_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "71930e2504a93c6e1a3cc1856a1fe5f8c5c7a03f8630c7e27816424bbe160ffc",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13196,
+      "sha256": "46dce80c0ce815e74d87f9e52746ce71b87a267fe988d8f75955b147acd7ceb4",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1823,
+      "sha256": "3a208a98f22d60bcc81e06c7814f32fdc4805705c1c8a6a3aea8ad6ff4bb0043",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13421,
+      "sha256": "733fc44a57ff1eaeccdb6e88c171f5905bedbc03f21fc670ac5a78af56c5f51a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1829,
+      "sha256": "76b9d0a7b919b8e32826cda8c7fb6b26189866e63cd0dea2938e6fb9a7da8ff2",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13351,
+      "sha256": "b0f6ea130e38dd39bc76776995293c38ec1057d963539c0be1e3fb34715c8084",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1826,
+      "sha256": "e4b930a6b113be31ed0e5a902d9af9609b620faa09a5bfa36e0aa285b751cce0",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_m0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13535,
+      "sha256": "5d52897092dad9a3646972fefe770ef502d1e6ffc9077dec46656dddaaf67d12",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_m0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1832,
+      "sha256": "bc787e12bac6ba1e8b499fae9ba0393fda74a04181bf86776b6dbbdaa2727aea",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_m0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13457,
+      "sha256": "6de9545d72d594fd9e24ad333cc241fa296bc034c186b992566e7dac65262b64",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/color_temperature_m0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1830,
+      "sha256": "ab5c225c89d35a61b140a7f0787bd9d7718ffd5eb72c9526fd57f15fbff49518",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12441,
+      "sha256": "5fb87afea909acf9e97d1d774da8fc17f93ffd8e854b1287e6270eeaf5c1d5dd",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1808,
+      "sha256": "ebc192165f2b88bae8581744259b377443143c7c44fd90f6c741653e36f201b6",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12430,
+      "sha256": "dfbac21baced7fb2cec12e9adc5bcd6423f72a85803165fdc2dda84beaae782e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1808,
+      "sha256": "ea2181bf0ffae41eb34a22153ceaaea48c4749eb7fbdf003a37e83f862ad3b87",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12297,
+      "sha256": "0b89cbf3fc41824df5c72e3b4aabc09d05abc9738b5996663497fb251ed2c7a6",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1805,
+      "sha256": "59e2def2c1c73f161762b82be92fd8f5603ab1921e16146ab778ec081abad0a5",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12423,
+      "sha256": "5365ba34057208359d56ebcd1ab2303c608b50a1bbcfe3312aef5244a9c97331",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1810,
+      "sha256": "17245e304b145e600b462cdae305326435ae351d6db6ba143b3db7d176d405a1",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12453,
+      "sha256": "237c153f9c37329d4b69168f13beb28d409b0be0c95c7c6f9e2005db633dd735",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/contrast_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1809,
+      "sha256": "df4c469e58cca90ad7cc773851b859f52de2f4942fe4021f11d4f06356d32b93",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13392,
+      "sha256": "0430564c39a4c0e4343516a984551202e1c97cc7c38483f3065a88ef51967689",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1827,
+      "sha256": "e8debe51fa4d1d0c45e49cff164825ba8cdaf8d4907cf2a10b8df84cc8964a34",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13528,
+      "sha256": "ed11d9541e0df96e330bfdeb032a17299ecec0d9d214d48ab4f3f8f2a35b143f",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1831,
+      "sha256": "c956b7be411baa99ffb0ed3bfae67ad699cedae58d229da22e505ddaeef2d0c3",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p4.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13535,
+      "sha256": "fbbadc6e3f4c4d5d071be916ac145f8fdad4d7da0ef72c4b87c648fafee4658e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p4.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1832,
+      "sha256": "ed8fc9b23c162f1b7b5c7eab318b0a25d59f7fbb2f3af8f8e0be09c08633488c",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p6.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13527,
+      "sha256": "6df73c42e62569e76048f9edfe841a15e143c32030b7536bdb56f04c9cd6a4c7",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p6.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1828,
+      "sha256": "28637eb266c69473f57fd32b0880e18c16da8914e0418a943ecba5dca052a070",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p8.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 13528,
+      "sha256": "a9f7d2ed99e6b927bd2ef5d2539f724c5912e143d2d156e7d0e6681f3ad67938",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/directional_shading_0p8.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1829,
+      "sha256": "85931a5fdbd5f1ba0f6c8fa98aceace53cc623d8140a5ebb14e144787c0f766b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12125,
+      "sha256": "622dda25bbfabb9ccdbcdb83e09fe58224ce1ea11e5479a75a45fb201eaf1825",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1803,
+      "sha256": "8810d9a1c40b7a38e9269ce0a23b2d69d131949023a89a4a0c4a9e5d0d483107",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12131,
+      "sha256": "1f05a8c97b12c3e5304fe0878727fafb6a539b9c424d58aa88d747066735df14",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1802,
+      "sha256": "21bbf2456ed1dbf1de8fd99257a9eea450840bd6cc3746d01db2384630b290d5",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 11989,
+      "sha256": "4b805e2de75a46781e6f949f106105d085f8425bfbd5fe518bd08d0172876fcb",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1799,
+      "sha256": "bf8d23ff2d734f5e55f9734a00cbceffadf287cf7fb1d77c26337b06c29e6553",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12142,
+      "sha256": "ff16d986541664a08909a85f495a4fcaef252f5db02590ce9be18d4089b5ed14",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1804,
+      "sha256": "0ec793f1c6889d5e77179dc4b47cd1737bcc7ab927de614fef604693fe04fb21",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 12017,
+      "sha256": "e915cd7acb641a444233fb3bd3e3a3a2557ff5ebc249312a68cac801cf261ddd",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/checkpoints/gamma_2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1801,
+      "sha256": "77af6cc95faabd2fdb0edc3f844d84c85f8805eb0a3822364ecbd2dd41622912",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/conformal_thresholds.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 16657,
+      "sha256": "5e37dbac9d6c9b54a2cf965a77228b4aecc3cce158913d337c33ea485ffae4c2",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/conformal_thresholds.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 52889,
+      "sha256": "d2d8d51ad4c0341e4f50c09a51542976c9bb36e99109fef6afb41132ca5332f0",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/grid_b1_calibration_source_scores.csv",
+      "role": "b1_source_calibration",
+      "format": "csv",
+      "size_bytes": 3345,
+      "sha256": "9573dea9b7eeaf35a06db784f5645532ba7c46f61a8a5b0d1b72b20f1cb43114",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/grid/grid_b1_source_threshold.json",
+      "role": "b1_source_calibration",
+      "format": "json",
+      "size_bytes": 2620,
+      "sha256": "302d8ba8b0799a9c6381f3963fbde6fe34b7711c561965d9503173995f19a462",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/calibration_config.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 1247,
+      "sha256": "498658a574bb32aeb6e8f95b6179a33cd248e3dce79931728d731fd2d8eb29c4",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/calibration_scores.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 125422,
+      "sha256": "5e4fb44625fd07f76df3e462bfd5852874b873868b4855e5c07d398dfa3e78ca",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/calibration_timing.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 2062,
+      "sha256": "cbb477375819d6168b1c4cea78674025ec59a5340c6d7cfa64c94b6a626fe7dd",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5149,
+      "sha256": "da870ff817420e9f671ee590768b715fe66c1017457ece2894e96d52832a9460",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1816,
+      "sha256": "2197627a59e343251ee3b664fe08451c5b31f157f5c6675f3b5f8137356a543d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5137,
+      "sha256": "b49ad7efb55fa0a68de985863442f64fcd509bccfe211558fc9dc3fedc168dd3",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1819,
+      "sha256": "0eaf0c3de0d507d6de3f81b90bdc74c489c171045aa9b3c03e60d6c7033dc45f",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5087,
+      "sha256": "1316e133efd41f91ce74c4e11a7246fd253d9539a34e2d4d93e30326371bfa5e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1817,
+      "sha256": "1c34e7699f8c2960ebff8bb7eace89216af50b2af4a00382241c073a5e5095fb",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5146,
+      "sha256": "90ed5d53cb9e1ca4f263ba9b5bdd801b4ae217b844af5e5d341b23312fec9d4c",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1819,
+      "sha256": "6e3b2f4197e5668582da30a070149394f3b832696286648a7cf92354686e0133",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5141,
+      "sha256": "7d87c284847fab425b9c2bd590cb7fb47f7b787ab87c14a9f44061ddf1d292a9",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/brightness_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1818,
+      "sha256": "0051b9fb14d322b3648539193d2e369dd2f48a2286b7e17efbaa74f27ca963ae",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5356,
+      "sha256": "deb5d5621f16b4b0e26358c58464064395fc04e62e1857bc57d41e692234dd73",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1831,
+      "sha256": "6e776c033129b9e5b691383871b5c42f0509825b3bf2bd2d470038f50b84ad39",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5435,
+      "sha256": "6030889011987c54032d3444cfdd08e8c6307ac930a2dfcf248d296736e9ee03",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1833,
+      "sha256": "938a2c31bc80465124a2e72741daac6916730afc293a1d6379d265b08bcd70b1",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5404,
+      "sha256": "4e6e064e3f9ddd0533b829affc02e8fa3b08f5bd5a0f79f8ffd13d7d1448a2de",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1831,
+      "sha256": "0943659d90d783cb86588248627f22a0b4d946a9fae14e7678ce5df091e348ff",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_m0p15.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5473,
+      "sha256": "c14120986a0ec01f013f0f5b44fe585d6a5ed754bd7efe1ae5a30925514bab75",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_m0p15.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1837,
+      "sha256": "f0669a7d32cab6883e1e354be4d3063d0331f448a0b8e87d534c261e7881899d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_m0p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5452,
+      "sha256": "5d9ac50694d365134eb87fcd94a0e2de77b73735fa7d02c1ea83a5c195ff5835",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/color_temperature_m0p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1834,
+      "sha256": "e5e69cae825c16a34417571cabdb68fd9b7e19ef6e4bf6ecd5cd71b6aa0cdf59",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5075,
+      "sha256": "0828b4f1965448cee6b626fdbfac9e1422c5c08d9b3a96d26035c099812a3600",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1815,
+      "sha256": "a93e0f246db006c42eac045e016f3dad19e747e494330957674e0a656f0d2560",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5072,
+      "sha256": "60c55ac7555d490fe0213b9488cb6d3234353d22027ab0fc6beb1ad21eaab521",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1816,
+      "sha256": "52257f1ce3a816db0e337205c76f202e4f09f3c8b2b7315ac4a3381597f4bda9",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5023,
+      "sha256": "bcb5b0f2e904e69525e78ff296a12962e147ed1d37a361ee6fe6afc56e396d12",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "38aba85f2766a37f8696a3a0219782f32817b1a9ba75bdfdcc139647830d96d5",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1p3.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5086,
+      "sha256": "eea96ac216b3e27daa015c62433d5fd93d773ef5ed39bdf4bfc180c91b9682ce",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1p3.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1816,
+      "sha256": "cc0530b7f88664f83fd0ea0a36b1e46a0aff1f36c058c3943fb8482727349dfb",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5067,
+      "sha256": "c3a1246d4a19ea2864ccb4a17cbd7e2236fd4e2f6f68f6c53c88ab63de13f70a",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/contrast_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1813,
+      "sha256": "ad0d497ee8189570f1bc186d0aba1f53333ad05c103cf2c457a1cbf164178d1f",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5423,
+      "sha256": "7a246e5f5c8ed1c0a3aba84f5f9e34fc68a82364e3baa6a5b9155ae726036de7",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1835,
+      "sha256": "1ad86add1b1d6518ced75a88a22ec5f71cd6cd43cfb225526e344da277e22afc",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5474,
+      "sha256": "d644b463c5d6abea22bf7e153296e9107216ccf1a24fea7f8de928f0cfe59b65",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1837,
+      "sha256": "89e77db9673b4beee0afba93c2ca1aaefb1f027c85ed82d26517f3f3994627e0",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p4.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5482,
+      "sha256": "a2e8b11070e083e241fcce1540386019e380703083638942467fb75ea1665f4c",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p4.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1836,
+      "sha256": "d3f27a412666e045b92bf05ea6245250ebe6441d8e4d07df96a529e03abd330d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p6.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5478,
+      "sha256": "f49c059ab66365a7bfcee8fd9fc0e200a5e694de9ffca1ffd629bed88f9e4fef",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p6.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1838,
+      "sha256": "69f25e71ec8a38c9a8b65dff89727f8dab1144a6a2edbda63ba35247f088e098",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p8.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 5480,
+      "sha256": "fc4bc61649d7352660fae1ed181d829ef7669321df178328ae1bf97fc79e485b",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/directional_shading_0p8.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1836,
+      "sha256": "0049ab0f8f812fc66c9a52e6cdd7b1c737cc6ff0e6054c8f92fb30af02b9e237",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_0p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 4957,
+      "sha256": "168a46916f758b03728a84aff47e855f382258d342a2d956dc4da7eb218a0db4",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_0p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1809,
+      "sha256": "44d1bea5ea27e46f937dfe0166ecd24bc9e9970720d41db2fb9c6ae59d02840c",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_0p7.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 4953,
+      "sha256": "d366987ae1eca07e3839140c03666e41a21b1e2d9cbcb4e81ad0a71a7940fd5e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_0p7.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1810,
+      "sha256": "bce25e8fac4ca6e62afad644f30b474e42f24c635690bc4397ca87dd1c98b532",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_1.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 4883,
+      "sha256": "a05a111c55244241472980cebae55055eed8aa83e51f31e31e21d8cd06b27a5d",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_1.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1807,
+      "sha256": "eab4c6bf6f309983bec58b794ff5a6f917674cca507374d67509fb11445ac26e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_1p5.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 4952,
+      "sha256": "acee90ac277896702df7b7c3d261117a634161d62594e055cc792f3882c73c17",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_1p5.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1810,
+      "sha256": "a045a274a42d9aee0f22afa020b73057f69361fbbe020e3c935e3b11fd8a97bc",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_2.csv",
+      "role": "calibration_checkpoint",
+      "format": "csv",
+      "size_bytes": 4910,
+      "sha256": "399c5cf8283ec324c4a4981f4c9fba520c17a6239f83058daf1726185ee51098",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/checkpoints/gamma_2.json",
+      "role": "calibration_checkpoint",
+      "format": "json",
+      "size_bytes": 1804,
+      "sha256": "9d71dc68acf36d1b0ad8b9d29eeb381cae64f86a1ee4e650e2cfd09d6d0732a9",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/conformal_thresholds.csv",
+      "role": "b1_conformal_calibration",
+      "format": "csv",
+      "size_bytes": 17273,
+      "sha256": "b0ebe846e6f963ce12fd461705f8bcae0f38ca860040fd14fcd1e964da551d8e",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/conformal_thresholds.json",
+      "role": "b1_conformal_calibration",
+      "format": "json",
+      "size_bytes": 53503,
+      "sha256": "e23213424c70a699d325a28f1b59d05880b14c7fe8530b3fde0e0eb616612637",
+      "provenance": "phase_c_b1_shared_calibration",
+      "scientific_scope": "target_b3_25_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/toothbrush_b1_calibration_source_scores.csv",
+      "role": "b1_source_calibration",
+      "format": "csv",
+      "size_bytes": 963,
+      "sha256": "eb25e0643884aacfd1aebe24af0f232911ad35e42628e2864208d2d864792d46",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/calibration/original_reference/toothbrush/toothbrush_b1_source_threshold.json",
+      "role": "b1_source_calibration",
+      "format": "json",
+      "size_bytes": 1998,
+      "sha256": "241f433e97a0f574a590c8c18fa22c5bd191a727d606be6c8adf9d5abe75f69f",
+      "provenance": "phase_c_b1_source_calibration",
+      "scientific_scope": "calibration_source_neutral"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_alpha_sensitivity_by_category.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 9770,
+      "sha256": "896beea8f6ec2243ce3bfd99354be7a4b08cd53edd3945a919dac327fb3dfc48",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_contamination_regime_mapping.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 1945,
+      "sha256": "9a9ce68b207ee3a46bc65da28917009d3224ce1bef82a4e5256003bbc930f3ea",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_extended_b3_provenance.json",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "json",
+      "size_bytes": 1063,
+      "sha256": "f2d4700e6d130ac3d5060263f887aefa21244a62e47a99741654f15103238fce",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_post_calibration_drift_matrix_detailed.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 1042629,
+      "sha256": "3185ca26d84202f272a1979716424e2c0423469d149d28200d80b617027e6c42",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_post_calibration_drift_summary.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 1741,
+      "sha256": "d4adb0863aac1e7a85493bc80a1e5c4d0dc02c70f1088ca76c234dacd73459ea",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_sample_size_sensitivity_by_category.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 9315,
+      "sha256": "3e2aa82c46f034236eaeb8a9ba08f00ccfa46f663a2031bd884d30ccf13be97e",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_toothbrush_and_category_diagnostics.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 2557,
+      "sha256": "c7307e6e2ecf40499f4f08c659746cda63a0bb4b96c43a7a78560ea5d4a77610",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/extended_b3_analysis/b1_toothbrush_normal_image_fp_profile.csv",
+      "role": "b1_extended_b3_empirical_analysis",
+      "format": "csv",
+      "size_bytes": 3921,
+      "sha256": "fa454704f85daa879df8198d81c5a5ac6f8703dcf4c334bf533efcf2252066bc",
+      "provenance": "phase_c_offline_b1_scores_reuse",
+      "scientific_scope": "photometric_shifts_and_25x25_drift"
+    },
+    {
+      "path": "results/b1_finalisation/frozen_scientific_protocol.json",
+      "role": "frozen_scientific_protocol",
+      "format": "json",
+      "size_bytes": 11152,
+      "sha256": "566579d06c18892ddcab9e26145ff6ec894fcfc51026b60b86ec7011c9cceebd",
+      "provenance": "phase_c_preflight_freeze",
+      "scientific_scope": "all_16_configurations"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/execution_summary.json",
+      "role": "global_execution_and_integrity_summary",
+      "format": "json",
+      "size_bytes": 2489,
+      "sha256": "9bd7b5beb3fe6f032419ef00ceef01d5d9ae7ad6676d897e9ffc4cb4403bde83",
+      "provenance": "phase_c_orchestrator",
+      "scientific_scope": "phase_c_global"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig01_global_16_methods_overview.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 344310,
+      "sha256": "ac2fcdae44d19a53112d57d7f956ec9a7832c6bd0a7d4abd15230a49d19bfd71",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig02_fpr_recall_tradeoff_16_methods.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 180723,
+      "sha256": "f642989cdcb4ca21682345f6d15095a19485b93fe9fc80294075e3e214beaa6f",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig03_by_category_16_methods.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 474041,
+      "sha256": "d9f76e50238df60420c10739d1572363c8051e5c902f5c88948e1d54bed65d52",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig04_heatmap_fpr_method_condition.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 317062,
+      "sha256": "e07b84472df45c838d4d5f15b008d1efd6c3c3b1a729d924ed638725d80e98ae",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig05_heatmap_f1_method_condition.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 322697,
+      "sha256": "2544f0b85a68738099d039b10a6ee8f7895156b6b91b79fc8b828b89d14edd63",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig06_heatmap_auroc_method_condition.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 302353,
+      "sha256": "6143c8bcf8cfd1d1f858e06488986a6c525f0736d64fb5d2c93185db78f4dc42",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig07_bootstrap_forest_primary_contrasts.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 189133,
+      "sha256": "49026c6668d49d0786a6dea45be62bbb6ceac755f9c94b7ce88d42c5ee055048",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig08_by_photometric_family_key_methods.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 198608,
+      "sha256": "5b4e2ca20de952a5314a31d128dc4f75537518b02724a44a2521de0faa8cc125",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig09_severity_response_vanilla_vs_b1.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 326405,
+      "sha256": "20d6d8942cf94afd4c529bb843be60412a27d85230cd1c8c3784680a28bb2f7d",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig10_vanilla_vs_b1_equal_budget.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 242029,
+      "sha256": "0333a97e00fac6c5cb6a1d620fa5b6ef0181087b3e727351e0e57478aa5d836c",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig11_b2_variants_comparison.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 340940,
+      "sha256": "74120507d1157b53a4d839a9c0fa211852898bba27ef4670d55c25d14b5a236f",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig12_b3_impact_vanilla_vs_b1.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 189199,
+      "sha256": "dd640ff149ffa3437a655f38ff01cc7a5e239bc31eab3eeddb08ba28c0d8e090",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig13_factorial_ablation_contrasts.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 204392,
+      "sha256": "45746d43c6a63bd987e48ae8f74f1b512d542de86332a0559ddbad65e2f06958",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig14_memory_and_latency_costs.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 305316,
+      "sha256": "2d0f9e73ab95f000297ea1d4125633ea5f16292606e4cf231a470b8ff5f98c44",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/fig15_b1_extended_b3_sensitivity.png",
+      "role": "publication_figure_300dpi",
+      "format": "png",
+      "size_bytes": 566303,
+      "sha256": "58a3f5b87f3952a8b3f5b97fcc4c63a228cd3581b94fca489f540e1d0ffcd255",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "photometric_shifts_and_all_conditions"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/figures/figures_metadata.json",
+      "role": "figures_metadata_registry",
+      "format": "json",
+      "size_bytes": 10395,
+      "sha256": "1f4c5ffb5df634a943109f3c8dd4854faccb41d81f31aa13a578b903b57f992d",
+      "provenance": "phase_c_figure_generation",
+      "scientific_scope": "publication_figures_300dpi"
+    },
+    {
+      "path": "results/b1_finalisation/global_summary/post_run_integrity_check.json",
+      "role": "global_execution_and_integrity_summary",
+      "format": "json",
+      "size_bytes": 277,
+      "sha256": "60cffbe7fc344be2666b6ad5c81a77b5400a679299e6c69f8a2d0e5a666b779a",
+      "provenance": "phase_c_orchestrator",
+      "scientific_scope": "phase_c_global"
+    },
+    {
+      "path": "results/b1_finalisation/historical_integrity_baseline.json",
+      "role": "historical_sha256_baseline",
+      "format": "json",
+      "size_bytes": 346611,
+      "sha256": "04d84fd4cd2ccb767287cd3779ce004083cef766af665df447087daf9655ea00",
+      "provenance": "phase_a_integrity_audit",
+      "scientific_scope": "all_protected_historical_artifacts"
+    },
+    {
+      "path": "results/b1_finalisation/latifa_retrieved_files_manifest.json",
+      "role": "latifa_retrieval_manifest",
+      "format": "json",
+      "size_bytes": 6770,
+      "sha256": "e0e27f16c830d5fdb4b095a1bd09239e00ac7ea981a372595f3e8cecdaf9fdac",
+      "provenance": "latifa_audit_f802bbb",
+      "scientific_scope": "retrieved_b1_artifacts"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/b1_b2_secondary_variant_aligned_source_thr.csv",
+      "role": "secondary_threshold_sensitivity",
+      "format": "csv",
+      "size_bytes": 95595,
+      "sha256": "b8dec25700b08d861a41289f768c637a11df43c02cbce1f07c22759feca1b51e",
+      "provenance": "phase_c_16_methods_consolidation",
+      "scientific_scope": "all_3_scopes_secondary"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/budgets_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 3117,
+      "sha256": "d35e7cb7c751e028031f54d8bc088f937d3326792dfaccf0a1462be28fdc2452",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/latifa_reproduction_comparison.json",
+      "role": "latifa_reproduction_cross_check",
+      "format": "json",
+      "size_bytes": 20156,
+      "sha256": "0f08d40f27852bb0a114cdd32877aff4811d690bcdca97ac64a792a00ed138b6",
+      "provenance": "phase_c_reproduction_vs_latifa_f802bbb",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/latifa_reproduction_divergences.csv",
+      "role": "latifa_reproduction_cross_check",
+      "format": "csv",
+      "size_bytes": 308131,
+      "sha256": "49bb019a0e79d498f329fb4ca0a3003e107d6378e7bcd2cd3b26695e4c25e498",
+      "provenance": "phase_c_reproduction_vs_latifa_f802bbb",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/metrics_by_condition_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 349582,
+      "sha256": "7e7a642bc5b644521390e888efb520b8a6aed6de9cd594f8992f7e1c3b264bf9",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/predictions_long_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 14293089,
+      "sha256": "675338f0da8ee8320d6e07caf487602db409edef83c9004f6257736b8b112f39",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/summary_by_category_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 49922,
+      "sha256": "509fb0b5d945a12247a935caf21cac48012c458c2212d93c2a21160182e22b6c",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/summary_by_family_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 74019,
+      "sha256": "6141f8392b30dd0ac6396e416f6519e93b2c004d63b1890b514e6d9e06946be5",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/summary_by_severity_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 47630,
+      "sha256": "a4278831a39cd65f7d4c6658ae9cc59020908a82de73114b97ba542ce3287d10",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/summary_global_16_methods.csv",
+      "role": "sixteen_methods_consolidation",
+      "format": "csv",
+      "size_bytes": 23827,
+      "sha256": "e0b27e9d0042d482cfbe59a4f545cd3cfe454dcd4965a95e38d5e56025d5d661",
+      "provenance": "phase_c_16_methods_consolidation_and_historical_vanilla",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/sixteen_methods/summary_secondary_variant_aligned_source_thr.csv",
+      "role": "secondary_threshold_sensitivity",
+      "format": "csv",
+      "size_bytes": 15334,
+      "sha256": "e6c50b1fcf1b8474d8af674185800eb5d006a51dd51cbd33f04f55c1b1efb532",
+      "provenance": "phase_c_16_methods_consolidation",
+      "scientific_scope": "all_3_scopes_secondary"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/calibration_config.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 994,
+      "sha256": "83d85a56fa4393b3caf5c32ca3368b515c91d5c7f1195ffa037d9810f3fa0890",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/calibration_scores.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 10028,
+      "sha256": "b36a4a602be136017a413997e02cb46c885753e0b7fa1a6c6697bdebcfcba006",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/calibration_timing.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 252,
+      "sha256": "76d55d587b70b347673ad24908b7709b3b3aa3f7ca08053636ad669e4201febb",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/checkpoints/brightness_0p7.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 5145,
+      "sha256": "8f128ed23c387edfcdae3eab04c492756abd46a52321fc301972b13520977286",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/checkpoints/brightness_0p7.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1819,
+      "sha256": "11a87139f09f299974eb4ec77b61a179015a81bf8561e10bc01ad48b0bfba220",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/checkpoints/brightness_1.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 5091,
+      "sha256": "786c20fa78cb55020fb0c63c97be186f511e59bc4f0758b6c01fc8b983dc719f",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/checkpoints/brightness_1.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1817,
+      "sha256": "b678ab2e01a6fd85b8011346c9275c709107d0300293f5f2cbca5fc25d736ab3",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/conformal_thresholds.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 1539,
+      "sha256": "4b1dbe7f892334e741fc9d8963235202276286f644e98513de9cbbad2a78b368",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/toothbrush_b1_calibration_source_scores.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 962,
+      "sha256": "4c093d763238639b1f6311453065caf8a1cf12d36b244a75e4a5b263eb37ec8c",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n19/toothbrush/toothbrush_b1_source_threshold.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1041,
+      "sha256": "2942501eff39feb6c9bda9e2d69690ef998c99e52e0cf52b57d48afd4343db30",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/calibration_config.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 992,
+      "sha256": "5adb8c3dd5ea1c11e18a235878062f1d20d80f4f9221208ce4c4bb9c209bfddf",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/calibration_scores.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 2749,
+      "sha256": "df7d258a4c4004a34151c278b71b9779e49953c7cd3eed9c7feaf017129169f7",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/calibration_timing.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 253,
+      "sha256": "c6c881184a8d27ccc09d7269defcd6d8ad32c70f37f7ea34e113dad30b3feb67",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/checkpoints/brightness_0p7.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 1471,
+      "sha256": "c5ce8fe7ae26ec42c3bda36113288cb9e627811a646d88fe586a085900bc518d",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/checkpoints/brightness_0p7.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1750,
+      "sha256": "ea21f6a5712c74ec0b2ecad50a64d666a35153bbe4731ac3bc16021ce1ff0caf",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/checkpoints/brightness_1.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 1456,
+      "sha256": "4d2a6cf76ed3f290ddc1ca1f336535216b3fc4016051a207171756025339272e",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/checkpoints/brightness_1.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1747,
+      "sha256": "582ccf685c2d990b8bf82ed8ab1db1681025224bd0e1ff32139e56040db50c8f",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/conformal_thresholds.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 1257,
+      "sha256": "bef7ebb7a826a2d7ae1c64a2731b68f1fb592721c92e7b2a117eb7fec204985b",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/toothbrush_b1_calibration_source_scores.csv",
+      "role": "non_test_smoke_validation",
+      "format": "csv",
+      "size_bytes": 962,
+      "sha256": "9b61d47387a0d4d34123351510a6a618882f24e3734a72cba46804d3e558b46e",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/cal_n5/toothbrush/toothbrush_b1_source_threshold.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1041,
+      "sha256": "2942501eff39feb6c9bda9e2d69690ef998c99e52e0cf52b57d48afd4343db30",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/smoke_test/smoke_test_report.json",
+      "role": "non_test_smoke_validation",
+      "format": "json",
+      "size_bytes": 1827,
+      "sha256": "0d297579369142803ab279ca2cfd0b7c45fd18b732c574c2182c708f1593bd4f",
+      "provenance": "phase_a_smoke_test",
+      "scientific_scope": "non_test_target_b3"
+    },
+    {
+      "path": "results/b1_finalisation/statistical_validation/bootstrap_16_methods_cis.csv",
+      "role": "paired_clustered_bootstrap_B5000",
+      "format": "csv",
+      "size_bytes": 168522,
+      "sha256": "247c436a9f4b0d0c7557f6169b25d3b1b94d58456c25546ef389b260957350e7",
+      "provenance": "phase_c_bootstrap_fixed_thresholds",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/statistical_validation/bootstrap_config.json",
+      "role": "paired_clustered_bootstrap_B5000",
+      "format": "json",
+      "size_bytes": 837,
+      "sha256": "5895b468cfed407e9fb1b971d890d9a6a7033477b83ffe14781c879bc1d64970",
+      "provenance": "phase_c_bootstrap_fixed_thresholds",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/statistical_validation/bootstrap_interactions.csv",
+      "role": "paired_clustered_bootstrap_B5000",
+      "format": "csv",
+      "size_bytes": 87298,
+      "sha256": "a5f8c8e06dc2cb5004a0c2ad44a8cc982182b22997e19c28a58569c12dfea5ae",
+      "provenance": "phase_c_bootstrap_fixed_thresholds",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/statistical_validation/bootstrap_paired_contrasts.csv",
+      "role": "paired_clustered_bootstrap_B5000",
+      "format": "csv",
+      "size_bytes": 270313,
+      "sha256": "144a1eeef8976bd75b102191cfbce63930f9dbbec89ab5270b4a3dd359abf964",
+      "provenance": "phase_c_bootstrap_fixed_thresholds",
+      "scientific_scope": "all_3_scopes"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1544,
+      "sha256": "963c9617245ffda8d1df8bdf7bc309aa6803797dd2a25bbdc9062c92d53a0c2f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21664,
+      "sha256": "1c6c3fd0a8cb94a965043e2bb811c12a1d59c086a171e9ea8d09392cafe001be",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1545,
+      "sha256": "3d17f941cc78c5c8aa3162184e860210b76c0b04400107efcea3ad8303e56100",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21677,
+      "sha256": "1e7ccd5b1ef53168f0664a50d74d912450e76ec61217003740eba1ddab686fee",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1543,
+      "sha256": "2e949ace8260616dbb0537b7754eef44663e6fdb9a8a718a4c2ddd2806edfadd",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21437,
+      "sha256": "7cd68f17c53be978250c7588d83feb28364d9c8be4e6974cccb7fb9d31a866bb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1546,
+      "sha256": "4eb79becbcb7b913330d860fac050be56297bb86d7f1bac4de04b4aed4d821a6",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21722,
+      "sha256": "8579579d4237fde2942f8d8ca52ff6648b4b5698b8249922361be8be240c16a0",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1546,
+      "sha256": "4be32a4ce55320de1005455223a74eb12150f200c7743ec8d500f8a182b47eab",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/brightness_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21779,
+      "sha256": "dc2fe9dbaaac15c3cd28766f317e42f988fcf94cf760268aad6542abac75967d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1557,
+      "sha256": "3715e698d7667a9b49a5e055539f444375c91607c60f8446729cfcb137c5e623",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 22650,
+      "sha256": "d765d266296e3603684db41a3b25ce4a84b3cedbc366694bcdb9904a9dc4918b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1562,
+      "sha256": "95a29a236078caa5b956d886bc9e0c8a2be54911d8a162d9d3a8ff8e3adabd3d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23069,
+      "sha256": "9d129b9282e4885c0ced11ab0551cf98ce2406bea7a7bea751f78b95bf771749",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1558,
+      "sha256": "32e2cad8c9413c8c6204de7e8f36a9f39e9b3c0499ad9a8747990445ff7de42d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 22882,
+      "sha256": "31b9a92fa55948fefe24fdeccbfc80cf32c3a457a281579aa2e5dc7884bd0d26",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_m0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1561,
+      "sha256": "f9158779abfa455bf18bac30b94cd78d5a5d78822dd2b8449c563abd2e151b42",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_m0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23199,
+      "sha256": "ee1383bd750dd5d87f817295269a374e057db6eab7e1cbd905023bf7a3b6e908",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_m0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1560,
+      "sha256": "f6690464f09b69cda455e5ff43bf48786c36a58bcc0e3fa15ed2383e8704c2cb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/color_temperature_m0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23081,
+      "sha256": "3418f41e8eeed2c15580555ae825d5e9e7b1bb514e9abe8149da32a5199828c5",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1540,
+      "sha256": "897dda4c0df062b3d81c3f8da9463d0303b8f8c33ffa4c7ee252f0622560986c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21429,
+      "sha256": "03ad6ed9a965417bcb40ff86cebab8e335a86f967bd8cb963e541d932ce9293a",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1541,
+      "sha256": "90445c25cc5e1590dcc1a9da3c304dfc96728bfe04d2aebdd847458b4bad5d7f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21435,
+      "sha256": "99b81d57ebc8be5d3845386421258f3d248359a8d6770868acd2287bbaa5e717",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1539,
+      "sha256": "38e60dcfe143bbe6cb625eb6e0d37c5b6bc10ebbdacee25729b5d9e6b2b04b0e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21185,
+      "sha256": "71d474112aeca5b2f5740e3ac0e9a251a179f31cf37ecc6fc680f7dc71f876c3",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1539,
+      "sha256": "7ab60c4feb6ed8ed7bd8dad8c2538734d843926b9f3bab20274e2052910f4edf",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21410,
+      "sha256": "8bb0cec6c005e8134e5a8b8f4c7420db44826fda925b44c26ed7d5e19b2de840",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1598,
+      "sha256": "43f5117cd802558ca8077e34965c119a3040f1d4bb3264df35aff753fb6bb886",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/contrast_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 21413,
+      "sha256": "0ad91d2badb4edd7f0349be8d30cfb2e981c3258b130637920461fe3dba829eb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1561,
+      "sha256": "215f610c1feb310e074aa1cd27ae5e00dcd8454972b7b9f6f7d3ef04d8f3a448",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 22994,
+      "sha256": "fddf4e347c76a6c4cbbb0a6601be6aa2841baf00219919bd449bfaf2f74e2651",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1564,
+      "sha256": "daa788439d7338f6b9507d6524a4ac047e16358d9b364812ef9cb1581c22989e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23208,
+      "sha256": "e2ffa017788faffd6006f318dff9cbb39cbaada1cb564fa84a9dc62797b66e0f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p4_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1563,
+      "sha256": "2fadb91e95436acada2a746e22bec4b2ada23d0865d30a52a5ff374848e847e0",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p4_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23238,
+      "sha256": "6579128b1d1eb8ee52db42452971096373d1fb8ab0bbf30f0dc8cb6733f58985",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p6_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1564,
+      "sha256": "c6e941d45fa8d06359a0f666e92aedfb46e5dd27902c095f4c7a918dc389c531",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p6_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23256,
+      "sha256": "65de86ef144d7bf25b69d8189d47b9ffb8106845f2bba154d161ff82708fafc4",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p8_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1579,
+      "sha256": "b874b2292cbf9efc1c1ee3e3656978a6e1d2da798a22ff9b99acaa8e617bd893",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/directional_shading_0p8_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 23223,
+      "sha256": "eccf05d0769ed3145609c6f3788084902a901f46014467dbdc1d25cd32eb2e39",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1521,
+      "sha256": "9c8a8cc07e48ba135ef05f20e57a36f98c1e931a34a875d066985241e8d0b21b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20929,
+      "sha256": "abff723fc50f4f282d0cea4f5d7db3eeb8723a72fb8fb484568e9f635a229b5c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1536,
+      "sha256": "285e8b21520041d14cc686fc318cee6fca467b2a5b58260895abce1579342152",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20927,
+      "sha256": "3261a8ab732f5170ca273a9153d30fede1783500acdd70759b7076d9a1303065",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1533,
+      "sha256": "e241e5bee116b65cc786b41a2ac778cd4f1ebc8a5639c77951e7b055ae465268",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20667,
+      "sha256": "6197297108520d610fad8227d533a9e0b679c4232a67eaa6d6f13822501984ec",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1535,
+      "sha256": "93d97fa3a0481fdb201ce8d564528ca5b343d4d0bd762ca8f8195985435a64f7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20904,
+      "sha256": "1578906d43c8eefd2ea2657e1410080347b7763b2b47c238b9e38ce8aca10cad",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1546,
+      "sha256": "4532d6e3d8d7bb48fc4cd26bb2526edb4372e0bd3d36a3322c5a38006e627d79",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/checkpoints/gamma_2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20736,
+      "sha256": "d7d97c46f94b1fbad0371335615a4c05ba8335c2414b15e14547553d2fcd7375",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/evaluation_config.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 823,
+      "sha256": "ab91aac0e1615bb839f6595e2663f74e6e59c7d055d149bb248b3c00894e13bb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/invariance_checks.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 649,
+      "sha256": "b1aef1affcf338f7eb6e23e93da052fd0e21816d931407482682032931fb1b21",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/latency_metrics.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 3449,
+      "sha256": "3b9834f294f6f9e8b7045c68144cfcfedebde7f5d02af0591a1d9106ce248317",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/method_predictions_long.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 2914341,
+      "sha256": "f56ff21c1dfb33867ca7597ecc72ccacf69f6c9853f4942284438c06efc47eef",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/metrics_by_condition.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 48043,
+      "sha256": "0c875d4839253e1e6912dddfadeb8a839aa42828d3517b6de7d7de62722663eb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/metrics_by_condition_variant_aligned_source_thr.csv",
+      "role": "secondary_variant_aligned_source_eval",
+      "format": "csv",
+      "size_bytes": 27640,
+      "sha256": "742647228e096e8b4c66c9cfd960f87ac3c6f209892b46b4a842cdeec45f51c8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_secondary_threshold"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/bottle/test_predictions_wide.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 883627,
+      "sha256": "6858d56668afec2850f793d025878b5fa406290222177d0cc050be398e4868c3",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1604,
+      "sha256": "39ca1f16252e021374c92c9e4d3d32fb6e348e1d1712a828961c7316f7520f5e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19546,
+      "sha256": "c646e9a2e9482dcf6641095c30eb359c5b60e6fe160e1a15c17604e3591984cd",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1604,
+      "sha256": "02b7f78d9cedd90447b2e6f74cb04df38edebc47335914ebd29aa7578787b730",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19584,
+      "sha256": "e8dda44f60b09fd472867d36fac4cc6f736cb30956ddf84c969d28b398cffbdb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1600,
+      "sha256": "df021895d3cd367cdb572a03a0db030d62fb21f2989a5c8ba0e85c7dba217efd",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19312,
+      "sha256": "1101f782cb799eaa6b238d65b9013c56af9c7468aa7786277445da077625a849",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1599,
+      "sha256": "b332ad79b04459f50b40efa4c1775f80ac5c5932fcde625ccd7e57c2fb981749",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19543,
+      "sha256": "bfdcdd4e6990d12da939e3f36f28f0449d1ad0cb7724d66935e7b1564e003ec1",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1603,
+      "sha256": "c0542c627321bbed8ebebf41057b84115b49d27d8403aafb8896555025fc8ea5",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/brightness_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19537,
+      "sha256": "407924e7b0ee1b2ce24fb49b58b541fa87e4998595e7be55a67b14da405d0ce7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1614,
+      "sha256": "c3a7cf9a276febe5594b1e4bad91f1223e4ad9c18fdc6abe9edd6e186e2d468d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20432,
+      "sha256": "2c4db4875d8d0941102c9eb45651bc3427f1d870552b3f2535d8e45eb388e2c9",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1618,
+      "sha256": "7baba7035c8ca3f41a113f3924e221c58fcae8ddbcb1a3df2c13912e2b679b37",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20769,
+      "sha256": "089a6d83ff97ca3d156bf509d7530f52431ba87d7fbf3a1f3017da127477647f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1617,
+      "sha256": "dbf72ed3e2284171cc7ab6d6274deb7dbc96427b2ad28fb66a3cd85adca2d584",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20609,
+      "sha256": "dae51e9d47684c1fdf75c5a339c42eb9c50ac1e5ea5277d5bb1dc14288e00ad8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_m0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1620,
+      "sha256": "639d66f4e18cafd39b93aa3b7086b1ed31b2d7711153bb0ddf7817e82d4a6a99",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_m0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20961,
+      "sha256": "ef1d7dc6d4c2f0d53f55b55cd477d0d74e1391e67ec9a3ae49378fc43cd7735c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_m0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1618,
+      "sha256": "b17c53dcd90b14d155a5aa908e745d6cc43900cef08139ea832b5af9148830fe",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/color_temperature_m0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20850,
+      "sha256": "f69a1bcac77dd7d844bd315337a2f9a72b84ded7e9c1557affe890e8ff609772",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1598,
+      "sha256": "12b3b814f3c2946b0cb3b5a6aa890d0d222eb277e88a60f7a5d3ef9bd08321ba",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19235,
+      "sha256": "2b87efef8af72557f04f6fd54be96b6f78b0747d229fefb8c767ee8dddd2f220",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1599,
+      "sha256": "e0fe2efcad4e686c1e6791bdc0ef33b5b3ed1c228d8f62dcf894743d351ba9fe",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19225,
+      "sha256": "f852a08ebfbb7a602cf5c3743967f03e60e27301c45478eea88c7f49ea596bb7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1596,
+      "sha256": "6ea6c2a165d5ec7363e1aa24ed3bd3aa9d605075ac7954c8283107ae44a8262f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19007,
+      "sha256": "12a11e1569b0a112c6d394cd93756271c19939c587138f6606955643af9aa30e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1595,
+      "sha256": "c394fcf40652461b40051c46df8717839e29bbe5e76096ac994ad98ede1de038",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19266,
+      "sha256": "1299e20c3e02613d7cff30498ebb59979142687074ca0586abe16dba6990c239",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1595,
+      "sha256": "9059d3ad9956b5f92d874d72ec253b78f68b18bfeeba815006e72800103ee6c4",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/contrast_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 19185,
+      "sha256": "f95dda83267f51f2d5f5fceeb57a057e350e009e9df579775159c5518ead00b9",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1617,
+      "sha256": "98853f891552ee70cadfaf3594bddd120a1a66af7d550eaada4e4f1d08986d11",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20725,
+      "sha256": "30b7f3aa2eb3c254c7628e728e912fca2e4ea8c85b9a4bddec73002cc78bc5fc",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1617,
+      "sha256": "2159b53182a9ece6a787b90049258543a0731b8a842babe70ed4f1c2145746a8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20951,
+      "sha256": "dd4811d9b074fdba6edf577efb80bd73c68d0f1a0db810087338780c5a0dafab",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p4_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1619,
+      "sha256": "1ae03774e45c474f0a89e7cfda6d71a007dcedbe98aaeef78070e5ed13f591f0",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p4_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20935,
+      "sha256": "80bfa98845ac6a3e47d151199d4f971fa62de6d8933a04c4f0ba3fb2eac17ec8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p6_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1620,
+      "sha256": "fc8b7e36a38d81226d7592a0bd969ead54b69264add1f888fbba98b7bfc8a6ab",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p6_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20942,
+      "sha256": "89828905b75915eaafc1fcca5f97da18949676d1f3ebb6ee21673d69b9dc0229",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p8_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1619,
+      "sha256": "15de86a896f895d262add1d73e4bc3604f42877e9738d682b08e509837a0c1a3",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/directional_shading_0p8_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 20933,
+      "sha256": "1c23011a9afc70d752bad803cc6d0a387a8f352fd6392c2d4fd175644b01e8bc",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1592,
+      "sha256": "46896fbfe218bce095ee425ed69730de39e7c47bc7651b8dd36306cb922b27a2",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 18756,
+      "sha256": "018d07dec2f2535d359fcef2105b41df6f1f5ad053f500d14f87524c775e0b8a",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1590,
+      "sha256": "452ee78d06e4a5633dd8f2e5233b286702962b4520c779e50c53e27c8151c74c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 18773,
+      "sha256": "533ec6d672a3e8a103d9646168990f1d886c7cdd19ef1d9c57d8e95f836eb6de",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1590,
+      "sha256": "be3b56719395d36e51c394e0e41797dfeede523d060ba38b67da4efd588a4769",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 18547,
+      "sha256": "b1a28319a5bbafadf8ff0eb44251fe4b8258dd18e0461a9b15959fa6be3c0b60",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1593,
+      "sha256": "c4ed58d35b28f475bb84abcf58b28e0c85c2914f5665b8a628775df62c40d160",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 18772,
+      "sha256": "1b32df53cdba91fc8f9909bfb7f0f6946ae5ba66fa18259c67fe42a5b7cde5f5",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1591,
+      "sha256": "5b4063e39926c23236f72e468c051e28d6ff3590ad5a0451a8dac98d85c8c751",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/checkpoints/gamma_2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 18621,
+      "sha256": "76f48fff7850918fec9430f3f23a1176572892fbecb48c0ae150977f5399f200",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/evaluation_config.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 820,
+      "sha256": "227acda8b94e53dc70e5f601eaf8f0962598ba22d7179a9c25cddcc70902cb1f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/invariance_checks.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 649,
+      "sha256": "b1aef1affcf338f7eb6e23e93da052fd0e21816d931407482682032931fb1b21",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/latency_metrics.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 3384,
+      "sha256": "8d28ff38750446452fff83ab50409ef854f1c2bd263030e7a6b2b739082a9426",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/method_predictions_long.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 2568952,
+      "sha256": "67cee819539780f3da8cd619bf2c22a2cbafaa4d684f11a6c9ee0bde20795878",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/metrics_by_condition.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 64737,
+      "sha256": "ef9c5cbf14d2de2c7dd9cc6a955121591dd8a58cf77557d8cd75a96efe703961",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/metrics_by_condition_variant_aligned_source_thr.csv",
+      "role": "secondary_variant_aligned_source_eval",
+      "format": "csv",
+      "size_bytes": 35770,
+      "sha256": "b6ea7877369b58e8f3a4e333c4dfdafc3c9df6fcb2092faf4d63dd01f5bd975e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_secondary_threshold"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/grid/test_predictions_wide.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 812932,
+      "sha256": "cd242cbe01dd329ea0b051429b916af22f090576edfb69400571e90b0d6f5f5f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1594,
+      "sha256": "0f83e89e191ff157a3f7cc23b456f19efc19e420f2aaab4aed4871ce976a17a6",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11160,
+      "sha256": "329d48102fe0f2c78ca990d7a016d117aada88e00a168bcb452f9e5b99b90acd",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1609,
+      "sha256": "5ff66a7b2d7270c08b5c69a6b730c58f6ed54177f3188f9491140fc298e8ce97",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11173,
+      "sha256": "1c0a0588623ea9a7729d2463bff2587d7af2b2c3c942243c89f7dbfff60ec9f7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1578,
+      "sha256": "c5d84fe2d1b5d4312715422a4f15bc093bf8879d14aadfb70e66ea2e3b8ae2b6",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11049,
+      "sha256": "444c892fd52f7bc0ebe771882f542ee182bd8c17a88fa58e6117fafefbb91af6",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1610,
+      "sha256": "b9af3c26c4f429be3eb994b28ea8be88041447febfc3e1b0b1719e198f89a656",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11165,
+      "sha256": "efebc2d52ef3b28d2295c502724a1cb139d7644ed7a6bc2c0953c450d14411ba",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1607,
+      "sha256": "9823450e20a82521182d376ce7a1d35e738ea0551dccbe70d6ee39a755abdb33",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/brightness_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11170,
+      "sha256": "1a4867b548a65df34cde5d7aef13bb50c47fc2ad1349265e1fd0ddb0343a913a",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1594,
+      "sha256": "527fc833d02cfbc39020e5bbf6ce8c30e114911534ebe7a266de402ef88d52a8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11623,
+      "sha256": "7cb67cce5fb0244f33ca982ca2759c8dbf82857cf7fcb4342c3e0e7bf03b8eff",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1622,
+      "sha256": "7ddcfdf80b91b79a5b914f3ddffef217864470186e67afac12f95e534b716cbd",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11835,
+      "sha256": "a0299f20ac6916ca15b31636e7a3afcf15c3fbbcde509beaa0e2c3027ceeb3a5",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1609,
+      "sha256": "f28e65cf2417023378b919a98ba579b87677afc59ca07d7389d3005453f84408",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11752,
+      "sha256": "88aeb699367d65de91813381d5fc3d056fed3180e5506b0c123823825655a049",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_m0p15_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1613,
+      "sha256": "ce3bc2672e3fbdfaa2357654cf301631c2d53d241143664fbc3e5ac113ec74d8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_m0p15_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11938,
+      "sha256": "56273859e70ccad1d965890b9f64179f98eae2db90e58d9e7e189d508f53c97e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_m0p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1612,
+      "sha256": "de5982771f48a80326e96ea67be2a2f91f0c801e5b6af98dce99d431608fb56b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/color_temperature_m0p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11820,
+      "sha256": "c454e4c4cf260daa756893bab17c74af69a4ca7e2ec30fe649d910178c920313",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1605,
+      "sha256": "d74279b4542d8a37f522be8aa30b4729cee0a08a09a3ad37d80ab6a6ff61e769",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10991,
+      "sha256": "acab497483c78989a52881c4cfebd9e955d68e2b331a80d6bbb118fd150bcc0c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1603,
+      "sha256": "845796d3c08e857ec366ed8fa12ad2a1f50a97d3919b8b6f84b29c4024f90c20",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10982,
+      "sha256": "8ded75a4c1aea1d2ae2279a1c5efcb14b2ce87a97402851a8d85e48bb079d11e",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1576,
+      "sha256": "ac3d921cc0df22e6a8481a81c0af6b08b53b7a4f243b4f6380c8128ec615248f",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10882,
+      "sha256": "121d2d49c89c026115ff171982449b8c1a9d455489acef8679b9a4764798ab4b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1p3_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1606,
+      "sha256": "f3bdb1e3da279ed47654a714b5fe3f1b239494a3f8a5fefc98dbbe8c1a3ea839",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1p3_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11004,
+      "sha256": "a7b1dd059d24e19c51a0ad96ccb011b43c35833f89469795c69ec8bf6ee88fc7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1579,
+      "sha256": "6a46b37044c5c495f9e59cf73338b296bd41cc2ee4976aec47f2730cd252eb71",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/contrast_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10983,
+      "sha256": "1df8c43fddfa497c1945a427a34504383ac0965621014f3fa97574fa8f21aa82",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1598,
+      "sha256": "ccded0c06e597aa52d2519974ef89cd9cefc61e298cf997fc08ea5fa9ac53a00",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11795,
+      "sha256": "dddb8ea952ef742fdf29331601d2bf70d86f1b9d9e0045f7fe204d1242f2d24c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1614,
+      "sha256": "48fd31391153dd89f3c218c39ed03d381d7d0afeb4cccef15b0f78de3c45f3ae",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11911,
+      "sha256": "a8583f242558a1c39cb4368879a68991918ac1992d3be34a42f17f8101ebee49",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p4_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1614,
+      "sha256": "f6b45bb31281d4e41afdf5698a42af31662e8dd51907a0cf2287feb4096b532b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p4_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11940,
+      "sha256": "988b727e556425f1fee604f35e74a74ace46a73594b42919076f10b3d20c79a0",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p6_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1627,
+      "sha256": "9ea2635af4a6c7b60d357f3ecb1c1d76a77ea8c2efd762281b35f8afa57802b1",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p6_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11945,
+      "sha256": "25c136b89ca7e96be4ba7c2300322ddca6bf82ce0f625acdc93f448b158bf51d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p8_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1626,
+      "sha256": "3de2fe2ecc6b1955e6fabd7c33b5e1086a5ed97956fffcda26883eb821676fb9",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/directional_shading_0p8_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 11933,
+      "sha256": "a241a1e84ec964c4af0a5b3b19716233f10408ae7322cd7b568a1bef709bae10",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_0p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1599,
+      "sha256": "4b49e1175f00e87a1a0f794cd7d2b1ffb5b213432ae2b2253680636baa17b17c",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_0p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10739,
+      "sha256": "26992778d77af545997b3b13d418d9b1c1958c90148f4b54dcfe1fc29d5fb5f7",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_0p7_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1600,
+      "sha256": "5ffc4d89e63cf49938488380d9522185d485eb4e4087eef23177d542eed5c9eb",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_0p7_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10740,
+      "sha256": "248327ad4517af54091ce371f39084c2280acdb3ca52560f6863b7ad2df409ab",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_1_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1570,
+      "sha256": "ad7620bdbc91f37a285e9769261c04e59a27fa909229415f5a4ec5da36f30a45",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_1_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10616,
+      "sha256": "565272c0da606b482bc220255e76019adfda1ba407c355f2b6e0dfd54ec80609",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_1p5_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1582,
+      "sha256": "9c4eb61b8a26d6720c0536ad1053460927c60fa27269647ef2e476b282ef8004",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_1p5_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10753,
+      "sha256": "264947c1b45cbb775052d0b8003e0010ec356a3997b8ad9cd2a564b6159f6d12",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_2_metrics.json",
+      "role": "test_evaluation_checkpoint",
+      "format": "json",
+      "size_bytes": 1579,
+      "sha256": "8b54893cb9c34101065465562f2935c847681a983435a5338ef6c0918f9baf81",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/checkpoints/gamma_2_scores.csv",
+      "role": "test_evaluation_checkpoint",
+      "format": "csv",
+      "size_bytes": 10658,
+      "sha256": "fe6453979e4e67afc5264919e5d052d35177ee20ef112e11823ea3f35cde36c8",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "test_single_condition"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/evaluation_config.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 832,
+      "sha256": "71da8c88c14639ae6ee3f7d1368e21c9fd93660a863e1fa2c1c474ffffd79600",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/invariance_checks.json",
+      "role": "b1_eight_methods_test_eval",
+      "format": "json",
+      "size_bytes": 649,
+      "sha256": "b1aef1affcf338f7eb6e23e93da052fd0e21816d931407482682032931fb1b21",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/latency_metrics.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 3542,
+      "sha256": "9d50d826d7d81e6a1cfb37131b625f03072dd258658bb1562b7cc99eed22f754",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/method_predictions_long.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 1498520,
+      "sha256": "3c98d39903876e12ae12b1c98b3e167205af30cf7a896bde9ef80cb4349176a3",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/metrics_by_condition.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 61682,
+      "sha256": "26d46af9a89db48085f6612f290d51c43cc61b4c2f93f3431cb0506532d1262b",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/metrics_by_condition_variant_aligned_source_thr.csv",
+      "role": "secondary_variant_aligned_source_eval",
+      "format": "csv",
+      "size_bytes": 34194,
+      "sha256": "814077eace35c3bfd41aa939707d7f5979098929851436cfb92c237176c57331",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_secondary_threshold"
+    },
+    {
+      "path": "results/b1_finalisation/test_eval/original_reference/toothbrush/test_predictions_wide.csv",
+      "role": "b1_eight_methods_test_eval",
+      "format": "csv",
+      "size_bytes": 452141,
+      "sha256": "60d055e819003d81d30713fac031819bd9bb7dce38cbdbb292c8f6495b83c40d",
+      "provenance": "phase_c_b1_shared_test_eval",
+      "scientific_scope": "all_conditions_25"
+    }
+  ]
+}

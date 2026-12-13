@@ -1,0 +1,2944 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-13T02:03:46.538678+00:00",
+  "phase_c_reference_commit": "8ad952098ed4ffb85706d50a1cdff0728a16c23b",
+  "file_count": 419,
+  "total_size_mib": 270.783,
+  "json_files_verified_rfc8259": 166,
+  "all_rfc8259_valid": true,
+  "files": [
+    {
+      "path": "artifacts/multiseed/seed_123/bottle_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 11922790,
+      "sha256": "673aefd3c2161fb19127c8f201908ffa0bea43e92db42322a4dc845579aaad06"
+    },
+    {
+      "path": "artifacts/multiseed/seed_123/bottle_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 11922825,
+      "sha256": "e42491c5b0113269f77818c5a49350bbacca35e695fe8e60a44ca2d3bffcf88d"
+    },
+    {
+      "path": "artifacts/multiseed/seed_123/grid_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 18546008,
+      "sha256": "3079fb659c20916c37cb7c6b81966d217683583c8978a16d6c97f1927dde8169"
+    },
+    {
+      "path": "artifacts/multiseed/seed_123/grid_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 18546043,
+      "sha256": "0d026453b86cdca2ec79ab831f9c7ff91a9f4b2f07c46137a8a3e786f357fb35"
+    },
+    {
+      "path": "artifacts/multiseed/seed_123/toothbrush_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 3132290,
+      "sha256": "778654b7dada3c0ffa04e4ead0d6004c64581c3497c0c20eaf01ec07022cc1f9"
+    },
+    {
+      "path": "artifacts/multiseed/seed_123/toothbrush_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 3132325,
+      "sha256": "5e068ab064acd2d988c58ffec1e39966b96b9b57602c6a34dc850e77f932dc9f"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/bottle_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 11922790,
+      "sha256": "b0953c748cd9b89a79b531fc1e5659ef1cb72c141d6703f6c76a80518065dd5c"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/bottle_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 11922825,
+      "sha256": "4b54bfa8f24385e822ead937c5c4b48eff07a39812f5f47b08d6c847633d6bc4"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/grid_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 18546008,
+      "sha256": "5d0030a4c870fba55146614abfdacccb00b49a15fdf82afd4d452343ff190c57"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/grid_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 18546043,
+      "sha256": "d0778fbf05cb9c38405fa1cf29ca300b153ef8e5cf8dd959e6988267918a85e2"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/toothbrush_memory_bank_b1.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 3132290,
+      "sha256": "2ad7a22efe47fde1321845a78ce6070bd798d4c06200a653af2b1a644b2684d8"
+    },
+    {
+      "path": "artifacts/multiseed/seed_456/toothbrush_memory_bank_vanilla.pt",
+      "role": "multiseed_memory_bank",
+      "format": "pt",
+      "size_bytes": 3132325,
+      "sha256": "7d77ff69b865fb775ef5fe98dad5abafd631239a5a431290282916ddf0242ada"
+    },
+    {
+      "path": "results/phase_d/ablations/multiseed_factorial_ablations.csv",
+      "role": "multiseed_factorial_ablation",
+      "format": "csv",
+      "size_bytes": 558579,
+      "sha256": "4a35ec5015f7b26f3b842961f861b076499db5d9504d8ea686f6ebe36329d751"
+    },
+    {
+      "path": "results/phase_d/ablations/multiseed_factorial_interactions.csv",
+      "role": "multiseed_factorial_ablation",
+      "format": "csv",
+      "size_bytes": 61724,
+      "sha256": "d06e38655db07ae380e1f0f047650904ed389a4391932a1fccc71868b23857f2"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2/b2_memory.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 131,
+      "sha256": "321ef7c46f84e179bc9fe5d74df8300eefc5573a206f9290e61097ea08907ac9"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2/b2_predictions.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 123882,
+      "sha256": "57829c677e5880740a41382effef8a6e0e90fa27dba39f1463b5c90aa7b537a7"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2/b2_summary.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 255,
+      "sha256": "7a2dac9c9b3c57348da47b23e8aa78d852f9aa6b64f0f9266f0c4ff8b3bc9402"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2/classification_comparison.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 4509,
+      "sha256": "e0e5329c970bdbca7327925ac105a81afd5725aff55fcd5870050bdc30d6977a"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2_comparison/global_comparison.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 1844,
+      "sha256": "b2be110c7864d98a8ab7cd1071c5a17c5fd25fac2ad2a11042386200dcffb6dc"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_drift_comparison.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 6272,
+      "sha256": "8a6c3f980b62c69d7a2e38bf7b5f6c6468a5e7575b0ab33b9dcdee773eae597a"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_memory.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 92,
+      "sha256": "b19debdc0377518acc7b6e07a19dd7f1bfcf0395f239f50521ea1ec86e8f5475"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_oracle_summary.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 353,
+      "sha256": "79b200e63575572b093594d5ed394ac96115e64b7567371f9d08ec4b6af8e307"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/b2c/classification_comparison.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 10716,
+      "sha256": "ed639d4d8b54a71e8015134798e795b70d9d0eda885e15d3aa8c742530e47e0d"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/bottle_reconstruction_manifest.json",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "json",
+      "size_bytes": 9554,
+      "sha256": "64b3d6d22af580a9cbe7780e28203d2cc54842c7f6f02dc82652e77f667f6e89"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/drift_correlations.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 1415,
+      "sha256": "f21f30af054d05f986c9cdd31d585458630ae32be18bce24ae6fa16a9fbf40df"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 66862,
+      "sha256": "9fe65526eb7fe2f33a2ee05798b5a136ab5713f9885485a22d042c3688141dfc"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift_summary.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 2962,
+      "sha256": "ddce04cae8937f2fd399e983bde7403c55d1544e559487956801f36ddf398e67"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_metrics.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 3925,
+      "sha256": "ce2fcf1bf3f78199fada9b3f02a4210ca7d3cddd19889a23ebce7d853e6edc55"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_summary.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 404,
+      "sha256": "56f2b35ea8cbf197695a084c1620d16068ee9f7a8de372b5c72e9c4d9d8b7f8f"
+    },
+    {
+      "path": "results/phase_d/bottle_reconstructed_exports/lighting_shift/latency_metrics.csv",
+      "role": "reconstructed_bottle_historical_export",
+      "format": "csv",
+      "size_bytes": 3904,
+      "sha256": "21e0d91a67c05c9e81ce02d383451d6e4f4b41fe4d2066eab20641fb7ed83791"
+    },
+    {
+      "path": "results/phase_d/frozen_multiseed_protocol.json",
+      "role": "frozen_scientific_protocol",
+      "format": "json",
+      "size_bytes": 3262,
+      "sha256": "81aa221cdf2cefba4e0a6310a04f379c38a3c2cfabc971d451be619a4366c1dc"
+    },
+    {
+      "path": "results/phase_d/global_summary/figures/fig_d01_multiseed_16_methods_mean_std.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 238798,
+      "sha256": "f7a9ce897ff5ac67ab3ba2b40ab405f294bf89f8c722f6a23f34aecec0566217"
+    },
+    {
+      "path": "results/phase_d/global_summary/figures/fig_d02_multiseed_by_category_stability.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 648867,
+      "sha256": "5a503ccc2b812dc366f99279c8a469dfbb4d99bab617938f13bda96ea34bea34"
+    },
+    {
+      "path": "results/phase_d/global_summary/figures/fig_d03_multiseed_ablation_stability_forest.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 244896,
+      "sha256": "697ad39770d08020000ede17b93fbe80658d978a7df7ef8b9709c99bf6d109b0"
+    },
+    {
+      "path": "results/phase_d/global_summary/figures/fig_d04_multiseed_interactions_3seeds.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 179860,
+      "sha256": "94aea97ce7ec65284242db4aa881a48f47007111b398e60f264e264f2305f574"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/coral_diagnostic_ablation_config.json",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "json",
+      "size_bytes": 2303,
+      "sha256": "238f63fd62351d9429093ed12b68b2936e4a1ec8fc9d405837b3111ecd60a162"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/coral_diagnostic_ablation_results.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 23537,
+      "sha256": "a1e14465bbeeff95303ee3a08e6242d210597ae1eeaeedc3f8aa76260a0bf39f"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/coral_spectral_conditioning_all_categories.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 63550,
+      "sha256": "c4d5c45cd457afd1443ee373f676b292bc558189905b5aa5ac42ddbbcef90362"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/fig_grid01_score_distributions_hist_box_ecdf.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 799969,
+      "sha256": "e1555f8ad073ed70b527f8b2ae228187c9c6f49851bb6f43d0b4f1812f3e90a2"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/fig_grid02_fn_by_defect_type_and_margins.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 347296,
+      "sha256": "67c5dab05b155f010b6674d209fe334cc184a3cb52c0150b7c8853b4a23ad18c"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/fig_grid03_coral_spectral_comparison.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 286199,
+      "sha256": "d26be2f74a962b7c36fb03c1ddd69a080a7c21d6a2b6bd7cf1470600737b290d"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/fig_grid04_coral_diagnostic_ablations.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 254825,
+      "sha256": "533ca3619b1f69894ab7ad7b32b90581dcc7be186a642d3d924fe3941c4966e8"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_detection_matrix_by_image.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 7454,
+      "sha256": "1bae5b36b3adbea480bf860cb9bdabf1ac125a45c83a9206a4b37b79c8a222cb"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_diagnostic_summary.json",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "json",
+      "size_bytes": 975,
+      "sha256": "049c9e9f9f5aedbaa7593cc1d86fb772624024c791bbcac3521363c0218636cb"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_fn_by_defect_type.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 18587,
+      "sha256": "4e7a8410907ed2a9a85322980b37fb8a4f992c00472d6c0884fa0b068211d822"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_fn_by_family_and_severity.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 12216,
+      "sha256": "a7eb3d49f51feb7e4ec6e1e9ea0b6026267de70363daae34d35a3cc410ad83b0"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_score_distributions_summary.csv",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "csv",
+      "size_bytes": 6651,
+      "sha256": "cbfbb68c3169084a40543f29cbedd9d554efbf4da18edc915434a19b0d3d8629"
+    },
+    {
+      "path": "results/phase_d/grid_diagnostics/grid_transitions_summary.json",
+      "role": "grid_failure_and_coral_diagnostic",
+      "format": "json",
+      "size_bytes": 723,
+      "sha256": "e93dd1fdff96ec9fb358ef8653ce0f496d1874760c93f8a1e6adf1b079ba9316"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/grid_visual_cases_manifest.csv",
+      "role": "grid_visual_case_study",
+      "format": "csv",
+      "size_bytes": 4920,
+      "sha256": "f669bffef30c3785733143d862996e8cc058de833cc2f1e669e8e16dbb1e5ea5"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/grid_visual_cases_manifest.json",
+      "role": "grid_visual_case_study",
+      "format": "json",
+      "size_bytes": 15171,
+      "sha256": "348ff73676e1fc200d7533e2791d79e592adaac6af39805726a1e06747d485ee"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_01_tp_universal.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 3556944,
+      "sha256": "a0b2d34b90d7bc2cf9c584421e66b449c9d774f074c2606245b9f5b649cab208"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_02_fn_universal.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 4047888,
+      "sha256": "ece6c27833d77baba4e7766f9994c553562c63989025557f95519c10ad166aa1"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_03_recovered_by_b1.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 4010246,
+      "sha256": "81b476513ce2fd57d5363d48531dea67e1dcac2ad114c0b58c704476407f09a3"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_04_lost_after_b3.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 3995657,
+      "sha256": "ab0bb5f3dc99995ab14b4b3c7732541b7533cf4a722fa6c50e400e785beda836"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_05_coral_fail_adabn_pass.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 3978244,
+      "sha256": "d1445bfcd11311539fd59196b8e57e3d64598ab6498b1daa31691999ef236b92"
+    },
+    {
+      "path": "results/phase_d/grid_visual_cases/panel_06_unfavorable_to_b1.png",
+      "role": "scientific_figure_300dpi",
+      "format": "png",
+      "size_bytes": 4441807,
+      "sha256": "2d127a0699e2fe29e9b8ea7b047ae4b271c121e583923a8f4acb6ba66e023097"
+    },
+    {
+      "path": "results/phase_d/multiseed/bank_audit_multiseed.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 14592,
+      "sha256": "3e952c210b0b66c51b7bd5d655933806055c08a3f419fe720e96d65a66a90f54"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/calibration_scores_multiseed.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 5973599,
+      "sha256": "a0aa60cfe1a3e76282f691f333f0489638c2f39bc1d214a43152b2dc60637f88"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 98113,
+      "sha256": "6378ef4d86fd13b52357d7adedd6c225b9ad21724448510585c6b7cfcfbed270"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10590,
+      "sha256": "e3bd5fbc4f6a23adc0623e7ab6438aabf53d483ce4d8006f64228b1d63201b59"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 98101,
+      "sha256": "e5de3184a7f9acc6093c74d147c349159bc65aa34eeccc4451085095e1157c39"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10587,
+      "sha256": "04fe9ac11a70bc9a728b74e4b3173b1685ee2fb3d05f9526f849984b4208f2c9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 96485,
+      "sha256": "dc6646ad8ab60da7e341529e9829f250d92fd12cc71b593d9458daa83511756c"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10551,
+      "sha256": "9da268e311e8607a80cb9fd39389d82933d2a755152ca5c06be09d7864d10e10"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 98078,
+      "sha256": "3b144847c894990bf4862d062643873e51bd2cf6b565b6c9a504fad6980b3007"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10588,
+      "sha256": "2a6ca5d1af465fa8770627e849ea23c1350f5b3a4c2b71c19b58e811c6565558"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 98117,
+      "sha256": "eed0593e71858fe768381a1277d446201f7dc730d2c93fc5a732a4692504900f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/brightness_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10588,
+      "sha256": "11377ea239fa90570c785597e3dcee75307577f2ac19bc75d776169d2b162ea0"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 107685,
+      "sha256": "086e0ff3e9ddd42149462e6fdd9453f432ab92f9ea73377ce7d1c0ced9a74447"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10782,
+      "sha256": "3c83d33f75cf531e32f3a9f705ca33ac4eb141d42db1c23bb2bc997979d0c904"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 110905,
+      "sha256": "ba289e952abfef8db8054dadc86ccea05b1f2af4749e2e6cd8b0e9ffb84f645b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10853,
+      "sha256": "83a9aa557befc997b64d9b6ed32fe44ad9b3f7f78fc8cadfb2b700b14d10ac32"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109282,
+      "sha256": "a7f3f12665217cac9ac807cfa47f105492d377cc2f3f3d535630d5dc3bdb89ec"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10817,
+      "sha256": "61f27e20c8cf16dfb63e4c295312875419331bd4e3a09b515139e5344eadbe0d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_m0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 112513,
+      "sha256": "1e432e8281d35df78ad191f56d2afd97a405953f00469a9013738c00c3957f4d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_m0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10879,
+      "sha256": "373a32afe63b3b06fc6bf6fb2314464b3ab2d0a4e7cddb9256492178af34a8f2"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_m0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 110911,
+      "sha256": "3dec1edf68d7b7febf0de11eaa4ed5f6f8126a063621860608dc00e2b463620c"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/color_temperature_m0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10854,
+      "sha256": "ea141f3d77f65a35444c584cf16814bc3ea3cdeb62511070aeeb7b7d75787ac8"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94892,
+      "sha256": "5f9ff731f56827721aee5191a095b2f5b1bc84e4d6038e7fee0cde8a11116831"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10524,
+      "sha256": "414150b5d736baac4e69874be8e9eb099deda5ea9faf24d1638abbc089d728ae"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94897,
+      "sha256": "f1500ad6098ee4789be3c65a97952a8650fba6283559570c04ca02a3a1e39561"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10508,
+      "sha256": "8dd5ad9fc1ba043735ebe24089272d7a85b0d1107431a14fb2d90cf482b2fd72"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 93285,
+      "sha256": "990548ac1dfb6038bf2a245645d4431fd3080fda336c934c3536f19d84a6aa87"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10485,
+      "sha256": "e7cd22c1550cc62c1598d1acc0206b10ee72f022b61dddbb934ff392b4b05237"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94910,
+      "sha256": "7f1f50d1fad446ce097ee70fa61c6873bc8c6a53a6a00690e01fc66ae9e2df5b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10514,
+      "sha256": "13539c2a95593e63f0e3581d6c93cda597434683850372f8829e34b984d33aff"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94878,
+      "sha256": "ce40ed6651a2735a59c6989b115d948ad840e0a6174f15801e26a1ae3596793c"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/contrast_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10515,
+      "sha256": "c833725eccc560579fb6dd841120cd649219dc1966f670978c8f8248690ccf61"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 110885,
+      "sha256": "15d98de70d2793891ec612770fb13dd86ba03d032c6eb8faf1fa2bc87da3a957"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10848,
+      "sha256": "df77e9604c601b62a3ddd309bef6ef9b766a44914da1316cb4f49bff0cff7bee"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 112506,
+      "sha256": "47af43a3ac18c4b00de5e2257c33f727000359e7fa2b4d46fdf3986500c02273"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10888,
+      "sha256": "5f0e980c966ca55a016076fe3be705810815e66f4e50421239ad797c57f2ffca"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p4.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 112438,
+      "sha256": "2470416cd218348645ee34f7fcb1f2a1a5e9eb71b5f534d64d0126e9a33e608e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p4.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10872,
+      "sha256": "7d411293fd4b4fdda6b8315910a2dae25ce6ce367190fe4a77ad752ccb8d9ee9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p6.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 112433,
+      "sha256": "f81bd020fbc896901874ab7bfc9f42596ba0048b88a09c298ff171704bd713c9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p6.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10876,
+      "sha256": "bfc2c5f0c8afeb6b38f0ce3877c564fdb65ee40655cfbf6db6fe2e7bfee8e39e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p8.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 112420,
+      "sha256": "848f6b4d1ae1f1d0da4d4a649b3b6919c682925eec69eb85cdbce24f35f5aa70"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/directional_shading_0p8.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10865,
+      "sha256": "b406140215a6b83227c638868aa587c49486ce96e7ee31ff2e62b82c0d102216"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 90098,
+      "sha256": "5b53796ccee99151ed0a75fe2ed06219e54b4badd39010572fc1c5e8e6e486d6"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10423,
+      "sha256": "7115142917439974ca6c3647f6ee5aeb940bee2d84f5382ffe09225022b1efe2"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 90073,
+      "sha256": "20019b921c4365a03de139274f8bf8c7c80e24fb82337af3f8818493a6d1e844"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10430,
+      "sha256": "1f5b48e60ef1d0e3f977209e864e78bc670a87b19d715f58fe01ac222f25d290"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 88485,
+      "sha256": "e1957024a6820ac6c24efc3b44495ae3fb8b08f93a23e8b465569b63b91eba78"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10386,
+      "sha256": "84fdabe2ad575a5ad08f0b1ee328f39cf27ba5c8f6202c524e4b76be068fd862"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 90118,
+      "sha256": "aa70b53e59465b00b881aa92450c3c0863c555f65b5158ac5255ca7f5cea5907"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10418,
+      "sha256": "06e1f2e30e97c2ce1a91de6a604042fe6022f5bb3b081832557671e9ae9a40cf"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 88496,
+      "sha256": "5cefccd1117f4a5b5302058b85ccc29729acbf60276d9af652d7f351fe8290be"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/bottle/gamma_2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10387,
+      "sha256": "168f5a1ac2e98b03c5f65c43b90e1090acba5a0c4a17a85bf8e7e283ae376a6f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94804,
+      "sha256": "494b34a180d961ef19e01a83d928f1b0d9f527208284c06c5f22c6e11ad6ddb0"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10545,
+      "sha256": "111d7b815be07559ffbb2948bd75a14a15c6c5257b4a16c0719ec3a63f05f702"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94858,
+      "sha256": "331d9aef2f8b0b9cd15bd37d1ad91cb962c200d27145e036d4f2ce285732d57a"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10541,
+      "sha256": "5cafe1c6d3cd37ea41874250bdbf5ef059bd92e6de16d924302740a85712e911"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 93238,
+      "sha256": "985be236f27cace81c3a2f45554030615a15d785a51fb6937b5f3603a9116c57"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10507,
+      "sha256": "42a3399c4ea70be44797b3b9165d68d35f82efd291d89e456b50defe6a869cbf"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94834,
+      "sha256": "e61b9609b412d46f25a406c3fc2eb398744b7048262fcbb84f5b5e726201ea19"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10545,
+      "sha256": "56a67ba40121c238adbbf59b0260382b682e151106458df2b733f35c1ab3e2e9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 94830,
+      "sha256": "3fb8099d051b23220ce1745eff726d2e7ae588a8475b8eb8f8831e9636a22287"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/brightness_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10533,
+      "sha256": "cdc12045437a95204bf01736f79e0f97f906ec6627dac239305f09149f8b781a"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 104438,
+      "sha256": "ce5ad2c8ba2eb289338f6e090db198846910e388db7267e2a2ba062e934901ee"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10738,
+      "sha256": "5fe63aa9971e9ae7d5e2da0c545805b1a7d06c053ea083a6df2c9138629b0918"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 107653,
+      "sha256": "e24d6d69dc4afbb594a1564aed54073b0a40cadc478a84ac0243b505a0125eb6"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10802,
+      "sha256": "439a98aaf43ad6c30b1b096ed74f2693d09c02a82495bf0bcead4b897a10183d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 106005,
+      "sha256": "d7d224274b2d74dea068e8dfd72b66eb3aca6164da0557e62cbe65daa90cc238"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10762,
+      "sha256": "d349f62f764eb80a970321e6fdae767264e22f9856f5c5a319a8a2965953c10e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_m0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109244,
+      "sha256": "b75b07a7d079db6103e0131f184444727127d564c5187604b6760ce3240ae45f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_m0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10851,
+      "sha256": "2cd51ebe84ec82f804abdd4de0e66ce6796cbf196a50b3a0527323d98b0e2e7e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_m0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 107644,
+      "sha256": "8c8751634769d0371e48bdb07918635d34838d1c67ea0130f1ba68e5f88907bc"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/color_temperature_m0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10812,
+      "sha256": "c7520c1ed8d7ad44ccdbe7deac8dbc11bf73ecfbc6c25f3555467f7c4e91e7f4"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 91646,
+      "sha256": "2a20c3450549bfd12a799257cea54479f9ade5bd9e934667dd78b105267bb510"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10472,
+      "sha256": "7d18f7128dcc9952d377718e0b6fd414896188936c31cd597200f3603fe2ab46"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 91659,
+      "sha256": "923d7b11ad58bfa57158f855bde8d5fe94a4a909cfc29f80a81399f38ea84237"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10476,
+      "sha256": "65444f294673652d1377eb1006efe382b071f8b79bcdf07677a7fbd024c0eea0"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 90038,
+      "sha256": "974ae608512d0d4ab0067d7d562b374def89f9347b70222d8626aa2e861ec32a"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10441,
+      "sha256": "67190faa25d5ed075ece6c954c05589564f617c9ac544f2ac5cbff3d41fc9ec6"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 91651,
+      "sha256": "b299435c2e2178fca9648f28b413181b7deca0103e386afb2c3616479a2947e1"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10477,
+      "sha256": "2ba2e781064189d8b2580c7b7ce987355f724de592c837effc8440ac704a956d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 91642,
+      "sha256": "0d6609004aba070cfefc4f8a2e45a0d71daf2791ca66d21896aef7464d3d26ac"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/contrast_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10477,
+      "sha256": "4cb5b7aba0bf0d0cd833655ea215b5bf33ba27a73ffc47baa3b0f7e5a326ecb9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 107638,
+      "sha256": "e1f8b2f268763457f32e9c2949f16c559aa791a137b0c560b207832b6ee9023b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10803,
+      "sha256": "8574deb3afd54f4d6f119998d092a19cdfc686f4b2b2c933a41212daafab8772"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109195,
+      "sha256": "12ff9a18fd43856ff45f58ab5aa96a45d83ca627159b377878cf7f4b9b03ef1f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10837,
+      "sha256": "d791410a107288600715d80be50b5e89dce96eba0bb5cb034dfade5ce3657702"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p4.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109228,
+      "sha256": "af72e12cdd8dc55230cab05afd47ca0a16953ee5e2f5d8d7690fa4b6203624da"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p4.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10823,
+      "sha256": "ca24dcd6b278178c6d322f2505d70539df206ca8944bd117732911e33f99d16e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p6.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109181,
+      "sha256": "465203e97ecf15d22410a0909ba0e5eb0ef5e5631288077b739842567142ee31"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p6.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10826,
+      "sha256": "c46c23e04d26c330133b2d484b1a5fe0771182c936eaa03ac03e24ad2face7c5"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p8.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 109229,
+      "sha256": "4e7a9ae2b9166c336f4412395b04d6dc23b74a844896c3b3206155f6d65f5b05"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/directional_shading_0p8.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10833,
+      "sha256": "4c7bd7c9a8b920e3a6a242b90ebb6671eb148bc73a182211203c9fd52e9d4d98"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 86860,
+      "sha256": "cc574836ae3bdb6a4b4281dc59f3abab6a47b7dbf9527be5ef8a9f1b95a0ee21"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10390,
+      "sha256": "26166b17bac9af3e789f9be08257f1658ce0e80bda264a8e19577a602acd15ea"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 86831,
+      "sha256": "34a6a76b21f751b13d394e6b87c06bbdeca9f9d8ad641afc36f197bedd01804e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10386,
+      "sha256": "d335f3b252a79a43b4166d37c913cdfeb0a4e09a2cc69530550e017e5ceb83b0"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 85238,
+      "sha256": "f37dfb0e0148cef4f1fbf168920e759b9d2d0dcd77160390c0c4bac1d2fabc0e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10342,
+      "sha256": "1bafaaf7dffd059160346d38b973e531acb4577efa75ae087012c86167216422"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 86849,
+      "sha256": "b086586bccd1a770eab808c2eac6e8f0a71028d6f22594ad3b164327ec163a24"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10375,
+      "sha256": "97669c0521e19e147d10896519a24d2b72f3ce6a9f7a691da8a797bf527c88fa"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 85213,
+      "sha256": "a6937f0f88e27ef435cbf5460d68c0f07405b97e093223b162e539f642ffd5be"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/grid/gamma_2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10335,
+      "sha256": "21578bf033849d8928ed8e2284dd5b4f5c608d4786a9e34c63f365f8a4eb8d30"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 39748,
+      "sha256": "c6123ba04f5d8715f95d35cfb87d9a24927c4076368b92e5ce9b52541302978b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10636,
+      "sha256": "45f73fcad592b718e771baa0b04ebcdfdad0ecef9c04246543dfc49e365f2b25"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 39744,
+      "sha256": "bbe654feeee4e408c29607ddc73435f8314a4714e595a3fee2d3ffab600881a5"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10641,
+      "sha256": "b57bd64f62c4cbb5937a0a990d857c960a15b1819f90e9278148a313b06b74c7"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 39143,
+      "sha256": "19fe5d31f3eb9b3714187d4556ac408631643be4919de6650a4945d778f3de6e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10613,
+      "sha256": "37043ea91d6426c3ea9a53aff469d044dd2478a10bf52fa6d12808b1f788c877"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 39749,
+      "sha256": "b55307de8fb54fb05168a023316d7278ee2586f87e1d454ff8004355a57b19b8"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10646,
+      "sha256": "dcfa581569a44de856fd70bb95536d0fdfc749d72cb6406c899b0d03be2a34f4"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 39745,
+      "sha256": "5c8f1134c84c2b9a50dd3df8930df954068143b9f29a23667fd8b6b129460557"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/brightness_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10640,
+      "sha256": "a22e6d817efa37155d4718d4ef56abc6482746f136949ce58e8c49be5890cb5f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 43399,
+      "sha256": "4c704234b22ae2eee696a3b6da82595f6c7630d111d9f2ef27d01a5b1630099e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10844,
+      "sha256": "981dfe8fd4de38a66c978956f11c2a3b78fa2f99a035313090bf629c7fedcd35"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 44620,
+      "sha256": "4c2c3e41bc09e879358ca51fe6dcca15a41143150e0e7beeabf4a9025bfe2b7d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10906,
+      "sha256": "6ca3a5a2dc90808facb9c7ec19a63fe80fda5140dbf20a07afbd88a26517e690"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 43984,
+      "sha256": "d55aa4da637a78d03b8e577440f764572191815b7632e4155c2620bf2340a1e4"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10861,
+      "sha256": "8ba15ae93fe50705aa822e4eaa734631c353c71ffd1161fc0bbabc8aa47826bc"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_m0p15.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 45231,
+      "sha256": "7804a27cb2d2739f3c6d99e866e3c6fa77baa6759423db8d089fbdc4fd2caad3"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_m0p15.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10948,
+      "sha256": "f82ec2791297b5760cf9b1f3a5346c8e899c09a0ff90d7af68d3332772c444b7"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_m0p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 44584,
+      "sha256": "fb105ee455ce33714b871c8456ed2379fe5147d77f6f67a2695aecc97d4499b5"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/color_temperature_m0p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10899,
+      "sha256": "b8a7fd05730161f4aa34e79fda409ad58f9ce7b6eedb8a88ff5ce2dcba62d8bf"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 38527,
+      "sha256": "464b1d27005931f917309a112792b8aa953642c9a656264a3af022ed5a25412d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10586,
+      "sha256": "9126d601ae82570c064f19c326d8a8f5a1364e6a6d349b7d391a3743d89afacb"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 38530,
+      "sha256": "f515ad67d3f6d01bfa404c8e8afb8b8b2967f1fb5c317b32251555136fcf9ba6"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10590,
+      "sha256": "42bbeb337dc30b3c6a98a93d1fea55cf61cd26e358b31f917966182a1ba4c846"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 37927,
+      "sha256": "428664c2b9e3a8fa06984f785f35f3f4fb4820f8aaecb484850c15b1dc7e0fe9"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10546,
+      "sha256": "cf6b7d591b61b21fd59fa272d52e82e557c736f9e1f7190ee5c08b997daa048e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1p3.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 38547,
+      "sha256": "edfba572d56f01024c834ec42ca1861968f9a300b6b1275a3c353802c5023556"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1p3.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10585,
+      "sha256": "9b91c7e5d0ec6d03b7b275bb859b4dc12952cadea0918dc1cf1713ca1acd8023"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 38530,
+      "sha256": "2277b4707ad8f2ce7471e5300bfb270a5de6cc0f17a3636f34397acbbbe354b1"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/contrast_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10551,
+      "sha256": "b5b6f3d20d3102281f0dc48e2d1596a366cbdf98cc24d4b7ce9ee4bac5a7566b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 44615,
+      "sha256": "f71219c11c633020e248730c056f0fb1e5d2f440218ac22787b9aa57b74b3901"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10910,
+      "sha256": "1b5ba3e535735b0e600ae37ad1e01b537c4131f6f7707bd1e7e8d150da7f1902"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 45241,
+      "sha256": "c34a44d408e82833ce36175f9453e13c1598c522c24eb479f33f123db5d37b58"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10951,
+      "sha256": "77fb112658ed01a3b913840ef4f36ecf21876a2b279f2c003cd4cdc4e7fa4bdd"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p4.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 45232,
+      "sha256": "8f9a3955cbf63bfb42d5fc06aa03ad190f7f44b00785bc7cd06acfc8c2e91d92"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p4.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10945,
+      "sha256": "fec3eb7f733e2abd0f63e065d8e770686d2b642675396fdb3054083a9779cf5c"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p6.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 45228,
+      "sha256": "59385e52d9cd883349fc154d00c4d3dc2eb9d6d1e110512e74ab551915406162"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p6.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10949,
+      "sha256": "ae3e5da3950b865b94190a768c8817c64b7b6fc2d529220f21545ff28b7def3a"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p8.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 45223,
+      "sha256": "0daacc819ebf4832e3f4ba24720520ec78b93298f6b79ef13d1a1a6089172730"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/directional_shading_0p8.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10943,
+      "sha256": "ef45cc48f62c68bc46efedf90fc2b06acc66780d5604a4b01ee8404aced784ac"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_0p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 36716,
+      "sha256": "b101ca26c43626d1699d3ca0b085a02382352d84ad24a611edfc18abe21ab3ed"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_0p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10477,
+      "sha256": "b66b38ac92737346746bc196446f797113160e4894d94c6089e0bf924dfbc61f"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_0p7.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 36726,
+      "sha256": "610ee1b4baa0414b30d9c161e262b8aa462a12b2ba71fbdc0818ff7177e5425d"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_0p7.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10483,
+      "sha256": "cd6bcec4adbc4d1c68c4c3ecaab0b7cd63521151fa2d6d2248e6ec2a3903fc7b"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_1.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 36103,
+      "sha256": "50dec514a2872b24fff6de1ee091e03878492d259b36631443dcce0371dfba4c"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_1.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10448,
+      "sha256": "411147b11142cd2a37f2fb9bcf3ede04cd942c1c81c555aee423d43f1e4444cf"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_1p5.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 36708,
+      "sha256": "9e90d391df6a22c70908d5a824a999ae3fdb4e77f6463d2c5179da299e34dbb3"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_1p5.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10483,
+      "sha256": "bab3ac0958c47b827095b50602a13a01a1f38d2994c5b9b757ad40c7539ba7d7"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_2.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 36105,
+      "sha256": "ec16b3be072a64bd66d84fcfc39ac072b5bd21c9d8eaf054a9d93a41af3c027e"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/checkpoints/toothbrush/gamma_2.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 10443,
+      "sha256": "1602337e64b1d4db810f7fc1ccbcdb11817bc28a29dd54ae663b5f8d125fed52"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/conformal_thresholds_multiseed.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 269667,
+      "sha256": "2f1cf8cfb13ecf4499d69411b4c38309430fc1ce1a9c777d7867b4d4df054df3"
+    },
+    {
+      "path": "results/phase_d/multiseed/calibration/conformal_thresholds_multiseed.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 749920,
+      "sha256": "d2ae51d67048a752ea0dfd8f9b574733cc4091f520811ed043da8acc22469a32"
+    },
+    {
+      "path": "results/phase_d/multiseed/consolidation_3seeds_summary.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 458,
+      "sha256": "5c974517312512ec4a109654b35e565fa04e50a6b2846540b39a8052051e5b53"
+    },
+    {
+      "path": "results/phase_d/multiseed/execution_timing_multiseed.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 1093,
+      "sha256": "e0bc9cba519b3462b9593289c69243d0e6e7d7d0bdd05887db43bc66f95cd689"
+    },
+    {
+      "path": "results/phase_d/multiseed/metrics_by_condition_3seeds.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 1060453,
+      "sha256": "9b662bec820ac920a3cd1d8203fa21c5479a9dcf79aa714405d5de347461a0ce"
+    },
+    {
+      "path": "results/phase_d/multiseed/predictions_long_3seeds.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 43694107,
+      "sha256": "ae2b0f442988d0d3de6a690e6010013cc8f82900d9e6d607e4f7be8cb613db3f"
+    },
+    {
+      "path": "results/phase_d/multiseed/source_calibration/source_calibration_scores_multiseed.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 57146,
+      "sha256": "72c6a3aa5000a56b7d2f7393f19f0f55d35d4f971571a6aaf2a4fbfa33b430e1"
+    },
+    {
+      "path": "results/phase_d/multiseed/source_calibration/source_thresholds_multiseed.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 6943,
+      "sha256": "0ff1a1664e82790a34ac383ecd37091d2bef28c808818041da3925c47ee876e6"
+    },
+    {
+      "path": "results/phase_d/multiseed/source_calibration/source_thresholds_multiseed.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 20290,
+      "sha256": "4ee4566a01f65d308e5a3b72daa5780d1e02dc9207e26eef8dbd50859111fce5"
+    },
+    {
+      "path": "results/phase_d/multiseed/summary_by_seed_category.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 122181,
+      "sha256": "2597bd14cafa0a2b33112b837d925813cfbb93596160992fd2b6e79a05407431"
+    },
+    {
+      "path": "results/phase_d/multiseed/summary_by_seed_global.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 45587,
+      "sha256": "5a145db7f93241636bc1a1cec18075c5588b10979dee085700115045d45bf26e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28085,
+      "sha256": "8e18d02618222a6dc82d8ac6817a5e3e5bc10cecbcde1e468e682d711fec2808"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 483026,
+      "sha256": "edb31b60c674fd5a4f7d896cf8ea2b2bf6fedef3b8efaa1040ff3a556c266b86"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28025,
+      "sha256": "48f927334af9fa0f0130291fe0ee3cf86182d05963d7ff102cf9d654e9e9ffc2"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 483066,
+      "sha256": "34a2059bf76240818ece2095c49f2eb1dce6898c72e389b0e7b5eafc8ba96c8b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28030,
+      "sha256": "9ded4836b3eef5c6a3b680fc8050d8bb6dc9967a56375bcbe2798653187938e3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 474786,
+      "sha256": "23815a7939f14314295e91f534c5e1255a43749980487872d310bf8ffa3a4479"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28335,
+      "sha256": "eb614eeff0f688e0e769670330c17bb959c972146d8c1baa40e3e64f9814f150"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 483027,
+      "sha256": "6b2364bbd096da952873e4ab33dcfd710770f929a42bdad2a74ca99bfa6bdce3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28332,
+      "sha256": "7651921919bbb41fbf2ceaba8bd8643e137e9572f9503ab9230d940953ed45e4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/brightness_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 482921,
+      "sha256": "44524a7d54d1b2aef7d3c5439097d3fd3822b7497ed662530051f1ad463cded6"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28486,
+      "sha256": "bae8af0bbc91195c3aa9237db28f3447c4d714de6c2b4405584f027896495596"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 511970,
+      "sha256": "98cf614971c7fb69f1e1c1a593f82e61533aface0daa3a263e4beb29e902f209"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28852,
+      "sha256": "b74ab1ecbcb564b9db22118695323833f3c47c0c4803009f227ad133707dfcbe"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 525485,
+      "sha256": "773d526d2b0db732a50a4b0b15600aa8cc7379c85f4c3eaf92f62d8b20fc20fc"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28726,
+      "sha256": "998299af99cd307d2f55feaceab98fcbdc367e243246e60d5be3af5a180aca7c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 519895,
+      "sha256": "5fd9d665e808dacf81abaa5eb51daa07fa5a2a918150c9d19d3e9840857cb69f"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_m0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28769,
+      "sha256": "827df297eb5be4ebd1f39e477b54c20e631366068af681027138411a403874be"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_m0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 530520,
+      "sha256": "936812b65c8a630d7422916fe75d3f6502bd4e54293f760a3b517af22094541a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_m0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28738,
+      "sha256": "d0042e432ede6a387cf14b381da0dc16ab7c29a7542105963d4854ed860e8bee"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/color_temperature_m0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 525357,
+      "sha256": "838366125ced1a9568eb989b2447551496abf63d6cd9018c3374b457c745b914"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28044,
+      "sha256": "c4c0a2180036f57beae75ff3a38931d166d99ed193caa8124372405d3899889d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 472473,
+      "sha256": "7e90e10ebdf165ec88f1a259fb3f21f121da76d641238755d40f0b515f332469"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27882,
+      "sha256": "ac4774f27dfb093cc23dd1b96ae60332cb6b404877b8f453fbc723374a3aad71"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 471832,
+      "sha256": "bc780438ecba560483c194c8820427ffef46a47e73904d2cedf958c897f853cb"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27901,
+      "sha256": "3741bc0b0ca2c70e3723dc132b70284c1a47d08d3543d06eb770aa30f90a4137"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 464162,
+      "sha256": "c3b588a9310e4e26d7439c8bf5ac05417c414c68c19773a86268219a6bb93b40"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27917,
+      "sha256": "2d98b8984ea799dd6034e8139aac643c9b52dfd78fbf06e664ecff38dbdbff4d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 472229,
+      "sha256": "71a4b7c4df8671a81b79544ab03d609beb6ae9d5dc99b996345ca45af6255b3f"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28795,
+      "sha256": "3fe734de88b8dbe29f2b897cc683ae04eb28002c360954c26957ac8dd7551eb9"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/contrast_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 472185,
+      "sha256": "154496a6c1e7a1ccae207726ab2715c818d8aa6a78e32943befb15c475826b0b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28616,
+      "sha256": "9c5f457ec0075344fe1ed915a12f649cac932f48e153fcbba0c5b503e7e2162c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 522594,
+      "sha256": "6033ad973a2039423bd7698c9a72142a89269f827cb478fca952c586bdeb921a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28813,
+      "sha256": "1941bd210f9ff2f11fdc651dc0bb39001f9753206b91e1d292124058404fcef5"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 530865,
+      "sha256": "b2fae79fdf0341895931d005bb04549b109d78b35a45d10d69653943cc57e3e8"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p4_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 29139,
+      "sha256": "bcad58a7cd2280f7d05d16429f835c7c9d02a854c13f2089227cf6620f56e18f"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p4_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 530207,
+      "sha256": "a044a85929cbf1aa83348cb99d5b99098d34b1e79a91f16cc40435e9d8ecd52a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p6_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 29292,
+      "sha256": "2b52ddc33c486aeba52b452d2cabeb5fb3961ed72053e62cbeceb13901b1d07e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p6_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 530413,
+      "sha256": "9ec998308571db2a934d838224db0dedc3befac0e832db520453eb5a466b1f33"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p8_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 29429,
+      "sha256": "e8b330b56256c3eca22d122591df409a712c853d3230d5b47d64b56f8b52888b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/directional_shading_0p8_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 530091,
+      "sha256": "b101a0aa555c2bf048c754759d1a830c950f02aa9b1596f3a071b7d086cd2269"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27684,
+      "sha256": "cea4f05ba9958723ca2f845ef3bed5253679338d337b25d605001b53ae722532"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 456206,
+      "sha256": "ca6b934fb0b1aef9c0fa7fa21e7584c67ba23b8eb5c2a8c02fca41bafa6f8b43"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27723,
+      "sha256": "4143a1ca9567dd36615af1a19b9014f66d3d7b779537ba8f903e294570fe0c21"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 456633,
+      "sha256": "e8b5396a603302b3a719c3012d41fc37c9f391f802e42fe05f06c1c648dbe439"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 27705,
+      "sha256": "68a375b1e2df754b9b585274b120f54dc3a78053e740b93602a8847536d4fe06"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 448226,
+      "sha256": "bfeedfb91ed6f474f2c58892012cb7d596ca29cff7f0ac2f9ca11393d71a25b4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28147,
+      "sha256": "12b1f4c6dd7ba2df4c682c98080a6cdeb4c5ceef4ee60efbabe212e54718151b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 456025,
+      "sha256": "629442c3f7225e633206ee1e25461a5e9d9cd10f4e19eb098c5e24481b2c864d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 28406,
+      "sha256": "ece271ae8206c9b336586da3b5dfc88b65396cc703f30676520fe35f866b0eb7"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/bottle/gamma_2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 450717,
+      "sha256": "6bec8d0af34dd4a19e22cd523e443a6a646e8c92d04156b78c473b83ddb5e96d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30970,
+      "sha256": "6c71e6f1594d452aa905e1dbccd01295578abb2ed6a80a593202b46868c4bc89"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 425449,
+      "sha256": "0d071a2ed403b13902ef45a797351815c43c4432d8fb59b3af0536cd712e4971"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30934,
+      "sha256": "6325c66e0c29ddd4c6d93f42cd20af2481e62d1f4cabfc42fb25d365d2e90d9b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 425307,
+      "sha256": "148dc255904b033c6cf9f3d9c071073f91e4492c9834c95945198b49b4a8c8a4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30901,
+      "sha256": "b14a9a8642b2e655a3ef5d3d3769475eacda1c78bbc46bcb47920606542b8ee8"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 417739,
+      "sha256": "8da90b7f037e0ae1d0fb43b21bc3a0b7cc352887415a6170800f14f214a1b7b1"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30699,
+      "sha256": "92ad818ee9aa1e679f9c25b1b9d3faf41c7188dfa49d2a919ddaeac00538df0d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 425297,
+      "sha256": "724be164a0249daa2e288e81023a4d2929b61eaa17e66cc968c5ddbe88688cae"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30978,
+      "sha256": "895bc820ddf1f23e81b72aed8c121d2532531ea6110c6564cc419fcbcf9f2301"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/brightness_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 425139,
+      "sha256": "21d26f298f9b8fb1e8a65eb0f37433c30a00d7e5c87880562a21834b97262324"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31358,
+      "sha256": "e193940be99b0a03d0231530642c49abe478cff586d33a5105b76f9e5e40cfef"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 452683,
+      "sha256": "cbe890c443c79f71d3cb349f168dfd0d70ce2cf1df467b5dfd50ebdc8ebf558a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31406,
+      "sha256": "c0c8d2e8644ef497238dd13a4297f4204dc3e3b90e8fd0fbfa6d1d09e552965f"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 465045,
+      "sha256": "d53e084bfc4bdd913f4f449f87378321116f9065ccbb62be2025c8611d9a25d2"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31129,
+      "sha256": "7efbda8e4ae06247776b34c140657bdd7d720905be82a28dccf60abbfa044d3b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 459875,
+      "sha256": "579a9779e866a0e930c20d1df95ace3d3b27c18a0ab93038270ccf57ab8c811c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_m0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31839,
+      "sha256": "1fb44b80743cf43fac4a8f066c58b1a2c4fb38a69dc96bfc8e2fd8410bdeb7d4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_m0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 470561,
+      "sha256": "2a9d1214d1dca372e064e25718aad9e338a37ba546242e40c953a6444a533445"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_m0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31768,
+      "sha256": "dbee13e1b02eaef3f3cd8bd60e9850e773443c2b3c7026b0f2ae8d3eb1ff99e5"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/color_temperature_m0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 465457,
+      "sha256": "79ea415a2ac91b7b6b5de08cb6fca5885990d85b9bc4979b61ef8d4a068faae6"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31145,
+      "sha256": "bc76f0b55016e92032b3c62cebc4ad683c44f4a451f25ec2e48d9fc3604d3b4b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 415273,
+      "sha256": "9a80d76fbd7c44f36fea2aafa70fa7f5ef7753d48287ddf652426a317de5a4fe"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30857,
+      "sha256": "1b850c6e314ae45625c760c9f1309e70872181b7d360666c1dbe1bb8b34003c6"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 415405,
+      "sha256": "4efa9b6903293a35eec9f81b0649adfc8578ca708a868bae0a5e816b4664d44c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30772,
+      "sha256": "3cda4f9175e64f9869c6502e85f082f0da46a2fa26ca0222b4fd14f7e5437dc7"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 407755,
+      "sha256": "b350cd7e77ca1e27ceb1eb410e255372403c54c760b0eecd105ab335833b4f1a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30843,
+      "sha256": "634a688309393cc035204db4282aebfa124bf6e23a1a8f2733bade8b9bf80b4d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 415313,
+      "sha256": "60d53e2231f44701145e79f2b7f790903f8530a5b4a3e2d4247261d4a3d6ccff"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30403,
+      "sha256": "1cafcc8a8543a7f08042b17e881539327ff2da9e793c3bc062fedc81bc48ad17"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/contrast_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 415367,
+      "sha256": "63cf548cb0fff34980375ef4dfc42289030827b94690f80a517f170f0b3b4d11"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31488,
+      "sha256": "7ec49333e07ba9d33345add9d9798864a871730f345054b2d64fadfa1dd3a77a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 462667,
+      "sha256": "1b8742c44bf1167380f98a7c3e91d63c73dc49b441daa84a116163f1e5d3f117"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31634,
+      "sha256": "14abe9c15af79b43ef6d3a233521a33e7c3c8e6bd79de23c20bd1085beace3df"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 470287,
+      "sha256": "dc2c2c2699c4ed91fd55102cf8fff080a5241304c2a0f32987ae43e077af3ad8"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p4_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31323,
+      "sha256": "c8d88ac414899c52272761f6c57712781cf4ac50a27cf7e6c058f9f6fdaf8341"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p4_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 469873,
+      "sha256": "f233bf20f0e4bd6c66414d5b31d1bae0ddac52510c9cb57be29478f020750c0a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p6_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31701,
+      "sha256": "1b7115cf601933835ee5e74c52833411a5118e9ae3c9dd33f3401c9af9344666"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p6_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 470045,
+      "sha256": "861ea906b709fc0911ee9ad3e5a69b96eea47879e44298ea278f9a98f5e2502f"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p8_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31718,
+      "sha256": "bae580c7aabc0de165f90d0f1ad6ba11a93e2c125ea70030115d274df7347007"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/directional_shading_0p8_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 469863,
+      "sha256": "f25f463a02d900dfcc0d452b98a1206e2f41eb2d549b93280826d4964d514686"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30703,
+      "sha256": "19f64c9488a3e8612494f5d65ee13248a779d7ee48e276c8b3c7be2cc10e0a01"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 400369,
+      "sha256": "cc06a619bad7a72151eb3bbfd2538df28f4bd36055bd2e2e584ca873d64a4893"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30704,
+      "sha256": "6fbbd3398c25057e169bee178f860fdb6f03777c9401647afa693c86d848dc07"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 400655,
+      "sha256": "634a37637f3ca06158d43c81c44e4721aafff621bb499020bdba3e6ae0ebe798"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30577,
+      "sha256": "885abe618343e956ef503afbbd53d35320b3d37020a7f27f662b9e12ba49dc34"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 392779,
+      "sha256": "d719f74702ff2612b8c355b08c959743c3075b65ab6cdebd90e77541c05f83b4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30656,
+      "sha256": "be278a9e19baf84d748e5efe4b3e0ee164a74b2c9bd78e766546010ee0bdff5e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 400405,
+      "sha256": "4d5ce9a17c2ac70a76f60c7e060ae0a838848d255fa0acb85b693cfaa116e715"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30512,
+      "sha256": "82c76f34a2d614b2a3752228bd3468ca36a17f8e096dcfdd8e19cb0c232d1563"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/grid/gamma_2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 395197,
+      "sha256": "aa180d7d73adbdd968531c86c17046fe82c99265940327a7f0e31ddd01577d2d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30720,
+      "sha256": "28437900f4100efbc22e25a9d957191cb1a4457202d2b8ac2d8b717eabd09864"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 247659,
+      "sha256": "e32d1c2a39598ef019f890e90fb992b6c7157018107f9d13bded28bf1ca77124"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30862,
+      "sha256": "49f6341ccbbe0ed3ffee620a90f7feec4805e2ab11561768eb014a761f7c98d3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 247729,
+      "sha256": "04a449d81cc8312b35aa4a4fdfc9576fe94664857476c9774b060b78a5ef958b"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30744,
+      "sha256": "a46fab437c14c799ca306d7f15513870c7932b1bd162f0a68bf080b1e5d20b09"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 243913,
+      "sha256": "69890de214777b594b62ba1e3bea9ea0d06dba220a4787297377354d127e59a5"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30498,
+      "sha256": "8b67d9f09be8a037630299b4c761227acc901f79a123c3c8142b7fb9f110694e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 247781,
+      "sha256": "1334e6f2b6c0673f778573c1fd665c357a124eaed7dc2eeaac815ee4d1e6c8a3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30079,
+      "sha256": "8f072d116a22c6d01fcc017941bf0af7efcef304210083f31c7bb0f8d38403b3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/brightness_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 247807,
+      "sha256": "14662f0b57e7751dd5f60ef22718d1c320446f0e69da93277f85cc5a07687699"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31199,
+      "sha256": "26839dc60f2f563eeeddd1f591813d9be280b83ffe31bccc9fb8f84057c384a9"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 262729,
+      "sha256": "3721bb318a9db4a318f3d7884cb8568e2b8a3304bc3ff88e582b989ef3ad0662"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31308,
+      "sha256": "bac8afe12bcca4daa94d882ccd8559b0eebd75c59e26c8dd937909de18efeaf8"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 269225,
+      "sha256": "73ceb1614ab69defb3ff5841dd8b555cbbd53a5b5d78c0818e419a1e818f07c8"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30523,
+      "sha256": "0160fe10ce9a3c50d14d3a64bfae68e84c5bea0ad477ab562dc0c32ef955bbbb"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 266393,
+      "sha256": "c160df4df4cfa918d1c2a04d7d730622bfd8a58c193c8037548a24dc1eeadd75"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_m0p15_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31507,
+      "sha256": "6140c9c956b1e2eb5aebd7e5159e857ea1b1905a41fc0d49d6b403514be3f60e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_m0p15_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 272023,
+      "sha256": "d1b5c50a1bf3d8f90cc5540b4885256d9a521a7dd1616142e08e137ded129131"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_m0p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30710,
+      "sha256": "5696674da00813311eb8650995ca40781e9afa5f1f60ec4bbeffa0907df5cc51"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/color_temperature_m0p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 269143,
+      "sha256": "fe0e3f4404c00e7aaa06a3011197ab5a55ca7f6c45493aa73382e51333e88d1d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30236,
+      "sha256": "d4f50a5e1ac0df12a6679e7a77fb089f1c4175c9250aa4cb7d4d182edb412c5e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 242523,
+      "sha256": "0fac3f9831d0a5e68f7c9fabfb8672b15fbe1df8d0363bf81f037c5b746290e7"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30709,
+      "sha256": "6f5546bec85618dc95fd96322a07c470fa0728905848410c99c82f1d1a4af2c4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 242541,
+      "sha256": "659217bab77f1c80569fadc9b2564bfd98297f9c53dcfa4964c6cd3d49fae88a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30614,
+      "sha256": "5f02d491c9e98e567bc8b3e0e0d17e0c7ee073929a2273495d60278620605a2e"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 238537,
+      "sha256": "4a350ca8ab3a03081e08b20d1500c59b1a321e0297f8ab85f2758adcc265b710"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1p3_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30201,
+      "sha256": "0315d34fea5b65010214d74e06723e8ffdd9274531251ceb522e0fe03817a7b4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1p3_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 242491,
+      "sha256": "2bd09f671330bd31a23e5a74fb9313b6f7340b0f6cb7e96f51ada42cdf8847bc"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30369,
+      "sha256": "b6eee1a7e912dbcbe8301ae1aac1feac6dce0bb70cd6271d52acac9925d33426"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/contrast_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 241985,
+      "sha256": "87f5b85dfa537e5d376ef9f52e7d4ad12b016d12842e0f54336b13fe3b174ab6"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31328,
+      "sha256": "a065e7e556146717927d5d21e858fcb211f553c9231f5b597e8805cfc76ca91c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 268105,
+      "sha256": "ce4ab50b40f36268dd9aa999d3df2dd06823761d394425cb1cfbd02bbbd9acfb"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31452,
+      "sha256": "9711261c6c2ff7471dc1efa52dd1b11aebdb9a5b2de738fe1e6239c84a6331b3"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 272071,
+      "sha256": "62fbe033c542662ce2af5105844033ba941ae8f4fd81d7a96d269133ef597a10"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p4_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31062,
+      "sha256": "6c3bbf5f1dad7869bda7ac0db2fb67c783e37924c7b555ea1a6c43f9ab7c0054"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p4_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 272073,
+      "sha256": "f60894cdee78bb8f0c08ab2e8cc7fdaae8bc2061cee46ba44016cbc910bae5a5"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p6_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 31163,
+      "sha256": "b74f0bc7f2ded45797b599836705fea9386930d2f795417a493aa3a257506d75"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p6_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 272059,
+      "sha256": "7aa009dd64fe4be8803ad3d06fe24dd08e1d156a6af153ddca17130f5ab66c1c"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p8_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30825,
+      "sha256": "7b3e21fd8bc140af2571320e951b01fced9bf3ee5313a3bbf859114a10c1cdb9"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/directional_shading_0p8_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 271983,
+      "sha256": "12278e33dc770bb71bd656733ad10277907105ab518594ab8d5455687691f1c2"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_0p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 29925,
+      "sha256": "351ed868d625b52d7160f0aa208a7fbb8315a392a85b2933c8f19657b5997e0d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_0p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 234347,
+      "sha256": "95bcdd0a6380aebe6f14fa9fdd34e07241bed1e702fe7f4af4054dd7144f9e94"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_0p7_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30142,
+      "sha256": "ebc2aa23e08aa6ffbc56b0877a0481df08689316968f1b8005222a10481e3987"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_0p7_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 234485,
+      "sha256": "ed35d18e16ca30104cef783e6057a8f1d66ae4127f2984be0c44654bbadd4e3d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_1_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30418,
+      "sha256": "5f3f7560d2d0ffae395f236acbe8ce828a646d25748ec49703e536aa8af5fb84"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_1_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 230473,
+      "sha256": "8b4c66222c7f3caf28653bd64ad66ce47dbec2fcb0cbb2988b0dd5355709bf8a"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_1p5_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 30418,
+      "sha256": "624ce8f2748a15bc43a77785e41c3a4a9002cb5e70e4694f4566764093ee528d"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_1p5_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 234387,
+      "sha256": "158d1037759fc5a47a71de1c9d8b217fbf0f6cdae1f92acfc294ad1dd67c2826"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_2_metrics.json",
+      "role": "resumable_checkpoint",
+      "format": "json",
+      "size_bytes": 29409,
+      "sha256": "3c0ab13a6214a567cd8bb6e74937f8827c6fca3ad6791ecb36ab31c98e69f123"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/checkpoints/toothbrush/gamma_2_predictions.csv",
+      "role": "resumable_checkpoint",
+      "format": "csv",
+      "size_bytes": 231617,
+      "sha256": "19b2de1d4ea9d7472496b3548f72b35a0ac4c66fc56848d002b35301c5a72ec4"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/metrics_by_condition_seeds_123_456.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 719444,
+      "sha256": "7a7745e87fe09aa57e765b30ac3ecfad3dd0c8ab84e4077a1c1e15fe5a93a955"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/predictions_long_seeds_123_456.csv",
+      "role": "multiseed_experiment_artifact",
+      "format": "csv",
+      "size_bytes": 29410437,
+      "sha256": "09a5dbe051120885d3626b10a0c4ca5d84def331eb518d23ee7442abce2143e9"
+    },
+    {
+      "path": "results/phase_d/multiseed/test_eval/test_eval_summary_seeds_123_456.json",
+      "role": "multiseed_experiment_artifact",
+      "format": "json",
+      "size_bytes": 441,
+      "sha256": "8d60418f7daa01d836fba9f6a540fb93e7c36fd9045c35e0df7366b6cc73e12a"
+    },
+    {
+      "path": "results/phase_d/reproducibility/FRESH_CLONE_REPRODUCTION_GUIDE.md",
+      "role": "historical_reproducibility_inventory",
+      "format": "md",
+      "size_bytes": 2510,
+      "sha256": "5760e5627cc7f5e3c2488979c59be24511213112bdce9688158c507e1ef2839a"
+    },
+    {
+      "path": "results/phase_d/reproducibility/untracked_historical_inventory.csv",
+      "role": "historical_reproducibility_inventory",
+      "format": "csv",
+      "size_bytes": 437739,
+      "sha256": "69cf19892469806aedeeac13720b4f778b468af3af7d6ac963a256e56beb8f9f"
+    },
+    {
+      "path": "results/phase_d/reproducibility/untracked_historical_inventory_summary.json",
+      "role": "historical_reproducibility_inventory",
+      "format": "json",
+      "size_bytes": 1336,
+      "sha256": "47e6864248ced1a213f88fc3f84dcaff649598c681c59624707b66eb299441f1"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/pdf_13_tables_reconciliation.json",
+      "role": "auto_generated_scientific_table",
+      "format": "json",
+      "size_bytes": 3009,
+      "sha256": "6195e73110c9216ea7cf93234f2884daa4e9c865d0994a23aa1abca5c0d5a594"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_all_conditions.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2095,
+      "sha256": "266a3306366e273f10513ae0ed117fed28bb13aec3bbaf80fc30911b8a4d254e"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_all_conditions.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2209,
+      "sha256": "af45d408fe2c58108bc0c46ea737d5c76de426f3282750f150b9a121990105ce"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_neutral_conditions.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2094,
+      "sha256": "dfb17c19c49f94669c3582a17157073f1d43a149e130141235738fbb34698590"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_neutral_conditions.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2212,
+      "sha256": "13a39bdcd0f89c40d1400b5467e02a183e82c1e1381f6ec3efa7301d8c8effe0"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2123,
+      "sha256": "01a971f630a7acbbebc3d75d3e55b46540249e797740e00a83eb932d380a147d"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_16_methods_global_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2241,
+      "sha256": "6b0cd7bdbd391514ff9077bae42e50e39d16934d3d87735c692a5e3048203d42"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_ablation_b1_seed42_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 936,
+      "sha256": "252dbfcb28a4538f231087e215b63b761b9f7e759c8e1b1cbe8734259aac4156"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_ablation_b1_seed42_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1021,
+      "sha256": "d97cc71d71e5452c37f82802c56070f95063c4a84f0160ec7ab9543fe397e8ea"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_bootstrap_primary_seed42.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2246,
+      "sha256": "feaf116425a5ef1f6d642ac646216dcf62d0b3c46e4d27ca9e6bd8bda07b3c21"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_bootstrap_primary_seed42.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2353,
+      "sha256": "b978edc241a06e9e57447cd92b90b630675a626baa37203d1ad8042b515f7be4"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_budgets_memory_and_target.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 4782,
+      "sha256": "6f1361b8afa84d5890db6def038a0a29f0ed10a59c27b716a056f823425665ce"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_budgets_memory_and_target.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 4808,
+      "sha256": "a62a1dfff46d72accd11ab22f2db269a94a02e756fdce5b4e7b0d8aa09999194"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_bottle_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1611,
+      "sha256": "b18d81323fe3fd3172f5e38ea7961352b135260cb7e1a8390bba25b088c4531b"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_bottle_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1729,
+      "sha256": "3b50982e400f78308bda77e0a47dc3be1bcd28e46edde80a2148e8ed335ffdc8"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_grid_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1592,
+      "sha256": "f5057fd351a4e45987440e75f491874029f4baeec2c325c7cf0750f4fd50ce4d"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_grid_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1708,
+      "sha256": "e30a26d8319e7cc306bd5536059dcf6c99c1858f9692bd994f24c5012f27d23e"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_toothbrush_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1613,
+      "sha256": "e122e28e13f56fab4fb3f04551fb13f2605b2ff540611bca0c4fdef359698502"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_category_toothbrush_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1735,
+      "sha256": "8ab57ee76142fdeb15514b60c9643c7787a46cb4b569f3eea2f2399a1ab655cc"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf05_vanilla_original_baseline.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 708,
+      "sha256": "41e202a4875a34880d7a0ec3caee7398fc151a5b86350cde679cc12f5cbd99fb"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf05_vanilla_original_baseline.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 778,
+      "sha256": "683bc8f164b4bdd45f2fc0a021df5e1af8fad8d1284bbf6f5216f8b1dda4cba3"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf07_bottle_shading_0p8.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1492,
+      "sha256": "034cca7c3fab3bede2a89873722064b1fd0d457ffc75c0a5629b928ba8cc9d5f"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf07_bottle_shading_0p8.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1582,
+      "sha256": "109c0b7f9f7a8c43259f90e6538515574a1bbf246ad13f9b858f82f35daec1ee"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf08_oracle_f1_comparison.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 32416,
+      "sha256": "3192727e861014d9ed6301527a6b49938ddba186ab9eb61656d43d052e3f140a"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_pdf08_oracle_f1_comparison.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 32160,
+      "sha256": "b68b5154d96a64fb7967e260dc08105396102fe0fc15d49682e0c92fae8f4234"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_coral_exploratory_ablations_grid.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1591,
+      "sha256": "7205f4414532b9069fb8774a1ab3632410dc3ded4d66c420be17d2802c5e0727"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_coral_exploratory_ablations_grid.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1754,
+      "sha256": "8bd4658ca873b6de3f8901d93d9599fa9235a010487c6cd39486f5dbce098469"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_grid_recall_by_defect_type.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 877,
+      "sha256": "363584c0f5319853ad5b7f0c8b0ccf7d7ff0a3c88a4c4b2d4b91ee0d4e0db60c"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_grid_recall_by_defect_type.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 956,
+      "sha256": "8ed078eb3e951790601afeff9c11a06fea2a3bbf3e89eee84cb9137939313c6e"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_ablation_b1.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 3646,
+      "sha256": "81bbc22a48703a13f5a68a9feb3e1d316fd22b42eb2a7979e6558ae26415d959"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_ablation_b1.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 3795,
+      "sha256": "c7a4b54bd1aa3d924754c9f123c6c9570093ea041326d6a87b8c03858fbb3d79"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_bootstrap_contrasts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2812,
+      "sha256": "ad563b89a60a541cf22a88f32765a9380a40b2ba48cd31e7993f809c820b643e"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_bootstrap_contrasts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2902,
+      "sha256": "485f1b543cb1739a08b0ee53ca3723ee4779e48dbd4645c7df2f7bace8e55994"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_all_conditions.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2254,
+      "sha256": "53b6c4b59e32c956e0a6a2950cbddd32ed598f52233b786720f96a639c219013"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_all_conditions.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2365,
+      "sha256": "60f80812c84f05a71ef04ad11452b71dbad5a26c5c49d82ef55f087132672f75"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 2270,
+      "sha256": "fa38480c8b5f51f901d52d6576eb9370b3f2e757bc846fe0f21c95656da8334e"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_multiseed_global_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 2385,
+      "sha256": "19a7245c009f63e3663a5db18cbab3058534fb541cd517cc51ac31b5817a62dc"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_per_seed_42_123_456_photometric_shifts.md",
+      "role": "auto_generated_scientific_table",
+      "format": "md",
+      "size_bytes": 1747,
+      "sha256": "613b0092ccb88aa63fb5a01336c019ce72703f7fbfaec560bfc160c09fb9267b"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tab_phase_d_per_seed_42_123_456_photometric_shifts.tex",
+      "role": "auto_generated_scientific_table",
+      "format": "tex",
+      "size_bytes": 1820,
+      "sha256": "33482ae9ad25caa5483f6fb19a5d6c2df645fe31c5f1888c52e38135225c22e7"
+    },
+    {
+      "path": "results/phase_d/scientific_tables/tables_manifest.json",
+      "role": "auto_generated_scientific_table",
+      "format": "json",
+      "size_bytes": 11365,
+      "sha256": "42755732c992afb7e159f77f462a8cc685efb7e7fad5e8e778b8e93c5f267da4"
+    },
+    {
+      "path": "results/phase_d/statistical_validation/multiseed_bootstrap_paired_contrasts.csv",
+      "role": "multiseed_statistical_validation",
+      "format": "csv",
+      "size_bytes": 28860,
+      "sha256": "f6b20c218df363645579a97110662cae1f178ef041a9c326c8fc685d5c4ac532"
+    },
+    {
+      "path": "results/phase_d/statistical_validation/multiseed_method_summary_by_category.csv",
+      "role": "multiseed_statistical_validation",
+      "format": "csv",
+      "size_bytes": 186671,
+      "sha256": "536a1c8d953fecfbaa104187952331629a280b62f7999b6b0f880d40abe76a7f"
+    },
+    {
+      "path": "results/phase_d/statistical_validation/multiseed_method_summary_global.csv",
+      "role": "multiseed_statistical_validation",
+      "format": "csv",
+      "size_bytes": 70280,
+      "sha256": "b14e6cecea144771ac64e51f81467167548cb9270c6c7c16d6da3eb3818d8bf5"
+    },
+    {
+      "path": "results/phase_d/statistical_validation/multiseed_statistical_summary.json",
+      "role": "multiseed_statistical_validation",
+      "format": "json",
+      "size_bytes": 1508,
+      "sha256": "c9f64057d6686e1ecea849bd8d95d36d8631517d1e77d7b9e78956eb2ef78d89"
+    }
+  ]
+}

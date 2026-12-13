@@ -1,0 +1,25 @@
+category,scope,method,n_image_condition,repetitions,median_us_per_decision,p95_us_per_decision,timing_scope
+bottle,all_conditions,Vanilla,2075,60,0.222289156626506,0.3505277108433735,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-A,2075,60,0.10612048192771084,0.3403325301204819,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-B,2075,60,0.10433734939759036,0.12122891566265057,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-C,2075,60,0.10713253012048193,0.13419999999999996,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B3,2075,60,0.13681927710843372,0.19901204819277066,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-A+B3,2075,60,0.11665060240963857,0.16097590361445785,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-B+B3,2075,60,0.11171084337349398,0.15116144578313254,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,all_conditions,Vanilla+B2-C+B3,2075,60,0.11101204819277108,0.11395662650602409,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla,415,60,0.10963855421686748,0.1166867469879518,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-A,415,60,0.11313253012048194,0.12538554216867467,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-B,415,60,0.11240963855421686,0.12,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-C,415,60,0.1083132530120482,0.11448192771084337,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B3,415,60,0.10771084337349397,0.11404819277108434,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-A+B3,415,60,0.12168674698795182,0.14389156626506022,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-B+B3,415,60,0.15120481927710844,0.16195180722891564,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,neutral_conditions,Vanilla+B2-C+B3,415,60,0.12867469879518073,0.1442168674698795,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla,1660,60,0.10647590361445783,0.17578614457831324,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-A,1660,60,0.14063253012048194,0.16125602409638556,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-B,1660,60,0.10816265060240965,0.12074698795180723,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-C,1660,60,0.10746987951807228,0.18438253012048192,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B3,1660,60,0.10536144578313253,0.11153012048192772,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-A+B3,1660,60,0.10355421686746988,0.11228915662650603,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-B+B3,1660,60,0.10503012048192771,0.1126656626506024,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions
+bottle,photometric_shifts,Vanilla+B2-C+B3,1660,60,0.10611445783132531,0.11735843373493976,Python scalar strict comparison on saved scores/thresholds; warm cache; 60 repetitions

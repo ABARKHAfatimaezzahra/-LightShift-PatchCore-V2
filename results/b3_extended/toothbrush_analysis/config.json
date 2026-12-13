@@ -1,0 +1,39 @@
+{
+  "study": "toothbrush_analysis",
+  "status": "completed",
+  "data_provenance": "reused_historical_calibration_and_test_scores_no_threshold_modified",
+  "thresholds_modified": false,
+  "seeds": [],
+  "demonstrated_causes": [
+    "Concentration extrême des FP sur deux images normales test : 006.png (23/25) et 007.png (21/25) représentent 78.6% de tous les FP Vanilla+B3 sur Toothbrush (et persistent dès les conditions neutres, où FPR = 2/12 = 16,67 %).",
+    "Décalage systématique vers le haut des scores test normaux par rapport à target_b3 sur Toothbrush (moyenne Vanilla 1,812 vs 1,710, écart +0,102 et écart-type +33 %), contrairement à Bottle (+0,011) et Grid (+0,002).",
+    "Effet combiné petit échantillon de calibration (n=19 => k=19 = max, Beta(1,19) donne P(FPR_cond > 0,05) = 37,7 % et q97,5 = 17,6 %) et petit lot test normal (m=12 => pas de discrétisation 1/12 = 8,33 %, un seul FP suffit à dépasser α = 5 %).",
+    "Répétition des mêmes 12 images normales sur 25 conditions corrélées : les deux images à score élevé dépassent le seuil presque partout, amplifiant le taux de conditions en dépassement (18/20 perturbées et 5/5 neutres pour Vanilla+B3).",
+    "Comportement singulier de B2-C+B3 (1/20 dépassement, FPR=0,42 %, mais Recall=61,5 %) : l'estimation de covariance CORAL sur seulement target_b2=5 images élargit la queue des scores de calibration (seuils jusqu'à 4,11), supprimant les FP au prix d'une chute forte du rappel."
+  ],
+  "explanatory_hypotheses_not_directly_proven": [
+    "La Memory Bank Toothbrush ne dispose que de 26 images de référence (contre 99 pour Bottle et 154 pour Grid), ce qui peut laisser certains aspects normaux (orientation, géométrie des poils) sous-représentés dans le coreset.",
+    "Les images normales 006.png et 007.png du test MVTec AD Toothbrush peuvent présenter des variations visuelles intrinsèques rares dans train/good, brisant partiellement l'échangeabilité stricte train/test."
+  ],
+  "limitations": [
+    "Analyse diagnostique sur données existantes ; ne modifie aucun seuil et ne prétend pas expliquer de façon causale la capture physique du dataset MVTec AD."
+  ],
+  "outputs": {
+    "partition_theory_csv": "category_partition_and_theory_comparison.csv",
+    "detailed_csv": "condition_diagnostics_all_categories.csv",
+    "toothbrush_conditions_csv": "toothbrush_condition_diagnostics.csv",
+    "aggregated_csv": "category_summary_comparison.csv",
+    "toothbrush_fp_profile_csv": "toothbrush_normal_image_fp_profile.csv",
+    "toothbrush_fn_profile_csv": "toothbrush_anomaly_image_fn_profile.csv",
+    "toothbrush_by_family_csv": "toothbrush_by_family.csv",
+    "toothbrush_by_severity_csv": "toothbrush_by_severity.csv",
+    "figures": [
+      "figures/score_histograms_toothbrush.png",
+      "figures/score_boxplots_comparison.png",
+      "figures/score_ecdf_comparison.png",
+      "figures/thresholds_by_condition_toothbrush.png",
+      "figures/fpr_by_severity_and_family_toothbrush.png",
+      "figures/category_comparison_diagnostic.png"
+    ]
+  }
+}

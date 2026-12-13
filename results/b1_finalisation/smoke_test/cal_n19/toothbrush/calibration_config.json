@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "phase": "b1_shared_conformal_calibration",
+  "category": "toothbrush",
+  "alpha": 0.05,
+  "seed": 42,
+  "source_stats_mode": "original_reference",
+  "scoring_variants": [
+    "b1",
+    "b1_b2_a",
+    "b1_b2_b",
+    "b1_b2_c"
+  ],
+  "n_conditions": 2,
+  "n_target_b3": 19,
+  "conformal_rank": 19,
+  "n_calibration_source": 5,
+  "n_target_b2": 5,
+  "n_reference": 26,
+  "memory_bank_path": "artifacts/toothbrush_memory_bank_b1.pt",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "memory_bank_shape": [
+    2038,
+    384
+  ],
+  "b1_source_threshold": 1.7427770376205445,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.7427770376205445,
+    "b1_b2_a": 1.7301612377166748,
+    "b1_b2_b": 1.8210613250732421,
+    "b1_b2_c": 2.306436824798584
+  },
+  "test_data_opened": false,
+  "decision_rule": "anomaly_score > threshold",
+  "conformal_formula": "k = ceil((n + 1) * (1 - alpha)); kth ascending score; +inf if k > n"
+}

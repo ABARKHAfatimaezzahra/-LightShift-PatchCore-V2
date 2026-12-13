@@ -1,0 +1,28 @@
+{
+  "study": "post_calibration_drift",
+  "status": "completed",
+  "data_provenance": "reused_historical_target_b3_calibration_thresholds_and_paired_test_scores",
+  "matrix_dimensions": "25 calibration conditions x 25 evaluation conditions = 625 pairs per (category, method)",
+  "total_matrix_rows": 7500,
+  "seeds": [],
+  "exchangeability_statement": "La garantie marginale conforme P(S_new > q_hat_k) <= α repose de manière critique sur l'échangeabilité entre les images normales de calibration et les futures images normales. Lorsque l'éclairage dérive après la calibration (C_eval != C_cal), l'échangeabilité est rompue : un décalage positif des scores fait exploser le FPR (jusqu'à 100 % sur Bottle sous fort ombrage/luminosité), tandis qu'un décalage négatif rend le seuil excessivement haut et dégrade le Recall. B3 ne garantit PAS FPR <= α sous une dérive arbitraire et nécessite une recalibration dès que la condition photométrique change significativement.",
+  "b2_scope_distinction": "Pour Vanilla+B3 et Vanilla+B2-B+B3 (sans statistiques de lot cible), la matrice mesure une dérive post-calibration pure. Pour Vanilla+B2-A+B3 et Vanilla+B2-C+B3, les scores test sauvegardés sous C_eval utilisent des statistiques target_b2 alignées sur C_eval : la matrice isole donc la dérive du seul seuil B3 à alignement B2 apparié. Tester des statistiques B2-A/C obsolètes (fit sur C_cal, appliquées à C_eval) nécessiterait une nouvelle passe d'inférence CNN/kNN non lancée ici.",
+  "recalibration_trigger_rule_diagnostic": "FPR > 0.15 ou chute de Recall > 0.15 par rapport au régime apparié.",
+  "limitations": [
+    "Les 25 conditions d'évaluation répètent les mêmes images test originales par catégorie.",
+    "Pour B2-A+B3 et B2-C+B3, les statistiques B2 restent appariées à C_eval afin de réutiliser les scores existants sans recalcul CNN coûteux."
+  ],
+  "outputs": {
+    "detailed_csv": "post_calibration_drift_matrix_detailed.csv",
+    "aggregated_by_category_csv": "post_calibration_drift_summary_by_category.csv",
+    "aggregated_global_csv": "post_calibration_drift_summary_global.csv",
+    "worst_cases_csv": "post_calibration_worst_drift_cases.csv",
+    "figures": [
+      "figures/drift_matrix_fpr_vanilla_b3.png",
+      "figures/drift_matrix_recall_vanilla_b3.png",
+      "figures/drift_matrix_fpr_comparison_methods.png",
+      "figures/drift_matched_vs_mismatched_summary.png",
+      "figures/drift_score_shift_vs_fpr.png"
+    ]
+  }
+}

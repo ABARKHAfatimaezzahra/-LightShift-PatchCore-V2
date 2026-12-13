@@ -1,0 +1,56 @@
+{
+  "category": "toothbrush",
+  "transformation": "Color Temperature",
+  "factor": -0.15,
+  "condition_slug": "color_temperature_m0p15",
+  "neutral": false,
+  "alpha": 0.05,
+  "seed": 42,
+  "n": 19,
+  "rank_ascending_1based": 19,
+  "source_stats_mode": "original_reference",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "b8080d20ad4d1e3e247325bbb4970ea4ace9aa73cf655a5a062c497c2f9c8732",
+    "b2_c_source_stats_sha256": "a731f9396e94eb953d645d46e064555973f7be6fdca7589773296a8d6c9f8d12",
+    "target_b2_a_sha256": "17e5f754dcfe3f4bcf9609710ea6e66ef61ab5aa9f5bf9f1b99f6229e4d1908b",
+    "target_b2_c_sha256": "028f5f14e558a72dfc1893b35180e8d38adffcdac72c3cec3cac8f3f952a83d3"
+  },
+  "elapsed_seconds": 4.3377,
+  "thresholds": {
+    "b1": {
+      "method": "B1+B3",
+      "threshold": 1.9047904014587402,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_a": {
+      "method": "B1+B2-A+B3",
+      "threshold": 1.8713099956512451,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_b": {
+      "method": "B1+B2-B+B3",
+      "threshold": 1.9949772357940674,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_c": {
+      "method": "B1+B2-C+B3",
+      "threshold": 2.772740125656128,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    }
+  }
+}

@@ -1,529 +1,311 @@
 # LightShift-PatchCore V2
 
-**Détection d'anomalies industrielles robuste aux variations d'éclairage par alignement des caractéristiques et recalibration conforme du seuil.**
+**Détection d’anomalies industrielles robuste aux variations d’éclairage par augmentation photométrique, alignement des caractéristiques et calibration conforme.**
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-![Dataset](https://img.shields.io/badge/Dataset-MVTec%20AD-blue)
-![Categories](https://img.shields.io/badge/Categories-3-blue)
-![CPU](https://img.shields.io/badge/Execution-CPU-green)
-![Status](https://img.shields.io/badge/Statut-En%20cours-orange)
+[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.15%2B-EE4C2C?logo=pytorch)](https://pytorch.org/)
+[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker)](https://docs.docker.com/compose/)
+[![MLflow](https://img.shields.io/badge/MLOps-MLflow-0194E2)](https://mlflow.org/)
+[![Tests](https://img.shields.io/badge/tests-Pytest-0A9EDC?logo=pytest)](https://pytest.org/)
 
-## 1. Présentation du projet
+## Sommaire
 
-LightShift-PatchCore est un projet de Computer Vision consacré à la détection d'anomalies industrielles dans des conditions variables d'éclairage.
+- [Projet](#projet)
+- [Objectifs et méthode](#objectifs-et-méthode)
+- [Architecture](#architecture)
+- [Données et protocole](#données-et-protocole)
+- [Méthodes](#méthodes)
+- [Résultats](#résultats)
+- [Études complémentaires](#études-complémentaires)
+- [Plateforme](#plateforme)
+- [Installation et démarrage](#installation-et-démarrage)
+- [API](#api)
+- [Dépôt et notebooks](#dépôt-et-notebooks)
+- [Reproductibilité et tests](#reproductibilité-et-tests)
+- [Limites et perspectives](#limites-et-perspectives)
+- [Références](#références)
+- [Auteurs et licences](#auteurs-et-licences)
 
-Les variations de luminosité, de contraste ou d'ombrage peuvent modifier les caractéristiques extraites par un réseau de neurones. Une image normale peut alors être considérée comme anormale, ce qui augmente le nombre de fausses alertes.
+## Projet
 
-L'objectif est d'améliorer la robustesse de PatchCore sans réentraîner le réseau de neurones préentraîné.
+Nous proposons un système de détection et de localisation d’anomalies industrielles conçu pour étudier la robustesse de PatchCore face aux changements d’éclairage. Une variation de luminosité, de contraste, de gamma, de température de couleur ou un ombrage directionnel peut déplacer les caractéristiques d’une image normale. Cela augmente les faux positifs, réduit le pouvoir discriminant et rend un seuil fixe moins fiable.
 
-## 2. Problématique
+Nous séparons deux effets : le classement des images normales et anormales, mesuré notamment par l’AUROC, et la calibration du seuil de décision, mesurée par les faux positifs et le rappel. B1 enrichit les caractéristiques de référence; B2 aligne les caractéristiques sous changement de domaine; B3 ajuste un seuil à partir d’images normales de calibration.
 
-Comment améliorer la robustesse de PatchCore face aux changements d'éclairage tout en conservant sa capacité à détecter et à localiser les anomalies industrielles, sans réentraîner le CNN ?
+Notre implémentation est une variante expérimentale simplifiée de PatchCore avec ResNet18. Elle ne prétend pas reproduire exactement la configuration originale publiée.
 
-Le projet étudie deux aspects complémentaires :
+## Objectifs et méthode
 
-- **Discrimination :** capacité à distinguer les images normales des images anormales.
-- **Calibration :** capacité à maintenir un seuil de décision adapté aux nouvelles conditions d'éclairage.
+Nous avons développé un protocole expérimental complet pour étudier l’effet des perturbations photométriques, renforcer la robustesse des représentations, réduire les fausses alertes et préserver le rappel ainsi que la localisation des défauts. Notre approche repose sur une comparaison factorielle à budget mémoire contrôlé, une séparation stricte entre images de référence, validation, calibration et test, et une validation statistique multi-graines sur trois graines (`42`, `123`, `456`). Nous avons également intégré l’ensemble des prédictions, comparaisons et analyses dans une plateforme web complète déployable via Docker Compose.
 
-## 3. Solutions proposées
-
-| Méthode | Description | Statut |
-|---|---|---|
-| PatchCore Baseline | Détection d'anomalies avec une Memory Bank de référence | Terminé |
-| B1 | Construction d'une Memory Bank robuste aux variations photométriques | À intégrer |
-| B2-A — AdaBN | Alignement des moyennes et des écarts-types des caractéristiques | Terminé |
-| B2-B — Instance Normalization | Alignement individuel des caractéristiques de chaque image | Terminé |
-| B2-C — CORAL | Alignement des statistiques de covariance | Terminé |
-| B3 | Recalibration du seuil par prédiction conforme | À intégrer |
-| B2 + B3 | Combinaison de l'alignement et de la recalibration | À réaliser |
-
-## 4. Architecture cible
+## Architecture
 
 ```mermaid
-flowchart TD
-    A[Images normales de référence] --> B[Augmentations photométriques - B1]
-    B --> C[ResNet18 préentraîné]
-    C --> D[Extraction Layer2 et Layer3]
-    D --> E[Memory Bank]
-    E --> F[Coreset 10%]
-
-    G[Image de test] --> H[Prétraitement]
-    H --> I[ResNet18 préentraîné]
-    I --> J[Extraction des caractéristiques]
-    J --> K[Alignement des caractéristiques - B2]
-
-    F --> L[KNN - Distance euclidienne]
-    K --> L
-    L --> M[Score d'anomalie]
-    L --> N[Heatmap]
-
-    O[Images normales cibles] --> P[Calibration conforme - B3]
-    P --> Q[Seuil adapté]
-    M --> R[Décision]
-    Q --> R
-
-    R --> S[Image normale]
-    R --> T[Image anormale]
+flowchart LR
+  subgraph Science[Pipeline scientifique]
+    A[Images normales de référence] --> B[Augmentations photométriques B1]
+    B --> C[ResNet18 gelé, couches 2 et 3]
+    C --> D[Banque mémoire et coreset]
+    E[Image de test] --> F[Perturbation photométrique]
+    F --> G[Extraction des caractéristiques]
+    G --> H[Alignement B2]
+    D --> I[Scoring k-NN]
+    H --> I
+    I --> J[Score et heatmap]
+    K[Images normales de calibration] --> L[Seuil conforme B3]
+    J --> M[Décision]
+    L --> M
+  end
+  subgraph Software[Plateforme logicielle]
+    N[Frontend Nginx] --> O[API FastAPI]
+    P[Streamlit] --> O
+    O --> Q[Moteur PatchCore et ressources versionnées]
+    O --> R[SQLite]
+    O --> S[MLflow]
+  end
+  T[Docker Compose] -. orchestre .-> N
+  T -. orchestre .-> O
+  T -. orchestre .-> P
+  T -. orchestre .-> S
 ```
 
-Cette architecture représente la solution cible. Les expérimentations actuelles couvrent principalement PatchCore Baseline et les trois variantes B2.
+## Données et protocole
 
-## 5. Technologies utilisées
+Les expériences utilisent trois catégories de MVTec AD. Les nombres ci-dessous décrivent le jeu de test original, avant les évaluations répétées sous perturbations.
 
-| Technologie | Utilisation |
-|---|---|
-| Python 3.11 | Développement |
-| PyTorch | Extraction et manipulation des caractéristiques |
-| Torchvision | ResNet18 préentraîné et prétraitement |
-| Scikit-learn | KNN et métriques d'évaluation |
-| NumPy | Calcul numérique |
-| Pandas | Analyse des résultats |
-| Matplotlib | Visualisation |
-| SciPy | Analyse statistique et calcul des régions |
-| Pillow | Transformations photométriques |
-| Jupyter Notebook | Expérimentation |
-| Git et GitHub | Gestion des versions |
-
-Les expérimentations sont réalisées sur CPU, sans réentraînement du CNN.
-
-## 6. Dataset — MVTec AD
-
-Le projet utilise trois catégories du dataset MVTec Anomaly Detection.
-
-| Catégorie | Train normal | Test normal | Test anormal | Total test |
-|---|---:|---:|---:|---:|
-| Bottle | 209 | 20 | 63 | 83 |
-| Grid | 264 | 21 | 57 | 78 |
-| Toothbrush | 60 | 12 | 30 | 42 |
-| **Total** | **533** | **53** | **150** | **203** |
-
-Les masques Ground Truth permettent d'évaluer la localisation des anomalies au niveau des pixels.
-
-### Séparation des données
-
-| Sous-ensemble | Bottle | Grid | Toothbrush |
+| Catégorie | Test normal | Test anormal | Total test |
 |---|---:|---:|---:|
-| Référence Memory Bank | 99 | 154 | 26 |
-| Validation | 20 | 20 | 5 |
-| Calibration source | 20 | 20 | 5 |
-| Statistiques cibles B2 | 20 | 20 | 5 |
-| Calibration cible B3 | 50 | 50 | 19 |
-| **Total** | **209** | **264** | **60** |
+| Bottle | 20 | 63 | 83 |
+| Grid | 21 | 57 | 78 |
+| Toothbrush | 12 | 30 | 42 |
+| **Total** | **53** | **150** | **203** |
 
-Les sous-ensembles sont disjoints afin de limiter les risques de fuite de données.
+Cinq familles photométriques sont couvertes : Brightness, Contrast, Gamma, Color Temperature et Directional Shading. Chaque famille comprend cinq niveaux, soit 25 conditions au total : cinq conditions neutres et 20 perturbées. Les niveaux sont définis dans les exports versionnés et le code d’évaluation.
 
-Les images de test sont réservées à l'évaluation des performances.
+Les partitions `reference`, `validation`, `calibration_source`, `target_b2`, `target_b3` et `test` isolent respectivement la construction des banques, le choix des paramètres, les seuils source, l’ajustement des statistiques cibles, les seuils conformes cibles et l’évaluation finale. Les graines sont 42, 123 et 456. Les 243 600 décisions rapportées sont des évaluations répétées de 203 images originales sur conditions, méthodes et graines; elles ne représentent pas autant d’images distinctes.
 
-## 7. Configuration expérimentale
+## Méthodes
 
-| Paramètre | Valeur |
+### PatchCore de référence
+
+Nous utilisons un ResNet18 préentraîné et gelé, les couches intermédiaires `layer2` et `layer3`, des représentations concaténées de dimension 384, une banque mémoire de caractéristiques normales et une sélection de coreset. Le plus proche voisin fournit le score de patch; l’agrégation spatiale produit le score image et la heatmap. Les artefacts versionnés fixent le budget de mémoire employé dans les comparaisons.
+
+### B1 — Banque mémoire enrichie
+
+Nous augmentons les images normales de référence avec Brightness, Contrast, Gamma, Color Temperature et Directional Shading afin d’enrichir la banque mémoire sans image cible. Le budget reste égal à celui de Vanilla.
+
+| Catégorie | Vecteurs | Dimension | Mémoire approximative |
+|---|---:|---:|---:|
+| Bottle | 7 761 | 384 | 11,37 Mio |
+| Grid | 12 073 | 384 | 17,69 Mio |
+| Toothbrush | 2 038 | 384 | 2,99 Mio |
+
+### B2 — Alignement des caractéristiques
+
+- **B2-A, AdaBN :** aligne les moyennes et écarts-types cibles sur les statistiques de référence; le protocole utilise 20 images cibles pour Bottle, 20 pour Grid et 5 pour Toothbrush.
+- **B2-B, Instance Normalization :** normalise les caractéristiques à partir de chaque image, sans lot cible additionnel.
+- **B2-C, CORAL :** aligne les covariances source et cible; cette estimation dépend du budget cible et peut être sensible au conditionnement des caractéristiques.
+
+Les variantes ont des contraintes d’estimation différentes et leurs résultats varient selon la catégorie. Elles ne sont donc pas interchangeables.
+
+### B3 — Calibration conforme
+
+Pour `n` scores normaux de calibration triés par ordre croissant, le rang est `k = ceil((n + 1) × (1 − alpha))`. Le seuil est le score de rang `k`; si `k > n`, il est infini. Une image est déclarée anormale si son score dépasse strictement le seuil. L’alpha principal est 5 %, avec des seuils par catégorie et condition, calibrés sur des images normales.
+
+B3 modifie la décision, pas le score ni la heatmap. Sa garantie est marginale sous l’hypothèse d’échangeabilité; elle ne garantit pas un FPR empirique inférieur à 5 % dans chaque condition, particulièrement sous dérive.
+
+### Grille factorielle
+
+Les 16 configurations croisent huit méthodes de score et l’activation de B3 :
+
+| Sans B3 | Avec B3 |
 |---|---|
-| Backbone | ResNet18 préentraîné sur ImageNet |
-| Taille des images | 224 × 224 |
-| Couches utilisées | Layer2 et Layer3 |
-| Dimension des caractéristiques | 384 |
-| Nombre de patches par image | 784 |
-| Coreset | 10 % |
-| Nombre de voisins KNN | 1 |
-| Distance | Euclidienne |
-| Score image | Distance maximale des patches |
-| Calibration source | Quantile empirique à 95 % |
-| Alpha cible pour B3 | 5 % |
-| Random seed | 42 |
-| Environnement | CPU |
+| Vanilla | Vanilla+B3 |
+| B2-A | B2-A+B3 |
+| B2-B | B2-B+B3 |
+| B2-C | B2-C+B3 |
+| B1 | B1+B3 |
+| B1+B2-A | B1+B2-A+B3 |
+| B1+B2-B | B1+B2-B+B3 |
+| B1+B2-C | B1+B2-C+B3 |
 
-La Memory Bank est construite uniquement à partir d'images normales de référence.
+Cette grille permet d’étudier les effets principaux et les interactions de B1, B2 et B3.
 
-Le score d'anomalie correspond à la distance maximale entre les patches de l'image de test et leurs plus proches voisins dans la Memory Bank.
+## Résultats
 
-## 8. Variations d'éclairage
+Le tableau présente les moyennes des graines 42, 123 et 456 sur les 20 conditions perturbées. Les valeurs proviennent de `results/phase_d/multiseed/summary_by_seed_global.csv`; elles sont agrégées sur les catégories et les conditions selon le protocole versionné.
 
-Cinq familles de perturbations photométriques sont étudiées.
+| Configuration | FPR (%) ↓ | Recall (%) ↑ | F1 (%) ↑ | AUROC image (%) ↑ | AP (%) ↑ | Pixel AUROC (%) ↑ | AUPRO (%) ↑ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Vanilla | 50,01 | 87,83 | 84,44 | 92,93 | 97,01 | 96,09 | 84,96 |
+| B1 | 41,17 | 87,04 | 85,08 | 93,97 | 97,47 | 96,54 | 86,41 |
+| B2-A | 38,15 | 89,05 | 87,21 | 94,28 | 97,43 | 96,34 | 86,40 |
+| B1+B2-A | 37,91 | 89,89 | 87,80 | 94,89 | 97,80 | 96,48 | 86,84 |
+| B2-B | 71,82 | 99,17 | 88,13 | 89,07 | 95,87 | 96,49 | 86,98 |
+| B1+B2-B | 70,10 | 99,17 | 88,33 | 88,95 | 95,82 | 96,64 | 87,45 |
+| B2-C | 68,34 | 98,26 | 88,09 | 88,68 | 93,51 | 93,14 | 76,95 |
+| B1+B2-C | 70,40 | 98,50 | 87,94 | 88,84 | 93,60 | 93,10 | 76,80 |
+| Vanilla+B3 | 8,90 | 78,47 | 83,90 | 92,93 | 97,01 | 96,09 | 84,96 |
+| B1+B3 | 8,85 | 79,94 | 85,06 | 93,97 | 97,47 | 96,54 | 86,41 |
+| B2-A+B3 | 8,77 | 82,66 | 87,38 | 94,28 | 97,43 | 96,34 | 86,40 |
+| B1+B2-A+B3 | 9,09 | 83,13 | 87,72 | 94,89 | 97,80 | 96,48 | 86,84 |
+| B2-B+B3 | 6,97 | 70,19 | 75,14 | 89,07 | 95,87 | 96,49 | 86,98 |
+| B1+B2-B+B3 | 6,12 | 69,39 | 75,06 | 88,95 | 95,82 | 96,64 | 87,45 |
+| B2-C+B3 | 2,44 | 55,42 | 61,17 | 88,68 | 93,51 | 93,14 | 76,95 |
+| B1+B2-C+B3 | 1,89 | 56,06 | 61,62 | 88,84 | 93,60 | 93,10 | 76,80 |
 
-| Transformation | Facteurs | Condition neutre |
+Nos expérimentations montrent que B1 seul réduit le FPR moyen de Vanilla de `50,01 %` (`± 3,05 pp`) à `41,17 %` (`± 3,21 pp`, `-8,85 pp`, bootstrap `[-11,01 ; -6,69 pp]`, $p_{\text{Holm}} = 0,0040$) et améliore l’AUROC de `92,93 %` à `93,97 %` ainsi que l’AUPRO de `84,96 %` à `86,41 %`, à budget mémoire strictement égal (au prix d’un léger recul moyen du rappel de `87,83 %` à `87,04 %`). Nos résultats mettent en évidence que B3 réduit fortement les faux positifs dans toutes les configurations, avec une baisse du rappel variable selon la méthode. Associé à B3, `B1+B3` améliore significativement le rappel (`+1,47 pp`, $p_{\text{Holm}} = 0,0040$) et le F1 (`+1,16 pp`, $p_{\text{Holm}} = 0,0040$) par rapport à `Vanilla+B3` à FPR équivalent (`8,85 %` vs `8,90 %`). `B1+B2-A+B3` obtient le rappel moyen le plus élevé parmi les configurations avec B3 (`83,13 ± 0,15 %`), avec un FPR de `9,09 ± 0,78 %` et la meilleure AUROC image (`94,89 ± 0,10 %`), mais son écart marginal de rappel vis-à-vis de `Vanilla+B2-A+B3` (`+0,47 pp`, bootstrap `[-0,24 ; +1,17 pp]`, $p_{\text{Holm}} = 0,3719$) n’est pas statistiquement significatif selon l’analyse appariée en grappes ($B = 5\,000$ réplicats sur les 203 images, correction Holm-Bonferroni ; intervalles Student inter-graines $K = 3, \text{df} = 2, t = 4,303$). `CORAL+B3` réduit fortement le FPR, mais dégrade sévèrement le rappel. Aucune méthode ne domine simultanément tous les critères.
+
+Les détails statistiques complets (intervalles de confiance Student et bootstrap, ablations factorielles et synthèses méthodologiques) sont présentés dans [docs/SCIENTIFIC_METHODOLOGY_AND_RESULTS.md](docs/SCIENTIFIC_METHODOLOGY_AND_RESULTS.md), [les exports Phase D](results/phase_d/multiseed/) et [les exports des 16 méthodes](results/b1_finalisation/sixteen_methods/). Les figures versionnées incluent [la synthèse des 16 méthodes](results/b1_finalisation/global_summary/figures/fig01_global_16_methods_overview.png), [le compromis FPR-rappel](results/b1_finalisation/global_summary/figures/fig02_fpr_recall_tradeoff_16_methods.png), [les résultats par catégorie](results/b1_finalisation/global_summary/figures/fig03_by_category_16_methods.png), [les contrastes bootstrap](results/b1_finalisation/global_summary/figures/fig07_bootstrap_forest_primary_contrasts.png) et [les ablations factorielles](results/b1_finalisation/global_summary/figures/fig13_factorial_ablation_contrasts.png).
+
+## Études complémentaires
+
+Les exports B3 Extended comprennent la sensibilité à la taille de calibration et à alpha, l’analyse du rang conforme, la distribution théorique du risque conditionnel et ses simulations Monte Carlo, les validations bootstrap, la contamination et la dérive des conditions. Les simulations synthétiques sont identifiées séparément des évaluations sur images MVTec AD dans les exports et notebooks. Les résultats et figures disponibles sont répertoriés dans `results/b3_extended/` et les notebooks 07 à 10.
+
+### Diagnostic Grid
+
+Le notebook [19 — Diagnostic Grid et analyse CORAL](notebooks/19_Grid_Failure_Diagnostic_and_CORAL_Analysis.ipynb) documente les faux négatifs persistants, les distributions et marges de scores, le spectre et le conditionnement des covariances, la régularisation ridge et les analyses séparées de `layer2` et `layer3`. CORAL+B3 atteint 4,39 % de rappel sur Grid pour la graine 42 dans le périmètre perturbé. Les variantes CORAL exploratoires et les planches de cas servent au diagnostic; elles ne sont pas présentées comme des méthodes validées.
+
+## Plateforme
+
+La plateforme comprend sept pages :
+
+1. **Overview** — état global et synthèse.
+2. **Visual Inspection** — inférence réelle, upload, classification et heatmap.
+3. **Model Comparison** — comparaison sur une même image des 16 méthodes.
+4. **Conformal Calibration** — calibration B3 et études associées.
+5. **Monitoring & Drift** — suivi des scores et diagnostics de dérive.
+6. **Experiments & Results** — résultats multiseed, ablations, filtres et diagnostic Grid.
+7. **Inspection History** — historique persistant et traçabilité.
+
+Les captures réelles des sept pages proviennent de la validation Docker :
+
+| Overview | Inspection visuelle | Comparaison |
 |---|---|---|
-| Brightness | 0.5, 0.7, 1.0, 1.3, 1.5 | 1.0 |
-| Contrast | 0.5, 0.7, 1.0, 1.3, 1.5 | 1.0 |
-| Gamma | 0.5, 0.7, 1.0, 1.5, 2.0 | 1.0 |
-| Color Temperature | -0.3, -0.15, 0, 0.15, 0.3 | 0 |
-| Directional Shading | 0, 0.2, 0.4, 0.6, 0.8 | 0 |
+| ![Overview](docs/platform/screenshots/b1_multiseed_docker_validation/overview_desktop.png) | ![Inspection visuelle](docs/platform/screenshots/b1_multiseed_docker_validation/inspection_desktop.png) | ![Comparaison](docs/platform/screenshots/b1_multiseed_docker_validation/comparison_desktop.png) |
 
-Chaque catégorie est évaluée sur 25 conditions expérimentales, dont 20 conditions réellement perturbées.
+| Calibration conforme | Monitoring | Expériences |
+|---|---|---|
+| ![Calibration](docs/platform/screenshots/b1_multiseed_docker_validation/calibration_desktop.png) | ![Monitoring](docs/platform/screenshots/b1_multiseed_docker_validation/monitoring_desktop.png) | ![Résultats](docs/platform/screenshots/b1_multiseed_docker_validation/experiments_desktop.png) |
 
-La comparaison globale des quatre méthodes représente 240 combinaisons catégorie-méthode-condition perturbée.
+| Historique |
+|---|
+| ![Historique](docs/platform/screenshots/b1_multiseed_docker_validation/history_desktop.png) |
 
-## 9. Méthodes d'alignement B2
+La validation Docker a couvert les quatre services healthy, les 16 configurations en inférence, la persistance SQLite après redémarrage, l’import idempotent MLflow de 210 runs historiques et les sept pages sur desktop, tablette et mobile. Le rapport détaillé est [ici](PLATFORM_B1_MULTISEED_INTEGRATION_REPORT.md).
 
-### B2-A — AdaBN
+## Technologies
 
-Cette méthode aligne les moyennes et les écarts-types des caractéristiques cibles sur les statistiques des caractéristiques sources.
-
-Elle utilise un sous-ensemble d'images normales cibles indépendant du test.
-
-### B2-B — Instance Normalization
-
-Cette méthode normalise les caractéristiques de chaque image individuellement avant de les réaligner sur les statistiques sources.
-
-Elle ne nécessite pas de sous-ensemble d'images normales cibles pour estimer les statistiques de la condition d'éclairage.
-
-### B2-C — CORAL
-
-CORAL aligne les statistiques de covariance des caractéristiques sources et cibles.
-
-Contrairement à B2-A, cette méthode prend également en compte les relations entre les différents canaux des caractéristiques.
-
-## 10. Métriques d'évaluation
-
-### Classification et discrimination
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- False Positive Rate (FPR)
-- Image AUROC
-- Average Precision
-- Matrice de confusion
-
-### Localisation des anomalies
-
-- Pixel AUROC
-- AUPRO
-- Heatmaps
-- Comparaison avec les masques Ground Truth
-
-### Robustesse et coût de calcul
-
-- Mean Feature Drift
-- Standard Deviation Feature Drift
-- Corrélation de Spearman
-- Latence moyenne, médiane et P95
-- Taille de la Memory Bank
-- Taille des paramètres d'alignement
-
-## 11. Résultats expérimentaux
-
-### 11.1. Comparaison globale sous éclairage perturbé
-
-Les résultats suivants correspondent aux moyennes macro sur les trois catégories et les 20 conditions réellement perturbées.
-
-Chaque catégorie possède le même poids dans la moyenne globale.
-
-| Métrique | Baseline | B2-A | B2-B | B2-C |
-|---|---:|---:|---:|---:|
-| Accuracy | 78,14 % | **82,05 %** | 80,08 % | 80,34 % |
-| Precision | 85,85 % | **89,40 %** | 80,08 % | 80,50 % |
-| Recall | 87,13 % | 87,70 % | **98,72 %** | 97,75 % |
-| F1-score | 84,42 % | 87,04 % | **88,14 %** | 88,06 % |
-| FPR ↓ | 47,35 % | **33,48 %** | 70,06 % | 66,61 % |
-| Image AUROC | 92,68 % | **94,24 %** | 88,99 % | 88,72 % |
-| Average Precision | 96,91 % | **97,41 %** | 95,91 % | 93,52 % |
-| Pixel AUROC | 96,07 % | 96,35 % | **96,43 %** | 93,10 % |
-| AUPRO | 84,72 % | 86,12 % | **86,77 %** | 76,81 % |
-
-B2-A présente le meilleur compromis global observé entre discrimination, précision et réduction des faux positifs.
-
-### 11.2. Comparaison par catégorie
-
-Image AUROC moyenne sous éclairage perturbé :
-
-| Catégorie | Baseline | B2-A | B2-B | B2-C |
-|---|---:|---:|---:|---:|
-| Bottle | 98,72 % | 99,77 % | 99,63 % | **99,99 %** |
-| Grid | 87,03 % | **89,73 %** | 76,95 % | 69,76 % |
-| Toothbrush | 92,28 % | 93,24 % | 90,38 % | **96,42 %** |
-
-Les résultats montrent que l'efficacité de l'alignement dépend de la catégorie industrielle.
-
-- **Bottle :** CORAL améliore fortement la discrimination.
-- **Grid :** B2-A présente le meilleur compromis pour la détection.
-- **Toothbrush :** CORAL améliore la discrimination, mais conserve un taux élevé de faux positifs.
-
-### 11.3. Étude de cas — Bottle
-
-Comparaison sous ombrage directionnel de facteur 0,8 :
-
-| Métrique | Éclairage original | Baseline perturbée | B2-A |
-|---|---:|---:|---:|
-| Image AUROC | 100 % | 88,10 % | **98,17 %** |
-| Pixel AUROC | 98,18 % | 89,47 % | **95,93 %** |
-| AUPRO | 93,18 % | 64,79 % | **85,29 %** |
-| F1-score | 99,21 % | 86,30 % | 86,30 % |
-| FPR | 5 % | 100 % | 100 % |
-
-L'alignement améliore la discrimination et la localisation des anomalies. Cependant, le seuil initial reste inadapté sous un fort ombrage.
-
-Ce résultat motive l'intégration de B3.
-
-### 11.4. Analyse du seuil oracle
-
-| Méthode | F1-score initial | F1-score oracle |
-|---|---:|---:|
-| Baseline | 84,42 % | 94,23 % |
-| B2-A | 87,04 % | 95,56 % |
-| B2-B | 88,14 % | 92,58 % |
-| B2-C | 88,06 % | 95,03 % |
-
-L'analyse du seuil oracle montre un potentiel d'amélioration par recalibration.
-
-Le seuil oracle utilise les étiquettes des images de test. Il constitue uniquement un diagnostic expérimental et ne représente pas une solution de production ni une implémentation de B3.
-
-### 11.5. Principales observations
-
-- Les changements d'éclairage peuvent augmenter fortement les faux positifs.
-- B2-A améliore l'Image AUROC globale d'environ 1,56 point de pourcentage.
-- B2-A réduit le FPR global d'environ 13,87 points de pourcentage.
-- B2-B améliore la localisation, mais génère davantage de fausses alertes.
-- CORAL présente des performances variables selon la catégorie.
-- Une AUROC élevée ne garantit pas un seuil de décision correctement calibré.
-- L'alignement des caractéristiques seul ne résout pas entièrement le problème des variations d'éclairage.
-
-La combinaison B2-A + B3 constitue une piste prioritaire à évaluer.
-
-## 12. Organisation du dépôt
-
-```text
-LightShift-PatchCore-V2/
-│
-├── data/
-│   └── mvtec_ad/
-│       ├── bottle/
-│       ├── grid/
-│       └── toothbrush/
-│
-├── notebooks/
-│   ├── bottle/
-│   ├── grid/
-│   ├── toothbrush/
-│   └── 05_Global_Comparison.ipynb
-│
-├── src/
-│   ├── __init__.py
-│   ├── config.py
-│   ├── preprocessing.py
-│   ├── patchcore.py
-│   ├── lighting_shift.py
-│   ├── b2_alignment.py
-│   └── metrics.py
-│
-├── artifacts/
-│   ├── Memory Banks
-│   ├── Seuils de décision
-│   ├── Séparation des données
-│   └── Statistiques B2
-│
-├── results/
-│   ├── baseline/
-│   ├── lighting_shift/
-│   ├── b2/
-│   ├── b2b/
-│   ├── b2c/
-│   ├── b2_comparison/
-│   └── global_comparison/
-│
-├── reports/
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-Le dossier `src/` contient les fonctions communes utilisées pour faciliter la réutilisation du code et la reproductibilité des expérimentations.
-
-Les éléments affichés sous `artifacts/` représentent les types de fichiers sauvegardés.
-
-## 13. Organisation des notebooks
-
-Chaque catégorie possède sept notebooks expérimentaux.
-
-| Notebook | Description |
+| Domaine | Technologies utilisées |
 |---|---|
-| `01_Exploration_MVTec_AD.ipynb` | Exploration et séparation des données |
-| `02_PatchCore_Baseline.ipynb` | Construction de la Memory Bank et évaluation initiale |
-| `03_Impact_Lighting_Shift.ipynb` | Analyse de l'impact des variations d'éclairage |
-| `04_B2_Feature_Alignment.ipynb` | Alignement statistique AdaBN |
-| `04B_B2_Instance_Normalization.ipynb` | Alignement individuel des caractéristiques |
-| `04C_B2_CORAL.ipynb` | Alignement des covariances |
-| `04D_B2_Comparison.ipynb` | Comparaison des variantes B2 |
+| Deep learning | PyTorch, Torchvision, ResNet18 |
+| Images et analyse | OpenCV, Pillow, NumPy, Pandas, SciPy, scikit-learn |
+| API et interface | FastAPI, Uvicorn, Nginx, HTML, CSS, JavaScript, Chart.js, Streamlit |
+| Persistance et suivi | SQLite, MLflow |
+| Déploiement | Docker Compose |
+| Recherche et validation | Jupyter, Pytest, Playwright |
 
-Le notebook `05_Global_Comparison.ipynb` regroupe les résultats des trois catégories sans relancer les inférences du CNN.
-
-**Total : 22 notebooks pour les expérimentations principales et la comparaison globale.**
-
-## 14. Installation
+## Installation et démarrage
 
 ### Prérequis
 
-- Python 3.11
-- Git
-- VS Code ou Jupyter Notebook
-
-### Cloner le dépôt
-
-```bash
-git clone https://github.com/Fati-Ab/-LightShift-PatchCore-V2.git
-cd ./-LightShift-PatchCore-V2
-```
-
-### Créer un environnement virtuel
-
-Sous Windows PowerShell :
+Python 3.11, Git et, pour la plateforme complète, Docker Desktop avec Docker Compose. L’inférence requiert les 18 banques mémoire et seuils versionnés sous `artifacts/`, les 159 statistiques d’alignement B2 sous `results/b2_b3/` et les poids officiels ResNet18 (`torchvision`). Les trois catégories MVTec AD (`bottle`, `grid`, `toothbrush` — `892` fichiers avec leurs fichiers officiels `license.txt` et `readme.txt`) sont déjà présentes sous `data/mvtec_ad/` dans la branche `main` (distribution académique non commerciale sous CC BY-NC-SA 4.0 ; source officielle : [site MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad)).
 
 ```powershell
+git clone --branch main https://github.com/ABARKHAfatimaezzahra/-LightShift-PatchCore-V2.git
+Set-Location .\-LightShift-PatchCore-V2
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-```
-
-Sous Linux ou macOS :
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### Installer les dépendances
-
-```bash
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
+python -m pip install -r requirements-platform.txt
 ```
 
-### Télécharger les poids préentraînés
+Télécharger les poids officiels du ResNet18 préentraîné dans le cache Torch :
 
-```bash
+```powershell
 python -c "from torchvision.models import resnet18, ResNet18_Weights; resnet18(weights=ResNet18_Weights.DEFAULT)"
 ```
 
-Cette commande télécharge les poids préentraînés de ResNet18 si ceux-ci ne sont pas déjà disponibles localement. Elle ne réentraîne pas le modèle.
+Pour Compose, créer `.env` à partir de `.env.example` et ajuster `TORCH_CACHE_DIR` vers le dossier contenant `torch/hub/checkpoints/resnet18-f37072fd.pth`. Les ports par défaut sont 8000 (API), 8501 (Nginx), 8502 (Streamlit) et 5000 (MLflow). Ils se configurent avec `LIGHTSHIFT_API_PORT`, `LIGHTSHIFT_FRONTEND_PORT`, `LIGHTSHIFT_STREAMLIT_PORT` et `LIGHTSHIFT_MLFLOW_PORT`.
 
-## 15. Préparation du dataset
-
-Télécharger le dataset depuis le site officiel :
-
-[MVTec Anomaly Detection Dataset](https://www.mvtec.com/company/research/datasets/mvtec-ad)
-
-Extraire les trois catégories dans le dossier `data/mvtec_ad/`.
-
-```text
-data/mvtec_ad/
-├── bottle/
-│   ├── train/
-│   ├── test/
-│   └── ground_truth/
-├── grid/
-│   ├── train/
-│   ├── test/
-│   └── ground_truth/
-└── toothbrush/
-    ├── train/
-    ├── test/
-    └── ground_truth/
+```powershell
+docker compose config -q
+docker compose up --build -d
+docker compose ps
 ```
 
-Le dataset n'est pas inclus dans le dépôt GitHub.
+Accès : [interface web](http://localhost:8501), [documentation API](http://localhost:8000/docs), [Streamlit](http://localhost:8502), [MLflow](http://localhost:5000). Si le port 5000 est pris, définir `LIGHTSHIFT_MLFLOW_PORT=15000` dans `.env`.
 
-Son utilisation est soumise aux conditions de licence de MVTec AD.
+Les ports peuvent être renseignés dans `.env`, par exemple `LIGHTSHIFT_MLFLOW_PORT=15000`. Les volumes Compose conservent SQLite et MLflow. Les montages `artifacts/` et `results/` sont en lecture seule pour l’API.
 
-## 16. Exécution du projet
+## API
 
-1. Ouvrir le projet dans VS Code.
-2. Sélectionner l'environnement Python `.venv`.
-3. Ouvrir les notebooks de la catégorie souhaitée.
-4. Exécuter les notebooks dans l'ordre indiqué.
-5. Consulter les résultats sauvegardés dans `results/`.
-6. Exécuter `05_Global_Comparison.ipynb` lorsque les résultats des trois catégories sont disponibles.
+La documentation OpenAPI interactive est disponible sur `/docs`. Les principaux endpoints sont :
 
-Les résultats intermédiaires sont sauvegardés afin d'éviter de répéter inutilement les calculs.
+| Endpoint | Rôle |
+|---|---|
+| `GET /health`, `GET /metadata` | Santé et méthodes/artéfacts disponibles |
+| `POST /predict`, `POST /compare` | Prédiction et comparaison sur image |
+| `POST /calibrate`, `GET /calibrations` | Calibration de déploiement et versions |
+| `GET /metrics`, `GET /monitoring/drift` | Métriques et diagnostics de dérive |
+| `GET /history` | Historique des inspections |
+| `GET /experiments` | Résultats scientifiques filtrés et paginés |
+| `GET /tracking` | État et liens MLflow |
+| `GET /scientific/resources`, `GET /scientific/files/{resource_id}` | Inventaire autorisé et téléchargement scientifique |
 
-## 17. Questions scientifiques
+Les contrats exacts et paramètres sont consultables dans OpenAPI et dans [la documentation d’intégration scientifique](docs/platform/API_SCIENTIFIC_INTEGRATION.md). Exemple de santé : `curl http://localhost:8000/health`. La prédiction et la comparaison acceptent les images multipart et les champs de méthode décrits par OpenAPI.
 
-| Question | Objectif | Avancement |
-|---|---|---|
-| QR1 | Étudier la relation entre Feature Drift et performances | Analyse exploratoire réalisée |
-| QR2 | Distinguer discrimination et calibration | Analyse réalisée |
-| QR3 | Évaluer les contributions de B1, B2 et B3 | B2 réalisé |
-| QR4 | Étudier l'influence du nombre d'images cibles | À réaliser |
-| QR5 | Évaluer la latence et la mémoire | Analyse initiale réalisée |
-| QR6 | Étudier les limites face aux perturbations non photométriques | À réaliser |
+## Dépôt et notebooks
 
-## 18. Avancement du projet
+| Dossier | Rôle |
+|---|---|
+| `src/` | PatchCore, B1/B2/B3, statistiques, diagnostic et service |
+| `artifacts/` | Banques, seuils et paramètres versionnés requis pour l’inférence |
+| `results/` | Exports expérimentaux, manifestes et figures |
+| `notebooks/` | Analyses exploratoires et validation scientifique |
+| `api/`, `frontend/` | API REST et interface web |
+| `tests/` | Tests unitaires, API, intégrité et plateforme |
+| `scripts/` | Import MLflow, génération des tableaux et démarrage local |
+| `docs/` | Architecture, reproductibilité, API et captures d’écran |
 
-### Expérimentations réalisées
+Les notebooks sont organisés par catégorie (`bottle/`, `grid/`, `toothbrush/`), puis par étude globale : [05 — évaluation B3](notebooks/05_B3_Global_Evaluation.ipynb), [06 — comparaison B2/B3](notebooks/06_B2_B3_Global_Comparison.ipynb), [07–10 — études B3 Extended](notebooks/07_B3_SampleSize_and_Alpha_Sensitivity.ipynb), [11 — audit B1](notebooks/11_B1_Memory_Bank_Audit_and_Evaluation.ipynb), [12 — alignement B1/B2](notebooks/12_B1_B2_Feature_Alignment.ipynb), [13 — calibration B1/B3](notebooks/13_B1_B3_Conformal_Calibration.ipynb), [14–15 — validation et 16 méthodes](notebooks/14_B1_B2_B3_Validation.ipynb), [16 — ablations et statistiques](notebooks/16_Ablation_and_Statistical_Validation.ipynb), [17–18 — multiseed](notebooks/17_Multiseed_Three_Seeds_Comparison.ipynb), [19 — diagnostic Grid](notebooks/19_Grid_Failure_Diagnostic_and_CORAL_Analysis.ipynb) et [20 — reproductibilité](notebooks/20_Reproducibility_Bottle_Audit_and_Tables.ipynb).
 
-- [x] Exploration de Bottle, Grid et Toothbrush
-- [x] Séparation des données
-- [x] Extraction des caractéristiques avec ResNet18
-- [x] Construction des Memory Banks
-- [x] PatchCore Baseline
-- [x] Génération des variations d'éclairage
-- [x] Analyse de l'impact des perturbations
-- [x] Analyse du Feature Drift
-- [x] B2-A — AdaBN
-- [x] B2-B — Instance Normalization
-- [x] B2-C — CORAL
-- [x] Analyse du seuil oracle
-- [x] Évaluation de la localisation
-- [x] Analyse initiale de la latence et de la mémoire
-- [x] Comparaison des méthodes par catégorie
-- [x] Comparaison globale des trois catégories
-- [x] Mutualisation du code Python
+## Reproductibilité et tests
 
-### Travaux complémentaires
+**Niveau 1 — exports versionnés.** Les manifestes SHA-256 permettent de vérifier les ressources et les 38 tableaux Markdown/LaTeX sont régénérables. Les analyses statistiques, banques et seuils versionnés sont réutilisables. Le niveau 1 a été validé depuis un clone indépendant; voir le [guide d’artefacts historiques](docs/HISTORICAL_ARTIFACTS_AND_REPRODUCIBILITY.md).
 
-- [ ] Intégration de B1 — Memory Bank robuste
-- [ ] Intégration de B3 — Calibration conforme
-- [ ] Combinaison B2 + B3
-- [ ] Ablation Layer2 / Layer3
-- [ ] Ablation de la taille des sous-ensembles cibles
-- [ ] Ablation du Coreset
-- [ ] Analyse des perturbations non photométriques
-- [ ] Analyse statistique approfondie
-- [ ] Comparaison avec d'autres méthodes
-- [ ] Validation externe sur MVTec AD 2
-- [ ] Développement d'une API FastAPI
-- [ ] Interface de visualisation
-- [ ] Intégration MLflow
-- [ ] Conteneurisation Docker
-- [ ] Tests et CI/CD
-- [ ] Rapport scientifique final
+**Niveau 2 — réexécution complète.** Il nécessite le téléchargement officiel du dataset et des poids, puis la construction des banques, extraction des caractéristiques, calibration et évaluation. La réexécution exhaustive n’a pas été revendiquée lors de la validation de la plateforme.
 
-## 19. Limites actuelles
+Commandes usuelles :
 
-- Les expérimentations sont limitées à trois catégories de MVTec AD.
-- PatchCore utilise une implémentation simplifiée basée sur ResNet18.
-- Les perturbations d'éclairage sont principalement synthétiques.
-- Le nombre d'images normales disponibles pour Toothbrush est limité.
-- La calibration empirique initiale ne garantit pas un FPR de 5 % sous changement d'éclairage.
-- La stabilisation numérique de B2 introduite pendant l'évaluation exploratoire nécessite une validation indépendante.
-- Certains résultats de latence et de mémoire ne sont pas directement comparables.
-- Certains exports intermédiaires de Bottle sont indisponibles.
-- La supériorité statistique des méthodes reste à démontrer.
+```powershell
+python scripts/prepare_artifacts.py --check
+python -m pytest -q
+python scripts/generate_scientific_tables.py --phase-d
+```
 
-## 20. Conclusion
+Le contrôle de ce dépôt a donné **110 passed, 3 skipped, 1 xfailed, 41 subtests passed**; le cas xfailed est documenté et les trois tests ignorés dépendent d’artefacts opt-in. La validation dédiée après Docker a aussi réussi les deux tests d’intégrité Level 1/2. Le rapport détaille les tests API, inférence réelle, persistance, navigation et vues responsives; les tests ignorés ne sont pas présentés comme réussis.
 
-Les expérimentations montrent que les changements d'éclairage affectent la robustesse de PatchCore, notamment en augmentant le nombre de faux positifs.
+## Limites et perspectives
 
-L'alignement statistique B2-A améliore globalement la discrimination et réduit les fausses alertes sur les trois catégories étudiées.
+Notre étude couvre trois catégories et des variations photométriques synthétiques, avec trois graines, des effectifs de calibration limités pour Toothbrush et des budgets cibles différents selon B2. Le backbone ResNet18 est une variante simplifiée de PatchCore. CORAL est sensible à certaines textures et l’échangeabilité peut être compromise par une dérive réelle. Les décisions répétées sur les mêmes images ne remplacent pas une validation sur un benchmark indépendant.
 
-Les résultats obtenus avec B2-B et CORAL montrent cependant que l'efficacité d'une méthode dépend des caractéristiques de chaque catégorie industrielle.
+Nous souhaitons étudier les corruptions non photométriques, les couches et tailles de coreset, les familles d’augmentation individuellement, la sensibilité du budget cible, d’autres méthodes de détection et une validation externe sur MVTec AD 2. Un adaptateur léger appris (B4) reste une perspective; il n’est pas implémenté dans cette version.
 
-La prochaine étape consiste à approfondir les expérimentations et à intégrer la recalibration conforme B3 afin d'améliorer simultanément la discrimination et la calibration du seuil.
+## Références
 
-## 21. Références
+1. Karsten Roth, Latha Pemula, Joaquin Zepeda, Bernhard Schölkopf, Thomas Brox et Peter Gehler. “[Towards Total Recall in Industrial Anomaly Detection](https://openaccess.thecvf.com/content/CVPR2022/html/Roth_Towards_Total_Recall_in_Industrial_Anomaly_Detection_CVPR_2022_paper.html)”. CVPR, 2022.
+2. Paul Bergmann, Michael Fauser, David Sattlegger et Carsten Steger. “[MVTec AD — A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection](https://www.mvtec.com/research-teaching/datasets/mvtec-ad)”. CVPR, 2019.
+3. Yanghao Li, Naiyan Wang, Jianping Shi, Jiaying Liu et Xiaodi Hou. “[Revisiting Batch Normalization for Practical Domain Adaptation](https://arxiv.org/abs/1603.04779)”. ICLR, 2017.
+4. Baochen Sun et Kate Saenko. “[Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35)”. ECCV, 2016.
+5. Dmitry Ulyanov, Andrea Vedaldi et Victor Lempitsky. “[Instance Normalization: The Missing Ingredient for Fast Stylization](https://arxiv.org/abs/1607.08022)”. arXiv:1607.08022, 2016.
+6. Anastasios N. Angelopoulos et Stephen Bates. “[A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification](https://arxiv.org/abs/2107.07511)”. arXiv:2107.07511, 2021.
+7. Lars Heckler-Kram, Jan-Hendrik Neudeck, Ulla Scheler, Rebecca König et Carsten Steger. “[The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection](https://doi.org/10.1007/s11263-026-02743-0)”. International Journal of Computer Vision, 134(4), 2026.
 
-- Roth et al. — *Towards Total Recall in Industrial Anomaly Detection*, CVPR 2022.
-- Bergmann et al. — *MVTec AD — A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection*, CVPR 2019.
-- Li et al. — *Revisiting Batch Normalization for Practical Domain Adaptation*, 2016.
-- Huang et Belongie — *Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization*, ICCV 2017.
-- Sun et al. — *Return of Frustratingly Easy Domain Adaptation*, AAAI 2016.
-- Angelopoulos et Bates — *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification*.
+## Auteurs et licences
 
----
+Projet réalisé par l’**Équipe EQ06** — **Aya FARMATI**, **Fatima Ezzahra ABARKHA** et **Latifa AIT ALLA** — École Nationale des Sciences Appliquées de Berrechid (ENSA Berrechid), filière Ingénierie des Systèmes d’Information et Big Data, année universitaire 2026–2027.
 
-**Fatima Ezzahra ABARKHA**
-
-Cycle ingénieur — Systèmes d'Information et Big Data
-
-École Nationale des Sciences Appliquées de Berrechid — ENSA Berrechid
-
-Projet académique — Machine Learning et Computer Vision.
+MVTec AD (`data/mvtec_ad/{bottle,grid,toothbrush}/`, incluant `license.txt` et `readme.txt`) ainsi que les artefacts numériques et visuels dérivés des images MVTec AD (banques mémoire `.pt`, statistiques d’alignement B2 `.pt`, planches visuelles diagnostiques et captures illustrant une inspection réelle) sont distribués **strictement à des fins académiques et de recherche non commerciales** sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), avec attribution obligatoire à **Bergmann et al. (CVPR 2019), MVTec Software GmbH** et partage dans les mêmes conditions. Les conditions détaillées d’attribution et de licence des composants tiers (Torchvision ResNet18, Chart.js, Lucide) sont documentées dans [LICENSES_AND_ATTRIBUTION.md](LICENSES_AND_ATTRIBUTION.md). Le code original de l’équipe n’est pas associé ici à une licence commerciale globale ajoutée arbitrairement.

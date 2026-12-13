@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-12T23:43:34.457513+00:00",
+  "targeted_inference_seconds": 12.081,
+  "n_cases": 12,
+  "heatmap_scale_policy": "Shared per-row [p5, p99.5] across all 6 heatmaps (Vanilla/B1 x None/B2-A/B2-C)",
+  "cases": [
+    {
+      "case_group": "01_tp_universal",
+      "selection_criterion": "TP under Vanilla+B2-A+B3, B1+B2-A+B3, and B1+B2-C+B3",
+      "pool_size": 50,
+      "path": "data/mvtec_ad/grid/test/broken/001.png",
+      "defect_type": "broken",
+      "condition_slug": "contrast_0p5",
+      "transformation": "Contrast",
+      "factor": 0.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.9248254299163816,
+          "threshold_b3": 1.6867122650146484,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 2.153783798217773,
+          "threshold_b3": 1.816470980644226,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.546555519104004,
+          "threshold_b3": 2.6554691791534424,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 2.123079776763916,
+          "threshold_b3": 1.703355073928833,
+          "pred_b3": 1
+        },
+        "B1+B2-A+B3": {
+          "score": 2.4219117164611816,
+          "threshold_b3": 1.837882161140442,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 2.778658151626587,
+          "threshold_b3": 2.677069187164306,
+          "pred_b3": 1
+        }
+      }
+    },
+    {
+      "case_group": "01_tp_universal",
+      "selection_criterion": "TP under Vanilla+B2-A+B3, B1+B2-A+B3, and B1+B2-C+B3",
+      "pool_size": 50,
+      "path": "data/mvtec_ad/grid/test/glue/005.png",
+      "defect_type": "glue",
+      "condition_slug": "brightness_0p5",
+      "transformation": "Brightness",
+      "factor": 0.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.8034974336624143,
+          "threshold_b3": 1.7124900817871094,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 2.1471402645111084,
+          "threshold_b3": 1.833405375480652,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 3.1675329208374023,
+          "threshold_b3": 2.810002565383911,
+          "pred_b3": 1
+        },
+        "B1+B3": {
+          "score": 1.8416565656661987,
+          "threshold_b3": 1.703971028327942,
+          "pred_b3": 1
+        },
+        "B1+B2-A+B3": {
+          "score": 2.11596941947937,
+          "threshold_b3": 1.8248130083084104,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 3.0652565956115723,
+          "threshold_b3": 2.8343148231506348,
+          "pred_b3": 1
+        }
+      }
+    },
+    {
+      "case_group": "02_fn_universal",
+      "selection_criterion": "FN under all 8 conformal (+B3) configurations",
+      "pool_size": 422,
+      "path": "data/mvtec_ad/grid/test/bent/000.png",
+      "defect_type": "bent",
+      "condition_slug": "brightness_1p3",
+      "transformation": "Brightness",
+      "factor": 1.3,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.741673469543457,
+          "threshold_b3": 2.13342809677124,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.758991003036499,
+          "threshold_b3": 1.9575852155685425,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.4115588665008545,
+          "threshold_b3": 3.613731861114502,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.7140486240386963,
+          "threshold_b3": 2.145378589630127,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.7727842330932615,
+          "threshold_b3": 1.9285708665847776,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 2.4673991203308105,
+          "threshold_b3": 3.545297861099243,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "02_fn_universal",
+      "selection_criterion": "FN under all 8 conformal (+B3) configurations",
+      "pool_size": 422,
+      "path": "data/mvtec_ad/grid/test/broken/000.png",
+      "defect_type": "broken",
+      "condition_slug": "brightness_0p5",
+      "transformation": "Brightness",
+      "factor": 0.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.5710725784301758,
+          "threshold_b3": 1.7124900817871094,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.776697039604187,
+          "threshold_b3": 1.833405375480652,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.176432847976685,
+          "threshold_b3": 2.810002565383911,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.628977656364441,
+          "threshold_b3": 1.703971028327942,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.776697039604187,
+          "threshold_b3": 1.8248130083084104,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 2.176432847976685,
+          "threshold_b3": 2.8343148231506348,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "03_recovered_by_b1",
+      "selection_criterion": "FN under Vanilla+B2-A+B3 recovered as TP under B1+B2-A+B3",
+      "pool_size": 61,
+      "path": "data/mvtec_ad/grid/test/bent/000.png",
+      "defect_type": "bent",
+      "condition_slug": "gamma_0p7",
+      "transformation": "Gamma",
+      "factor": 0.7,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.658581256866455,
+          "threshold_b3": 1.6563535928726196,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.7848005294799805,
+          "threshold_b3": 1.8233896493911743,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.3830270767211914,
+          "threshold_b3": 3.2124006748199463,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.6754668951034546,
+          "threshold_b3": 1.6782732009887695,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.828692078590393,
+          "threshold_b3": 1.788353443145752,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 2.430370330810547,
+          "threshold_b3": 3.1569578647613525,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "03_recovered_by_b1",
+      "selection_criterion": "FN under Vanilla+B2-A+B3 recovered as TP under B1+B2-A+B3",
+      "pool_size": 61,
+      "path": "data/mvtec_ad/grid/test/broken/000.png",
+      "defect_type": "broken",
+      "condition_slug": "brightness_1p5",
+      "transformation": "Brightness",
+      "factor": 1.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.8906522989273071,
+          "threshold_b3": 2.1640217304229736,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.9341604709625244,
+          "threshold_b3": 1.95931363105774,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.403848171234131,
+          "threshold_b3": 3.471783399581909,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.908530354499817,
+          "threshold_b3": 2.152174949645996,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 2.0284879207611084,
+          "threshold_b3": 1.934111475944519,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 2.4280664920806885,
+          "threshold_b3": 3.408464431762696,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "04_lost_after_b3",
+      "selection_criterion": "TP under B1+B2-A (source threshold) lost as FN under B1+B2-A+B3",
+      "pool_size": 126,
+      "path": "data/mvtec_ad/grid/test/bent/000.png",
+      "defect_type": "bent",
+      "condition_slug": "brightness_1p5",
+      "transformation": "Brightness",
+      "factor": 1.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.8703224658966064,
+          "threshold_b3": 2.1640217304229736,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.818640112876892,
+          "threshold_b3": 1.95931363105774,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.571971893310547,
+          "threshold_b3": 3.471783399581909,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.864951729774475,
+          "threshold_b3": 2.152174949645996,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.853286623954773,
+          "threshold_b3": 1.934111475944519,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 2.6469671726226807,
+          "threshold_b3": 3.408464431762696,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "04_lost_after_b3",
+      "selection_criterion": "TP under B1+B2-A (source threshold) lost as FN under B1+B2-A+B3",
+      "pool_size": 126,
+      "path": "data/mvtec_ad/grid/test/broken/000.png",
+      "defect_type": "broken",
+      "condition_slug": "brightness_1p3",
+      "transformation": "Brightness",
+      "factor": 1.3,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.7418571710586548,
+          "threshold_b3": 2.13342809677124,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.854224681854248,
+          "threshold_b3": 1.9575852155685425,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.297913312911988,
+          "threshold_b3": 3.613731861114502,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.8092470169067385,
+          "threshold_b3": 2.145378589630127,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.869699001312256,
+          "threshold_b3": 1.9285708665847776,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 2.3196218013763428,
+          "threshold_b3": 3.545297861099243,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "05_coral_fail_adabn_pass",
+      "selection_criterion": "FN under both CORAL+B3 variants while TP under both AdaBN+B3 variants",
+      "pool_size": 542,
+      "path": "data/mvtec_ad/grid/test/bent/000.png",
+      "defect_type": "bent",
+      "condition_slug": "brightness_0p5",
+      "transformation": "Brightness",
+      "factor": 0.5,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.5800340175628662,
+          "threshold_b3": 1.7124900817871094,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.9093040227890008,
+          "threshold_b3": 1.833405375480652,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.205429553985596,
+          "threshold_b3": 2.810002565383911,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.6124413013458252,
+          "threshold_b3": 1.703971028327942,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.8969528675079343,
+          "threshold_b3": 1.8248130083084104,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 2.1937625408172607,
+          "threshold_b3": 2.8343148231506348,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "05_coral_fail_adabn_pass",
+      "selection_criterion": "FN under both CORAL+B3 variants while TP under both AdaBN+B3 variants",
+      "pool_size": 542,
+      "path": "data/mvtec_ad/grid/test/broken/000.png",
+      "defect_type": "broken",
+      "condition_slug": "gamma_2",
+      "transformation": "Gamma",
+      "factor": 2.0,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.7659897804260254,
+          "threshold_b3": 1.8797765970230105,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.8581699132919312,
+          "threshold_b3": 1.8414052724838257,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.4515843391418457,
+          "threshold_b3": 3.131037950515747,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.7659897804260254,
+          "threshold_b3": 1.861703872680664,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.8581699132919312,
+          "threshold_b3": 1.8418290615081787,
+          "pred_b3": 1
+        },
+        "B1+B2-C+B3": {
+          "score": 2.4515843391418457,
+          "threshold_b3": 3.101218938827514,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "06_unfavorable_to_b1",
+      "selection_criterion": "Unfavorable to B1: TP under Vanilla+B2-A+B3 lost as FN under B1+B2-A+B3",
+      "pool_size": 18,
+      "path": "data/mvtec_ad/grid/test/bent/000.png",
+      "defect_type": "bent",
+      "condition_slug": "color_temperature_0p15",
+      "transformation": "Color Temperature",
+      "factor": 0.15,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.7495766878128052,
+          "threshold_b3": 2.156988382339477,
+          "pred_b3": 0
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.8748027086257928,
+          "threshold_b3": 1.853268027305603,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 2.5227558612823486,
+          "threshold_b3": 3.3830642700195312,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.7699776887893677,
+          "threshold_b3": 1.9270708560943604,
+          "pred_b3": 0
+        },
+        "B1+B2-A+B3": {
+          "score": 1.8748027086257928,
+          "threshold_b3": 1.8849343061447144,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 2.5492329597473145,
+          "threshold_b3": 3.307255268096924,
+          "pred_b3": 0
+        }
+      }
+    },
+    {
+      "case_group": "06_unfavorable_to_b1",
+      "selection_criterion": "Unfavorable to B1: TP under Vanilla+B2-A+B3 lost as FN under B1+B2-A+B3",
+      "pool_size": 18,
+      "path": "data/mvtec_ad/grid/test/broken/002.png",
+      "defect_type": "broken",
+      "condition_slug": "brightness_0p7",
+      "transformation": "Brightness",
+      "factor": 0.7,
+      "metrics_b3": {
+        "Vanilla+B3": {
+          "score": 1.728127360343933,
+          "threshold_b3": 1.665370225906372,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-A+B3": {
+          "score": 1.8021615743637085,
+          "threshold_b3": 1.7801278829574585,
+          "pred_b3": 1
+        },
+        "Vanilla+B2-C+B3": {
+          "score": 1.9274641275405884,
+          "threshold_b3": 2.991607427597046,
+          "pred_b3": 0
+        },
+        "B1+B3": {
+          "score": 1.7425827980041504,
+          "threshold_b3": 1.6785746812820437,
+          "pred_b3": 1
+        },
+        "B1+B2-A+B3": {
+          "score": 1.814713954925537,
+          "threshold_b3": 1.821332335472107,
+          "pred_b3": 0
+        },
+        "B1+B2-C+B3": {
+          "score": 1.9249387979507449,
+          "threshold_b3": 2.9670848846435547,
+          "pred_b3": 0
+        }
+      }
+    }
+  ]
+}

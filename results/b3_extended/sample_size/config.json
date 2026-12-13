@@ -1,0 +1,79 @@
+{
+  "study": "sample_size_qr4",
+  "status": "completed",
+  "data_provenance": "reused_historical_target_b3_calibration_scores_and_paired_test_scores",
+  "exploratory_note": "Évaluation rétrospective de sensibilité à n sur les scores test historiques figés ; aucun paramètre ni budget n'est sélectionné depuis le test.",
+  "alpha": 0.05,
+  "min_n_finite_threshold_at_alpha": 19,
+  "why_19_is_minimum_at_alpha_005": "Pour α = 0,05, k = ceil((n+1)(1-0,05)) = ceil(0,95*(n+1)). Pour n <= 18, 0,95*(n+1) > n - 0,05 donc k = n + 1 > n, donnant un seuil +∞. À n = 19, 0,95 * 20 = 19,0 exactement, donc k = 19 <= 19 : c'est la plus petite taille offrant un seuil fini (le maximum de l'échantillon).",
+  "cahier_qr4_budgets": [
+    0,
+    1,
+    5,
+    20,
+    50
+  ],
+  "proposed_budgets": [
+    0,
+    1,
+    5,
+    10,
+    19,
+    20,
+    25,
+    30,
+    40,
+    50
+  ],
+  "cahier_qr4_compliance": true,
+  "available_target_b3_by_category": {
+    "bottle": 50,
+    "grid": 50,
+    "toothbrush": 19
+  },
+  "available_target_b2_by_category": {
+    "bottle": 20,
+    "grid": 20,
+    "toothbrush": 5
+  },
+  "seeds_for_stochastic_subsamples": [
+    42,
+    101,
+    202,
+    303,
+    404,
+    505,
+    606,
+    707,
+    808,
+    909
+  ],
+  "n_seeds": 10,
+  "subsampling_unit": "original_target_b3_image_paired_across_25_conditions_and_4_methods",
+  "regimes_distinguished": [
+    "baseline_no_b3",
+    "b3_insufficient_budget",
+    "b3_finite_conformal"
+  ],
+  "budget_separation_note": "Pour B2-A+B3 et B2-C+B3, target_b2 (20/20/5) est fixé séparément de target_b3 (n) ; le budget total vaut n_B2 + n_B3. Les méthodes ne sont pas comparées à budget cible égal.",
+  "limitations": [
+    "Toothbrush est plafonné à n = 19 (taille maximale disponible dans target_b3) ; l'agrégation globale pour n >= 20 ne couvre que Bottle et Grid.",
+    "Le coût de calibration est estimé linéairement à partir des durées de scoring CPU mesurées sur target_b3 complet ; le temps de fit B2 n'est pas isolé dans l'historique.",
+    "Les scores B2-A et B2-C conservent des statistiques target_b2 fixes (n_B2 = 20/20/5) pendant que seul n_B3 varie."
+  ],
+  "outputs": {
+    "detailed_csv": "sample_size_detailed.csv",
+    "seed_level_csv": "sample_size_by_seed.csv",
+    "aggregated_by_category_csv": "sample_size_aggregated_by_category.csv",
+    "aggregated_global_csv": "sample_size_aggregated_global.csv",
+    "baseline_reference_csv": "baseline_reference_summary.csv",
+    "figures": [
+      "figures/fpr_vs_sample_size.png",
+      "figures/recall_vs_sample_size.png",
+      "figures/f1_score_vs_sample_size.png",
+      "figures/threshold_vs_sample_size.png",
+      "figures/calibration_cost_vs_sample_size.png",
+      "figures/b2_b3_budget_comparison.png"
+    ]
+  }
+}

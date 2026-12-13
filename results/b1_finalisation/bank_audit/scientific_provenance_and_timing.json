@@ -1,0 +1,73 @@
+{
+  "toothbrush_b1_provenance_recheck": {
+    "n_reference_images": 26,
+    "n_views": 52,
+    "extraction_seconds": 6.373,
+    "coreset_seconds": 22.463,
+    "exact_bitwise_equal": true,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "saved_bank_unmodified": true
+  },
+  "historical_b2_stats_equivalence": {
+    "toothbrush": {
+      "b2_a_source_mean_max_diff": 0.0,
+      "b2_a_source_std_max_diff": 0.0,
+      "b2_a_target_b0p5_mean_max_diff": 0.0,
+      "b2_a_target_b0p5_std_max_diff": 0.0,
+      "b2_c_source_mean_max_diff": 0.0,
+      "b2_c_source_cov_max_diff": 0.0,
+      "b2_c_target_b0p5_cov_max_diff": 0.0
+    }
+  },
+  "b2_source_stats_vs_b1_distribution_toothbrush": {
+    "layer2": {
+      "orig_vs_b1_both_mean_mad": 0.0012458302080631256,
+      "orig_vs_b1_both_std_mad": 0.00121271179523319,
+      "orig_vs_b1_aug_only_mean_mad": 0.002491658553481102,
+      "orig_vs_b1_aug_only_std_mad": 0.0024128907825797796,
+      "orig_vs_target_brightness_0p5_mean_mad": 0.015339071862399578,
+      "orig_vs_target_brightness_0p5_std_mad": 0.020025871694087982,
+      "orig_vs_target_shading_0p8_mean_mad": 0.010392902418971062,
+      "orig_vs_target_shading_0p8_std_mad": 0.008708550594747066,
+      "b1_both_std_over_orig_std_median": 0.9985089898109436
+    },
+    "layer3": {
+      "orig_vs_b1_both_mean_mad": 0.0012395834783092141,
+      "orig_vs_b1_both_std_mad": 0.0015447274781763554,
+      "orig_vs_b1_aug_only_mean_mad": 0.002479167189449072,
+      "orig_vs_b1_aug_only_std_mad": 0.0030953995883464813,
+      "orig_vs_target_brightness_0p5_mean_mad": 0.012465553358197212,
+      "orig_vs_target_brightness_0p5_std_mad": 0.013758035376667976,
+      "orig_vs_target_shading_0p8_mean_mad": 0.009874958544969559,
+      "orig_vs_target_shading_0p8_std_mad": 0.011640027165412903,
+      "b1_both_std_over_orig_std_median": 0.9971937537193298
+    }
+  },
+  "timing_benchmark_validation_smoke": {
+    "bottle": {
+      "bank_rows": 7761,
+      "n_sample_val_images": 5,
+      "cnn_median_ms": 70.76,
+      "knn_4variants_seq_median_ms": 251.14,
+      "total_seq_per_img_cond_ms": 324.81,
+      "total_batched_knn_per_img_cond_ms": 242.94
+    },
+    "grid": {
+      "bank_rows": 12073,
+      "n_sample_val_images": 5,
+      "cnn_median_ms": 67.9,
+      "knn_4variants_seq_median_ms": 339.32,
+      "total_seq_per_img_cond_ms": 407.4,
+      "total_batched_knn_per_img_cond_ms": 357.27
+    },
+    "toothbrush": {
+      "bank_rows": 2038,
+      "n_sample_val_images": 5,
+      "cnn_median_ms": 101.33,
+      "knn_4variants_seq_median_ms": 192.63,
+      "total_seq_per_img_cond_ms": 292.54,
+      "total_batched_knn_per_img_cond_ms": 119.28
+    }
+  }
+}

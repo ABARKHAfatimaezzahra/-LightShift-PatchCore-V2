@@ -1,0 +1,242 @@
+{
+  "protocol_version": 1,
+  "status": "pre-registered-before-test-inference",
+  "alpha": 0.05,
+  "categories": [
+    "bottle",
+    "grid",
+    "toothbrush"
+  ],
+  "conditions": [
+    {
+      "transformation": "Brightness",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Brightness",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.3
+    },
+    {
+      "transformation": "Contrast",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 0.7
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.0
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 1.5
+    },
+    {
+      "transformation": "Gamma",
+      "factor": 2.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.3
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": -0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.15
+    },
+    {
+      "transformation": "Color Temperature",
+      "factor": 0.3
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.0
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.2
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.4
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.6
+    },
+    {
+      "transformation": "Directional Shading",
+      "factor": 0.8
+    }
+  ],
+  "hypotheses": {
+    "H1": "B3 reduces false positives under photometric shifts; this may fail on some finite test lots.",
+    "H2": "B3 may improve F1 without changing anomaly scores, heatmaps, image AUROC/AP, pixel AUROC, or AUPRO.",
+    "H3": "An increased threshold may reduce recall and increase false negatives.",
+    "H4": "Empirical FPR can exceed alpha on a finite lot even when calibration/test exchangeability is plausible."
+  },
+  "protocol": {
+    "backbone": "Torchvision ResNet18_Weights.DEFAULT (IMAGENET1K_V1), existing official weights",
+    "features": [
+      "Layer2",
+      "Layer3"
+    ],
+    "input_size": [
+      224,
+      224
+    ],
+    "memory_banks": "existing artifacts/<category>_memory_bank.pt; do not rebuild",
+    "coreset_ratio": 0.1,
+    "scoring": "existing PatchCore max of 1-NN Euclidean patch distances",
+    "vanilla_threshold": "existing artifacts/<category>_threshold.json, strict score > threshold",
+    "b3_threshold": "existing results/b3/<category>/conformal_thresholds.csv keyed by condition, strict score > threshold",
+    "calibration_source": "target_b3 only; calibration is not re-fit on test",
+    "test_data_usage": "one final evaluation only; no parameter or threshold selection",
+    "pairing": "one shared score vector and anomaly map per image-condition used by both thresholds",
+    "condition_neutrality": "neutral factors are recorded separately; perturbed scope excludes them",
+    "macro": "equal-weight arithmetic mean of condition metrics within category, then equal-weight mean of category means globally",
+    "micro": "pooled TP/TN/FP/FN over image-condition rows; samples repeat across conditions and are not independent",
+    "ranking_aggregation": "macro only across conditions/categories; raw score micro-AUROC across categories is omitted because category score scales need not be comparable",
+    "pixel_metrics": "existing src.metrics.compute_pixel_metrics: AUROC plus AUPRO with max_fpr=0.30 and 200 thresholds",
+    "system_latency": "per-image preprocessing+feature extraction+kNN+map; separately timed scalar decision; model/bank loading excluded"
+  },
+  "category": "grid",
+  "calibration_source": "target_b3",
+  "calibration_config_sha256": "0a601a0d8f072b88d4e620f639baf3f112519ffdec1f4e45bdc7c5dced03ba4c",
+  "test_used_for_calibration_or_selection": false,
+  "test_paths": [
+    "data/mvtec_ad/grid/test/bent/000.png",
+    "data/mvtec_ad/grid/test/bent/001.png",
+    "data/mvtec_ad/grid/test/bent/002.png",
+    "data/mvtec_ad/grid/test/bent/003.png",
+    "data/mvtec_ad/grid/test/bent/004.png",
+    "data/mvtec_ad/grid/test/bent/005.png",
+    "data/mvtec_ad/grid/test/bent/006.png",
+    "data/mvtec_ad/grid/test/bent/007.png",
+    "data/mvtec_ad/grid/test/bent/008.png",
+    "data/mvtec_ad/grid/test/bent/009.png",
+    "data/mvtec_ad/grid/test/bent/010.png",
+    "data/mvtec_ad/grid/test/bent/011.png",
+    "data/mvtec_ad/grid/test/broken/000.png",
+    "data/mvtec_ad/grid/test/broken/001.png",
+    "data/mvtec_ad/grid/test/broken/002.png",
+    "data/mvtec_ad/grid/test/broken/003.png",
+    "data/mvtec_ad/grid/test/broken/004.png",
+    "data/mvtec_ad/grid/test/broken/005.png",
+    "data/mvtec_ad/grid/test/broken/006.png",
+    "data/mvtec_ad/grid/test/broken/007.png",
+    "data/mvtec_ad/grid/test/broken/008.png",
+    "data/mvtec_ad/grid/test/broken/009.png",
+    "data/mvtec_ad/grid/test/broken/010.png",
+    "data/mvtec_ad/grid/test/broken/011.png",
+    "data/mvtec_ad/grid/test/glue/000.png",
+    "data/mvtec_ad/grid/test/glue/001.png",
+    "data/mvtec_ad/grid/test/glue/002.png",
+    "data/mvtec_ad/grid/test/glue/003.png",
+    "data/mvtec_ad/grid/test/glue/004.png",
+    "data/mvtec_ad/grid/test/glue/005.png",
+    "data/mvtec_ad/grid/test/glue/006.png",
+    "data/mvtec_ad/grid/test/glue/007.png",
+    "data/mvtec_ad/grid/test/glue/008.png",
+    "data/mvtec_ad/grid/test/glue/009.png",
+    "data/mvtec_ad/grid/test/glue/010.png",
+    "data/mvtec_ad/grid/test/good/000.png",
+    "data/mvtec_ad/grid/test/good/001.png",
+    "data/mvtec_ad/grid/test/good/002.png",
+    "data/mvtec_ad/grid/test/good/003.png",
+    "data/mvtec_ad/grid/test/good/004.png",
+    "data/mvtec_ad/grid/test/good/005.png",
+    "data/mvtec_ad/grid/test/good/006.png",
+    "data/mvtec_ad/grid/test/good/007.png",
+    "data/mvtec_ad/grid/test/good/008.png",
+    "data/mvtec_ad/grid/test/good/009.png",
+    "data/mvtec_ad/grid/test/good/010.png",
+    "data/mvtec_ad/grid/test/good/011.png",
+    "data/mvtec_ad/grid/test/good/012.png",
+    "data/mvtec_ad/grid/test/good/013.png",
+    "data/mvtec_ad/grid/test/good/014.png",
+    "data/mvtec_ad/grid/test/good/015.png",
+    "data/mvtec_ad/grid/test/good/016.png",
+    "data/mvtec_ad/grid/test/good/017.png",
+    "data/mvtec_ad/grid/test/good/018.png",
+    "data/mvtec_ad/grid/test/good/019.png",
+    "data/mvtec_ad/grid/test/good/020.png",
+    "data/mvtec_ad/grid/test/metal_contamination/000.png",
+    "data/mvtec_ad/grid/test/metal_contamination/001.png",
+    "data/mvtec_ad/grid/test/metal_contamination/002.png",
+    "data/mvtec_ad/grid/test/metal_contamination/003.png",
+    "data/mvtec_ad/grid/test/metal_contamination/004.png",
+    "data/mvtec_ad/grid/test/metal_contamination/005.png",
+    "data/mvtec_ad/grid/test/metal_contamination/006.png",
+    "data/mvtec_ad/grid/test/metal_contamination/007.png",
+    "data/mvtec_ad/grid/test/metal_contamination/008.png",
+    "data/mvtec_ad/grid/test/metal_contamination/009.png",
+    "data/mvtec_ad/grid/test/metal_contamination/010.png",
+    "data/mvtec_ad/grid/test/thread/000.png",
+    "data/mvtec_ad/grid/test/thread/001.png",
+    "data/mvtec_ad/grid/test/thread/002.png",
+    "data/mvtec_ad/grid/test/thread/003.png",
+    "data/mvtec_ad/grid/test/thread/004.png",
+    "data/mvtec_ad/grid/test/thread/005.png",
+    "data/mvtec_ad/grid/test/thread/006.png",
+    "data/mvtec_ad/grid/test/thread/007.png",
+    "data/mvtec_ad/grid/test/thread/008.png",
+    "data/mvtec_ad/grid/test/thread/009.png",
+    "data/mvtec_ad/grid/test/thread/010.png"
+  ],
+  "vanilla_threshold_artifact": "artifacts/grid_threshold.json",
+  "vanilla_threshold_payload": {
+    "category": "grid",
+    "threshold": 1.8203104496002198,
+    "quantile": 0.95,
+    "alpha": 0.05,
+    "num_calibration_images": 20,
+    "scoring": "max_nearest_neighbor_distance"
+  },
+  "vanilla_threshold": 1.8203104496002198,
+  "calibration_alpha": 0.05,
+  "test_images": 78,
+  "expected_rows": 1950,
+  "condition_count": 25,
+  "run_device": "cpu"
+}

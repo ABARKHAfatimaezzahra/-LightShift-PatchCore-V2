@@ -1,0 +1,9 @@
+category,variant,method,transformation,factor,condition_slug,neutral,alpha,n,rank_ascending_1based,threshold,threshold_finite,threshold_is_infinite,calibration_exceedances,decision_rule,source_stats_mode,seed
+toothbrush,b1,B1+B3,Brightness,0.7,brightness_0p7,False,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,0.7,brightness_0p7,False,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,0.7,brightness_0p7,False,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,0.7,brightness_0p7,False,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Brightness,1.0,brightness_1,True,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,1.0,brightness_1,True,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,1.0,brightness_1,True,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,1.0,brightness_1,True,0.05,5,6,inf,,True,0,anomaly_score > threshold,original_reference,42

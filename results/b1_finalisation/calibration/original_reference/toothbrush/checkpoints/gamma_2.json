@@ -1,0 +1,56 @@
+{
+  "category": "toothbrush",
+  "transformation": "Gamma",
+  "factor": 2.0,
+  "condition_slug": "gamma_2",
+  "neutral": false,
+  "alpha": 0.05,
+  "seed": 42,
+  "n": 19,
+  "rank_ascending_1based": 19,
+  "source_stats_mode": "original_reference",
+  "memory_bank_sha256": "b8aee9af0872358ca29a89c68ad124736f882997086d19f18c068dcfbce4e7e0",
+  "alignment_provenance": {
+    "mode": "original_reference",
+    "reused_historical": true,
+    "b2_a_source_stats_sha256": "b8080d20ad4d1e3e247325bbb4970ea4ace9aa73cf655a5a062c497c2f9c8732",
+    "b2_c_source_stats_sha256": "a731f9396e94eb953d645d46e064555973f7be6fdca7589773296a8d6c9f8d12",
+    "target_b2_a_sha256": "aed9051d2e5258b103e7ac9106e00c8b6f3837567dee2bde7f8eb8197adbb11d",
+    "target_b2_c_sha256": "b611eaca9c9f25883289af0dd3b1473e6d35e70e0ce7134b735ad889e5c3f348"
+  },
+  "elapsed_seconds": 4.7228,
+  "thresholds": {
+    "b1": {
+      "method": "B1+B3",
+      "threshold": 1.9759315252304077,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_a": {
+      "method": "B1+B2-A+B3",
+      "threshold": 2.02551007270813,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_b": {
+      "method": "B1+B2-B+B3",
+      "threshold": 2.0951592922210693,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    },
+    "b1_b2_c": {
+      "method": "B1+B2-C+B3",
+      "threshold": 4.04582405090332,
+      "threshold_is_infinite": false,
+      "rank_ascending_1based": 19,
+      "n": 19,
+      "calibration_scores_strictly_above_threshold": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "phase": "b1_eight_methods_test_evaluation",
+  "category": "grid",
+  "alpha": 0.05,
+  "source_stats_mode": "original_reference",
+  "b2_source_threshold_mode": "shared_b1_source",
+  "b1_source_threshold": 1.8427866637706756,
+  "variant_aligned_source_thresholds": {
+    "b1": 1.8427866637706756,
+    "b1_b2_a": 1.970142984390259,
+    "b1_b2_b": 2.397079646587372,
+    "b1_b2_c": 2.441374504566193
+  },
+  "n_test_images": 78,
+  "n_conditions": 25,
+  "n_prediction_rows_long": 15600,
+  "n_metric_rows": 200,
+  "memory_bank_path": "artifacts/grid_memory_bank_b1.pt",
+  "memory_bank_sha256": "40c2f8ca92050d62495294c0e3ff3d20c4ca72285c68e4ea738b8037e3b4bf5a",
+  "memory_bank_shape": [
+    12073,
+    384
+  ],
+  "test_used_for_calibration_or_selection": false,
+  "invariance_all_exact_zero": true
+}

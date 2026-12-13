@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-12T23:34:47.724865+00:00",
+  "historical_files_modified": 0,
+  "output_directory": "results/phase_d/bottle_reconstructed_exports",
+  "reconstructed_file_count": 15,
+  "files": [
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_metrics.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/lighting_shift/bottle/*_predictions.csv"
+      ],
+      "reconstruction_method": "Exact recomputation of confusion matrix, classification & ranking metrics per (transformation, factor) from historical prediction CSVs.",
+      "limitations": "None for accuracy/FPR/Recall/F1/AUROC/AP; latency columns taken from prediction CSV if present, else NaN (never fabricated).",
+      "size_bytes": 3925,
+      "sha256": "ce2fcf1bf3f78199fada9b3f02a4210ca7d3cddd19889a23ebce7d853e6edc55"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_summary.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/lighting_shift/bottle/*_predictions.csv"
+      ],
+      "reconstruction_method": "Worst-case aggregation across the 5 factors per photometric family matching grid/toothbrush global_summary.csv schema.",
+      "limitations": "Exact match with historical schema; isolated in phase_d/bottle_reconstructed_exports/.",
+      "size_bytes": 404,
+      "sha256": "56f2b35ea8cbf197695a084c1620d16068ee9f7a8de372b5c72e9c4d9d8b7f8f"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/latency_metrics.csv",
+      "status": "reconstructed_from_historical_raw_timings",
+      "sources": [
+        "results/lighting_shift/bottle/*_predictions.csv"
+      ],
+      "reconstruction_method": "Aggregated directly from historical per-image inference_time_ms recorded in lighting_shift/bottle/*_predictions.csv.",
+      "limitations": "Exact historical timings preserved.",
+      "size_bytes": 3904,
+      "sha256": "21e0d91a67c05c9e81ce02d383451d6e4f4b41fe4d2066eab20641fb7ed83791"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift.csv",
+      "status": "targeted_recomputation_historical_formula",
+      "sources": [
+        "data/mvtec_ad/bottle/test/good (20 normal images)",
+        "src/metrics.py::extract_statistics,compute_drift"
+      ],
+      "reconstruction_method": "Exact historical formula over 20 normal Bottle test images x 25 conditions x 2 layers = 1000 rows (0.0s CPU).",
+      "limitations": "Deterministic ResNet18 features; reproduces historical Vanilla feature drift without modifying historical directory.",
+      "size_bytes": 66862,
+      "sha256": "9fe65526eb7fe2f33a2ee05798b5a136ab5713f9885485a22d042c3688141dfc"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift_summary.csv",
+      "status": "targeted_recomputation_historical_formula",
+      "sources": [
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift.csv"
+      ],
+      "reconstruction_method": "Mean feature drift across the 20 normal Bottle test images per (transformation, factor, layer) = 50 rows.",
+      "limitations": "Matches exact schema of lighting_shift/{grid,toothbrush}/feature_drift_summary.csv.",
+      "size_bytes": 2962,
+      "sha256": "ddce04cae8937f2fd399e983bde7403c55d1544e559487956801f36ddf398e67"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/lighting_shift/drift_correlations.csv",
+      "status": "targeted_recomputation_historical_formula",
+      "sources": [
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift_summary.csv",
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_metrics.csv",
+        "results/lighting_shift/bottle/pixel_metrics.csv"
+      ],
+      "reconstruction_method": "Spearman correlation matrix across the 25 conditions per layer (layer2, layer3) matching grid/toothbrush drift_correlations.csv.",
+      "limitations": "Constant metric columns (if any) yield NaN Spearman correlation rather than fabricated zeros.",
+      "size_bytes": 1415,
+      "sha256": "f21f30af054d05f986c9cdd31d585458630ae32be18bce24ae6fa16a9fbf40df"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2/b2_predictions.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/b2_b3/bottle/test_evaluation/method_predictions_long.csv"
+      ],
+      "reconstruction_method": "Filtered Vanilla+B2-A (25 conditions x 83 Bottle test images = 2,075 rows) to match b2/{grid,toothbrush}/b2_predictions.csv.",
+      "limitations": "inference_time_ms left as NaN (not fabricated; per-condition latency is in historical results/b2/bottle/b2_latency.csv).",
+      "size_bytes": 123882,
+      "sha256": "57829c677e5880740a41382effef8a6e0e90fa27dba39f1463b5c90aa7b537a7"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2/b2_summary.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/b2/bottle/b2_metrics.csv"
+      ],
+      "reconstruction_method": "Worst-case family summary matching grid/toothbrush b2_summary.csv.",
+      "limitations": "Exact match with historical b2_metrics.csv.",
+      "size_bytes": 255,
+      "sha256": "7a2dac9c9b3c57348da47b23e8aa78d852f9aa6b64f0f9266f0c4ff8b3bc9402"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2/b2_memory.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "artifacts/bottle_memory_bank.pt",
+        "artifacts/bottle_b2_stats.pt"
+      ],
+      "reconstruction_method": "Exact tensor memory calculation + on-disk size of historical bottle_b2_stats.pt.",
+      "limitations": "Exact structural measurement.",
+      "size_bytes": 131,
+      "sha256": "321ef7c46f84e179bc9fe5d74df8300eefc5573a206f9290e61097ea08907ac9"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2/classification_comparison.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_metrics.csv",
+        "results/b2/bottle/b2_metrics.csv"
+      ],
+      "reconstruction_method": "Exact join of Vanilla vs B2-A classification metrics across the 25 conditions.",
+      "limitations": "Exact match with grid/toothbrush schema.",
+      "size_bytes": 4509,
+      "sha256": "e0e5329c970bdbca7327925ac105a81afd5725aff55fcd5870050bdc30d6977a"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_memory.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "artifacts/bottle_memory_bank.pt",
+        "artifacts/bottle_b2c_stats.pt"
+      ],
+      "reconstruction_method": "Exact tensor memory + bottle_b2c_stats.pt size.",
+      "limitations": "Exact structural measurement.",
+      "size_bytes": 92,
+      "sha256": "b19debdc0377518acc7b6e07a19dd7f1bfcf0395f239f50521ea1ec86e8f5475"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_oracle_summary.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/b2c/bottle/b2c_oracle_metrics.csv"
+      ],
+      "reconstruction_method": "Family mean aggregation of initial_f1, oracle_f1, and f1_gain.",
+      "limitations": "Exact match with grid/toothbrush schema.",
+      "size_bytes": 353,
+      "sha256": "79b200e63575572b093594d5ed394ac96115e64b7567371f9d08ec4b6af8e307"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2c/b2c_drift_comparison.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/b2c/bottle/b2c_feature_drift_summary.csv",
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/feature_drift_summary.csv"
+      ],
+      "reconstruction_method": "Joined baseline vs CORAL feature drift summaries and computed relative reduction (%).",
+      "limitations": "Zero division handled as NaN.",
+      "size_bytes": 6272,
+      "sha256": "8a6c3f980b62c69d7a2e38bf7b5f6c6468a5e7575b0ab33b9dcdee773eae597a"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2c/classification_comparison.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/phase_d/bottle_reconstructed_exports/lighting_shift/global_metrics.csv",
+        "results/b2/bottle/b2_metrics.csv",
+        "results/b2b/bottle/b2b_metrics.csv",
+        "results/b2c/bottle/b2c_metrics.csv"
+      ],
+      "reconstruction_method": "Stacked 4 pre-B3 methods x 25 conditions = 100 rows matching b2c/{grid,toothbrush}/classification_comparison.csv.",
+      "limitations": "Exact historical metrics.",
+      "size_bytes": 10716,
+      "sha256": "ed639d4d8b54a71e8015134798e795b70d9d0eda885e15d3aa8c742530e47e0d"
+    },
+    {
+      "file": "results/phase_d/bottle_reconstructed_exports/b2_comparison/global_comparison.csv",
+      "status": "reconstructed_without_inference",
+      "sources": [
+        "results/b2_b3/bottle/test_evaluation/metrics_by_condition.csv"
+      ],
+      "reconstruction_method": "Harmonized Bottle pre-B3 global_comparison.csv separating clean (5 neutral) vs shifted (20 perturbed) scopes.",
+      "limitations": "Matches grid/toothbrush b2_comparison/global_comparison.csv layout.",
+      "size_bytes": 1844,
+      "sha256": "b2be110c7864d98a8ab7cd1071c5a17c5fd25fac2ad2a11042386200dcffb6dc"
+    }
+  ]
+}

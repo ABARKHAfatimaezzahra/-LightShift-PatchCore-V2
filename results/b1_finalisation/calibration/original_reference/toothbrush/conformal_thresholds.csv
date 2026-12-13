@@ -1,0 +1,101 @@
+category,variant,method,transformation,factor,condition_slug,neutral,alpha,n,rank_ascending_1based,threshold,threshold_finite,threshold_is_infinite,calibration_exceedances,decision_rule,source_stats_mode,seed
+toothbrush,b1,B1+B3,Brightness,0.5,brightness_0p5,False,0.05,19,19,1.901879906654358,1.901879906654358,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,0.5,brightness_0p5,False,0.05,19,19,1.937987208366394,1.937987208366394,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,0.5,brightness_0p5,False,0.05,19,19,1.90626323223114,1.90626323223114,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,0.5,brightness_0p5,False,0.05,19,19,3.05539870262146,3.05539870262146,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Brightness,0.7,brightness_0p7,False,0.05,19,19,1.8280065059661863,1.8280065059661863,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,0.7,brightness_0p7,False,0.05,19,19,1.830685257911682,1.830685257911682,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,0.7,brightness_0p7,False,0.05,19,19,1.9573512077331543,1.9573512077331543,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,0.7,brightness_0p7,False,0.05,19,19,2.907224178314209,2.907224178314209,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Brightness,1.0,brightness_1,True,0.05,19,19,1.7781611680984497,1.7781611680984497,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,1.0,brightness_1,True,0.05,19,19,1.7730809450149536,1.7730809450149536,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,1.0,brightness_1,True,0.05,19,19,1.9439046382904053,1.9439046382904053,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,1.0,brightness_1,True,0.05,19,19,2.610636949539185,2.610636949539185,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Brightness,1.3,brightness_1p3,False,0.05,19,19,2.0143346786499023,2.0143346786499023,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,1.3,brightness_1p3,False,0.05,19,19,1.9200892448425293,1.9200892448425293,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,1.3,brightness_1p3,False,0.05,19,19,1.9130353927612305,1.9130353927612305,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,1.3,brightness_1p3,False,0.05,19,19,2.564351797103882,2.564351797103882,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Brightness,1.5,brightness_1p5,False,0.05,19,19,2.12485146522522,2.12485146522522,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Brightness,1.5,brightness_1p5,False,0.05,19,19,1.9598878622055051,1.9598878622055051,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Brightness,1.5,brightness_1p5,False,0.05,19,19,1.9459638595581052,1.9459638595581052,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Brightness,1.5,brightness_1p5,False,0.05,19,19,3.042457103729248,3.042457103729248,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Contrast,0.5,contrast_0p5,False,0.05,19,19,1.829393744468689,1.829393744468689,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Contrast,0.5,contrast_0p5,False,0.05,19,19,1.9132031202316284,1.9132031202316284,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Contrast,0.5,contrast_0p5,False,0.05,19,19,1.8775070905685425,1.8775070905685425,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Contrast,0.5,contrast_0p5,False,0.05,19,19,3.2135543823242188,3.2135543823242188,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Contrast,0.7,contrast_0p7,False,0.05,19,19,1.7845664024353027,1.7845664024353027,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Contrast,0.7,contrast_0p7,False,0.05,19,19,1.82783305644989,1.82783305644989,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Contrast,0.7,contrast_0p7,False,0.05,19,19,1.9497430324554443,1.9497430324554443,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Contrast,0.7,contrast_0p7,False,0.05,19,19,2.9778194427490234,2.9778194427490234,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Contrast,1.0,contrast_1,True,0.05,19,19,1.7781611680984497,1.7781611680984497,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Contrast,1.0,contrast_1,True,0.05,19,19,1.7730809450149536,1.7730809450149536,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Contrast,1.0,contrast_1,True,0.05,19,19,1.9439046382904053,1.9439046382904053,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Contrast,1.0,contrast_1,True,0.05,19,19,2.610636949539185,2.610636949539185,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Contrast,1.3,contrast_1p3,False,0.05,19,19,1.9155229330062864,1.9155229330062864,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Contrast,1.3,contrast_1p3,False,0.05,19,19,1.8908095359802248,1.8908095359802248,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Contrast,1.3,contrast_1p3,False,0.05,19,19,1.9221735000610352,1.9221735000610352,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Contrast,1.3,contrast_1p3,False,0.05,19,19,2.5533556938171387,2.5533556938171387,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Contrast,1.5,contrast_1p5,False,0.05,19,19,2.0757896900177,2.0757896900177,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Contrast,1.5,contrast_1p5,False,0.05,19,19,1.975531220436096,1.975531220436096,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Contrast,1.5,contrast_1p5,False,0.05,19,19,1.9751663208007808,1.9751663208007808,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Contrast,1.5,contrast_1p5,False,0.05,19,19,2.7376577854156494,2.7376577854156494,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Gamma,0.5,gamma_0p5,False,0.05,19,19,1.925805926322937,1.925805926322937,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Gamma,0.5,gamma_0p5,False,0.05,19,19,1.8672939538955688,1.8672939538955688,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Gamma,0.5,gamma_0p5,False,0.05,19,19,1.997456192970276,1.997456192970276,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Gamma,0.5,gamma_0p5,False,0.05,19,19,2.911091089248657,2.911091089248657,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Gamma,0.7,gamma_0p7,False,0.05,19,19,1.8055379390716555,1.8055379390716555,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Gamma,0.7,gamma_0p7,False,0.05,19,19,1.7912815809249878,1.7912815809249878,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Gamma,0.7,gamma_0p7,False,0.05,19,19,1.9454501867294312,1.9454501867294312,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Gamma,0.7,gamma_0p7,False,0.05,19,19,2.7820558547973637,2.7820558547973637,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Gamma,1.0,gamma_1,True,0.05,19,19,1.7781611680984497,1.7781611680984497,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Gamma,1.0,gamma_1,True,0.05,19,19,1.7730809450149536,1.7730809450149536,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Gamma,1.0,gamma_1,True,0.05,19,19,1.9439046382904053,1.9439046382904053,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Gamma,1.0,gamma_1,True,0.05,19,19,2.610636949539185,2.610636949539185,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Gamma,1.5,gamma_1p5,False,0.05,19,19,1.8278844356536863,1.8278844356536863,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Gamma,1.5,gamma_1p5,False,0.05,19,19,1.8976246118545528,1.8976246118545528,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Gamma,1.5,gamma_1p5,False,0.05,19,19,2.0209689140319824,2.0209689140319824,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Gamma,1.5,gamma_1p5,False,0.05,19,19,3.1710870265960693,3.1710870265960693,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Gamma,2.0,gamma_2,False,0.05,19,19,1.975931525230408,1.975931525230408,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Gamma,2.0,gamma_2,False,0.05,19,19,2.02551007270813,2.02551007270813,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Gamma,2.0,gamma_2,False,0.05,19,19,2.0951592922210693,2.0951592922210693,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Gamma,2.0,gamma_2,False,0.05,19,19,4.04582405090332,4.04582405090332,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Color Temperature,-0.3,color_temperature_m0p3,False,0.05,19,19,2.1524219512939453,2.1524219512939453,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Color Temperature,-0.3,color_temperature_m0p3,False,0.05,19,19,2.066467761993408,2.066467761993408,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Color Temperature,-0.3,color_temperature_m0p3,False,0.05,19,19,2.054216146469116,2.054216146469116,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Color Temperature,-0.3,color_temperature_m0p3,False,0.05,19,19,2.8662610054016118,2.8662610054016118,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Color Temperature,-0.15,color_temperature_m0p15,False,0.05,19,19,1.90479040145874,1.90479040145874,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Color Temperature,-0.15,color_temperature_m0p15,False,0.05,19,19,1.871309995651245,1.871309995651245,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Color Temperature,-0.15,color_temperature_m0p15,False,0.05,19,19,1.9949772357940676,1.9949772357940676,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Color Temperature,-0.15,color_temperature_m0p15,False,0.05,19,19,2.772740125656128,2.772740125656128,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Color Temperature,0.0,color_temperature_0,True,0.05,19,19,1.7781611680984497,1.7781611680984497,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Color Temperature,0.0,color_temperature_0,True,0.05,19,19,1.7730809450149536,1.7730809450149536,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Color Temperature,0.0,color_temperature_0,True,0.05,19,19,1.9439046382904053,1.9439046382904053,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Color Temperature,0.0,color_temperature_0,True,0.05,19,19,2.610636949539185,2.610636949539185,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Color Temperature,0.15,color_temperature_0p15,False,0.05,19,19,2.03698992729187,2.03698992729187,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Color Temperature,0.15,color_temperature_0p15,False,0.05,19,19,1.8875863552093504,1.8875863552093504,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Color Temperature,0.15,color_temperature_0p15,False,0.05,19,19,1.9069414138793943,1.9069414138793943,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Color Temperature,0.15,color_temperature_0p15,False,0.05,19,19,2.562291383743286,2.562291383743286,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Color Temperature,0.3,color_temperature_0p3,False,0.05,19,19,2.289318799972534,2.289318799972534,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Color Temperature,0.3,color_temperature_0p3,False,0.05,19,19,2.010774850845337,2.010774850845337,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Color Temperature,0.3,color_temperature_0p3,False,0.05,19,19,2.007950782775879,2.007950782775879,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Color Temperature,0.3,color_temperature_0p3,False,0.05,19,19,2.8312997817993164,2.8312997817993164,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Directional Shading,0.0,directional_shading_0,True,0.05,19,19,1.7781611680984497,1.7781611680984497,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Directional Shading,0.0,directional_shading_0,True,0.05,19,19,1.7730809450149536,1.7730809450149536,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Directional Shading,0.0,directional_shading_0,True,0.05,19,19,1.9439046382904053,1.9439046382904053,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Directional Shading,0.0,directional_shading_0,True,0.05,19,19,2.610636949539185,2.610636949539185,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Directional Shading,0.2,directional_shading_0p2,False,0.05,19,19,1.7901934385299685,1.7901934385299685,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Directional Shading,0.2,directional_shading_0p2,False,0.05,19,19,1.7778500318527222,1.7778500318527222,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Directional Shading,0.2,directional_shading_0p2,False,0.05,19,19,1.9395134449005127,1.9395134449005127,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Directional Shading,0.2,directional_shading_0p2,False,0.05,19,19,2.559319019317627,2.559319019317627,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Directional Shading,0.4,directional_shading_0p4,False,0.05,19,19,1.795183539390564,1.795183539390564,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Directional Shading,0.4,directional_shading_0p4,False,0.05,19,19,1.7914658784866333,1.7914658784866333,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Directional Shading,0.4,directional_shading_0p4,False,0.05,19,19,1.956908941268921,1.956908941268921,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Directional Shading,0.4,directional_shading_0p4,False,0.05,19,19,2.589589357376098,2.589589357376098,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Directional Shading,0.6,directional_shading_0p6,False,0.05,19,19,1.813162326812744,1.813162326812744,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Directional Shading,0.6,directional_shading_0p6,False,0.05,19,19,1.8097692728042605,1.8097692728042605,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Directional Shading,0.6,directional_shading_0p6,False,0.05,19,19,1.9686144590377808,1.9686144590377808,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Directional Shading,0.6,directional_shading_0p6,False,0.05,19,19,2.654492855072021,2.654492855072021,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1,B1+B3,Directional Shading,0.8,directional_shading_0p8,False,0.05,19,19,1.831796407699585,1.831796407699585,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_a,B1+B2-A+B3,Directional Shading,0.8,directional_shading_0p8,False,0.05,19,19,1.806441187858581,1.806441187858581,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_b,B1+B2-B+B3,Directional Shading,0.8,directional_shading_0p8,False,0.05,19,19,1.97583281993866,1.97583281993866,False,0,anomaly_score > threshold,original_reference,42
+toothbrush,b1_b2_c,B1+B2-C+B3,Directional Shading,0.8,directional_shading_0p8,False,0.05,19,19,2.734827756881714,2.734827756881714,False,0,anomaly_score > threshold,original_reference,42

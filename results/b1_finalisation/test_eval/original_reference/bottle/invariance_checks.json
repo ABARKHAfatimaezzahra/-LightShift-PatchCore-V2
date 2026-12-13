@@ -1,0 +1,30 @@
+{
+  "B1_vs_B1+B3": {
+    "image_auroc": 0.0,
+    "average_precision": 0.0,
+    "pixel_auroc": 0.0,
+    "aupro": 0.0,
+    "exact_zero_invariance": true
+  },
+  "B1+B2-A_vs_B1+B2-A+B3": {
+    "image_auroc": 0.0,
+    "average_precision": 0.0,
+    "pixel_auroc": 0.0,
+    "aupro": 0.0,
+    "exact_zero_invariance": true
+  },
+  "B1+B2-B_vs_B1+B2-B+B3": {
+    "image_auroc": 0.0,
+    "average_precision": 0.0,
+    "pixel_auroc": 0.0,
+    "aupro": 0.0,
+    "exact_zero_invariance": true
+  },
+  "B1+B2-C_vs_B1+B2-C+B3": {
+    "image_auroc": 0.0,
+    "average_precision": 0.0,
+    "pixel_auroc": 0.0,
+    "aupro": 0.0,
+    "exact_zero_invariance": true
+  }
+}

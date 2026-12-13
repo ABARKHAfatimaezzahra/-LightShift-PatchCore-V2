@@ -1,0 +1,4 @@
+category,scope,n_image_condition,repetitions,vanilla_median_us_per_decision,vanilla_p95_us_per_decision,b3_median_us_per_decision,b3_p95_us_per_decision,b3_minus_vanilla_median_us,timing_scope
+toothbrush,all_conditions,1050,60,0.06547619047619047,0.0765619047619047,0.08376190476190476,0.09254761904761905,0.018285714285714294,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"
+toothbrush,neutral_conditions,210,60,0.0719047619047619,0.07695238095238094,0.09,0.09383333333333334,0.018095238095238095,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"
+toothbrush,photometric_shifts,840,60,0.06535714285714286,0.17035714285714285,0.08529761904761905,0.2245892857142857,0.01994047619047619,"Python scalar strict-threshold comparison over paired saved scores; timer warmed, execution order alternated"

@@ -1,0 +1,1 @@
+"""LightShift Streamlit frontend."""

@@ -1,0 +1,13 @@
+category,case,path,transformation,factor,true_label,method_a,prediction_a,method_b,prediction_b,figure
+bottle,false_positive_corrected,data/mvtec_ad/bottle/test/good/000.png,Brightness,0.5,0,Vanilla,1,Vanilla+B2-A+B3,0,results/b2_b3/bottle/test_evaluation/figures/example_false_positive_corrected.png
+bottle,false_positive_introduced,data/mvtec_ad/bottle/test/good/002.png,Color Temperature,-0.15,0,Vanilla,0,Vanilla+B2-A,1,results/b2_b3/bottle/test_evaluation/figures/example_false_positive_introduced.png
+bottle,false_negative_after_conformal,data/mvtec_ad/bottle/test/contamination/003.png,Directional Shading,0.4,1,Vanilla+B2-A,1,Vanilla+B2-A+B3,0,results/b2_b3/bottle/test_evaluation/figures/example_false_negative_after_conformal.png
+bottle,anomaly_detected,data/mvtec_ad/bottle/test/broken_large/000.png,Brightness,0.5,1,Vanilla+B2-A+B3,1,Vanilla+B2-A+B3,1,results/b2_b3/bottle/test_evaluation/figures/example_anomaly_detected.png
+grid,false_positive_corrected,data/mvtec_ad/grid/test/good/000.png,Brightness,1.5,0,Vanilla,1,Vanilla+B2-A+B3,0,results/b2_b3/grid/test_evaluation/figures/example_false_positive_corrected.png
+grid,false_positive_introduced,data/mvtec_ad/grid/test/good/000.png,Directional Shading,0.8,0,Vanilla,0,Vanilla+B2-A,1,results/b2_b3/grid/test_evaluation/figures/example_false_positive_introduced.png
+grid,false_negative_after_conformal,data/mvtec_ad/grid/test/bent/000.png,Color Temperature,0.3,1,Vanilla+B2-A,1,Vanilla+B2-A+B3,0,results/b2_b3/grid/test_evaluation/figures/example_false_negative_after_conformal.png
+grid,anomaly_detected,data/mvtec_ad/grid/test/bent/000.png,Brightness,0.5,1,Vanilla+B2-A+B3,1,Vanilla+B2-A+B3,1,results/b2_b3/grid/test_evaluation/figures/example_anomaly_detected.png
+toothbrush,false_positive_corrected,data/mvtec_ad/toothbrush/test/good/000.png,Brightness,1.3,0,Vanilla,1,Vanilla+B2-A+B3,0,results/b2_b3/toothbrush/test_evaluation/figures/example_false_positive_corrected.png
+toothbrush,false_positive_introduced,data/mvtec_ad/toothbrush/test/good/002.png,Gamma,1.5,0,Vanilla,0,Vanilla+B2-A,1,results/b2_b3/toothbrush/test_evaluation/figures/example_false_positive_introduced.png
+toothbrush,false_negative_after_conformal,data/mvtec_ad/toothbrush/test/defective/001.png,Gamma,2.0,1,Vanilla+B2-A,1,Vanilla+B2-A+B3,0,results/b2_b3/toothbrush/test_evaluation/figures/example_false_negative_after_conformal.png
+toothbrush,anomaly_detected,data/mvtec_ad/toothbrush/test/defective/000.png,Brightness,0.5,1,Vanilla+B2-A+B3,1,Vanilla+B2-A+B3,1,results/b2_b3/toothbrush/test_evaluation/figures/example_anomaly_detected.png

@@ -1,0 +1,673 @@
+{
+  "available": true,
+  "latifa_source_dir": "results/b1_b2_b3_final_analysis",
+  "latifa_missing_raw_source_files": "198/201 raw source files referenced in Latifa provenance.json are absent from Git/workspace; verified via independent reproduction.",
+  "max_abs_metric_diff_across_9_pairs": 3.6559951732684226e-09,
+  "all_confusion_matrices_exact_match": true,
+  "condition_level_summary": {
+    "available": true,
+    "n_condition_variant_rows_compared": 225,
+    "n_metric_checks_total": 2700,
+    "n_outside_tolerance": 0,
+    "max_threshold_abs_diff": 2.384185799897409e-07,
+    "all_condition_metrics_within_tolerance": true
+  },
+  "bottle_b1_readme_comparison": {
+    "status": "reported_in_latifa_readme_no_raw_files",
+    "scope_compared": "all_conditions_25",
+    "metrics": {
+      "image_auroc": {
+        "reported_latifa_readme_rounded_4dp": 0.9997,
+        "reproduced": 0.9997460317460317,
+        "abs_diff": 4.603174603168281e-05
+      },
+      "average_precision": {
+        "reported_latifa_readme_rounded_4dp": 0.9999,
+        "reproduced": 0.9999247907697698,
+        "abs_diff": 2.4790769769800214e-05
+      },
+      "pixel_auroc": {
+        "reported_latifa_readme_rounded_4dp": 0.981,
+        "reproduced": 0.9810310489092069,
+        "abs_diff": 3.104890920690995e-05
+      },
+      "aupro": {
+        "reported_latifa_readme_rounded_4dp": 0.9308,
+        "reproduced": 0.9307501663517995,
+        "abs_diff": 4.98336482004369e-05
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "category": "bottle",
+      "variant": "b2_a",
+      "method": "B1+B2-A+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.999968253968254,
+          "reproduced": 0.999968253968254,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "average_precision": {
+          "reported_latifa": 0.9999900793650792,
+          "reproduced": 0.9999900793650791,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1102340388517327e-16
+        },
+        "precision": {
+          "reported_latifa": 0.9912692307692308,
+          "reproduced": 0.9912692307692308,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "recall": {
+          "reported_latifa": 1.0,
+          "reproduced": 1.0,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.9955954724409448,
+          "reproduced": 0.9955954724409447,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.115134665993583e-16
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9808108382670248,
+          "reproduced": 0.9808108382670249,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.131944082700786e-16
+        },
+        "aupro": {
+          "reported_latifa": 0.9295916516287668,
+          "reproduced": 0.9295916516287668,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        }
+      },
+      "confusion_reported": {
+        "TN": 486,
+        "FP": 14,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_reproduced": {
+        "TN": 486,
+        "FP": 14,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "bottle",
+      "variant": "b2_b",
+      "method": "B1+B2-B+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.999873015873016,
+          "reproduced": 0.9998730158730159,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.110364023231281e-16
+        },
+        "average_precision": {
+          "reported_latifa": 0.9999593520693624,
+          "reproduced": 0.9999593520693623,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.110268154728099e-16
+        },
+        "precision": {
+          "reported_latifa": 0.9937692307692308,
+          "reproduced": 0.9937692307692307,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1171839399432646e-16
+        },
+        "recall": {
+          "reported_latifa": 1.0,
+          "reproduced": 1.0,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.99685531496063,
+          "reproduced": 0.99685531496063,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9804211753930088,
+          "reproduced": 0.9804211753930087,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.132393967500871e-16
+        },
+        "aupro": {
+          "reported_latifa": 0.9325479114400316,
+          "reproduced": 0.9325479114400317,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.190526525238538e-16
+        }
+      },
+      "confusion_reported": {
+        "TN": 490,
+        "FP": 10,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_reproduced": {
+        "TN": 490,
+        "FP": 10,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "bottle",
+      "variant": "b2_c",
+      "method": "B1+B2-C+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.999904761904762,
+          "reproduced": 0.9999047619047619,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1103287702223204e-16
+        },
+        "average_precision": {
+          "reported_latifa": 0.9999700806248424,
+          "reproduced": 0.9999700806248423,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1102562427982058e-16
+        },
+        "precision": {
+          "reported_latifa": 0.9857019230769232,
+          "reproduced": 0.9857019230769231,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1263273395668478e-16
+        },
+        "recall": {
+          "reported_latifa": 1.0,
+          "reproduced": 1.0,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.992775590551181,
+          "reproduced": 0.992775590551181,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9809916025050972,
+          "reproduced": 0.9809916025246941,
+          "abs_diff": 1.9596879674566026e-11,
+          "signed_diff": 1.9596879674566026e-11,
+          "rel_diff": 1.9976602882759335e-11
+        },
+        "aupro": {
+          "reported_latifa": 0.9260163891108943,
+          "reproduced": 0.9260163899192015,
+          "abs_diff": 8.083071989517521e-10,
+          "signed_diff": 8.083071989517521e-10,
+          "rel_diff": 8.728864936481744e-10
+        }
+      },
+      "confusion_reported": {
+        "TN": 477,
+        "FP": 23,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_reproduced": {
+        "TN": 477,
+        "FP": 23,
+        "FN": 0,
+        "TP": 1575
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "grid",
+      "variant": "b2_a",
+      "method": "B1+B2-A+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.9212698412698412,
+          "reproduced": 0.9212698412698412,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "average_precision": {
+          "reported_latifa": 0.9658882362143428,
+          "reproduced": 0.9658882362143428,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "precision": {
+          "reported_latifa": 0.9720338470633986,
+          "reproduced": 0.9720338470633988,
+          "abs_diff": 2.220446049250313e-16,
+          "signed_diff": 2.220446049250313e-16,
+          "rel_diff": 2.2843299705647903e-16
+        },
+        "recall": {
+          "reported_latifa": 0.6,
+          "reproduced": 0.6,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.7358708808142674,
+          "reproduced": 0.7358708808142674,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9273123391079464,
+          "reproduced": 0.9273123391079465,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.1972481954604057e-16
+        },
+        "aupro": {
+          "reported_latifa": 0.800405375858059,
+          "reproduced": 0.800405375858059,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        }
+      },
+      "confusion_reported": {
+        "TN": 500,
+        "FP": 25,
+        "FN": 570,
+        "TP": 855
+      },
+      "confusion_reproduced": {
+        "TN": 500,
+        "FP": 25,
+        "FN": 570,
+        "TP": 855
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "grid",
+      "variant": "b2_b",
+      "method": "B1+B2-B+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.7801503759398496,
+          "reproduced": 0.7801503759398496,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "average_precision": {
+          "reported_latifa": 0.9180460664658754,
+          "reproduced": 0.9180460664658754,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "precision": {
+          "reported_latifa": 1.0,
+          "reproduced": 1.0,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "recall": {
+          "reported_latifa": 0.2259649122807017,
+          "reproduced": 0.22596491228070167,
+          "abs_diff": 2.7755575615628914e-17,
+          "signed_diff": -2.7755575615628914e-17,
+          "rel_diff": 1.22831351715128e-16
+        },
+        "f1_score": {
+          "reported_latifa": 0.3664905189166119,
+          "reproduced": 0.36649051891661194,
+          "abs_diff": 5.551115123125783e-17,
+          "signed_diff": 5.551115123125783e-17,
+          "rel_diff": 1.5146681391746551e-16
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9308414614233306,
+          "reproduced": 0.9308414614233306,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "aupro": {
+          "reported_latifa": 0.816988008758494,
+          "reproduced": 0.816988008758494,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        }
+      },
+      "confusion_reported": {
+        "TN": 525,
+        "FP": 0,
+        "FN": 1103,
+        "TP": 322
+      },
+      "confusion_reproduced": {
+        "TN": 525,
+        "FP": 0,
+        "FN": 1103,
+        "TP": 322
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "grid",
+      "variant": "b2_c",
+      "method": "B1+B2-C+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.7049958228905598,
+          "reproduced": 0.7049958228905598,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "average_precision": {
+          "reported_latifa": 0.8307763036416514,
+          "reproduced": 0.8307763036416514,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "precision": {
+          "reported_latifa": 0.8466666666666666,
+          "reproduced": 0.8466666666666666,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "recall": {
+          "reported_latifa": 0.0428070175438596,
+          "reproduced": 0.042807017543859634,
+          "abs_diff": 3.469446951953614e-17,
+          "signed_diff": 3.469446951953614e-17,
+          "rel_diff": 8.104855584481813e-16
+        },
+        "f1_score": {
+          "reported_latifa": 0.0795962412540343,
+          "reproduced": 0.07959624125403432,
+          "abs_diff": 1.3877787807814457e-17,
+          "signed_diff": 1.3877787807814457e-17,
+          "rel_diff": 1.7435230092741428e-16
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.8255121640968326,
+          "reproduced": 0.8255121642741824,
+          "abs_diff": 1.7734980151118407e-10,
+          "signed_diff": 1.7734980151118407e-10,
+          "rel_diff": 2.148360850687367e-10
+        },
+        "aupro": {
+          "reported_latifa": 0.5090372597998576,
+          "reproduced": 0.509037259656851,
+          "abs_diff": 1.4300660655663933e-10,
+          "signed_diff": -1.4300660655663933e-10,
+          "rel_diff": 2.8093543999680183e-10
+        }
+      },
+      "confusion_reported": {
+        "TN": 516,
+        "FP": 9,
+        "FN": 1364,
+        "TP": 61
+      },
+      "confusion_reproduced": {
+        "TN": 516,
+        "FP": 9,
+        "FN": 1364,
+        "TP": 61
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "toothbrush",
+      "variant": "b2_a",
+      "method": "B1+B2-A+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.9304444444444444,
+          "reproduced": 0.9304444444444445,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.1932179629360412e-16
+        },
+        "average_precision": {
+          "reported_latifa": 0.970915532123761,
+          "reproduced": 0.970915532123761,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "precision": {
+          "reported_latifa": 0.9081974244805168,
+          "reproduced": 0.9081974244805169,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.2224467882191994e-16
+        },
+        "recall": {
+          "reported_latifa": 0.9253333333333332,
+          "reproduced": 0.9253333333333333,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.1998087441914517e-16
+        },
+        "f1_score": {
+          "reported_latifa": 0.9161230306520776,
+          "reproduced": 0.9161230306520776,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.988684899569218,
+          "reproduced": 0.988684899569218,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "aupro": {
+          "reported_latifa": 0.8749618635794006,
+          "reproduced": 0.8749618635794006,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        }
+      },
+      "confusion_reported": {
+        "TN": 229,
+        "FP": 71,
+        "FN": 56,
+        "TP": 694
+      },
+      "confusion_reproduced": {
+        "TN": 229,
+        "FP": 71,
+        "FN": 56,
+        "TP": 694
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "toothbrush",
+      "variant": "b2_b",
+      "method": "B1+B2-B+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.9112222222222224,
+          "reproduced": 0.9112222222222224,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "average_precision": {
+          "reported_latifa": 0.9651342186962228,
+          "reproduced": 0.9651342186962227,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.1503301852927055e-16
+        },
+        "precision": {
+          "reported_latifa": 0.9299534226742234,
+          "reproduced": 0.9299534226742234,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "recall": {
+          "reported_latifa": 0.8706666666666668,
+          "reproduced": 0.8706666666666668,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.8984820406771736,
+          "reproduced": 0.8984820406771736,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9890418513363928,
+          "reproduced": 0.9890418513363929,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": 1.1102230246251565e-16,
+          "rel_diff": 1.1225238073849188e-16
+        },
+        "aupro": {
+          "reported_latifa": 0.874154427646931,
+          "reproduced": 0.874154427646931,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        }
+      },
+      "confusion_reported": {
+        "TN": 250,
+        "FP": 50,
+        "FN": 97,
+        "TP": 653
+      },
+      "confusion_reproduced": {
+        "TN": 250,
+        "FP": 50,
+        "FN": 97,
+        "TP": 653
+      },
+      "confusion_exact_match": true
+    },
+    {
+      "category": "toothbrush",
+      "variant": "b2_c",
+      "method": "B1+B2-C+B3",
+      "scope_compared": "all_conditions_25",
+      "metrics": {
+        "image_auroc": {
+          "reported_latifa": 0.9646666666666668,
+          "reproduced": 0.9646666666666667,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.150887724214053e-16
+        },
+        "average_precision": {
+          "reported_latifa": 0.9856433288347828,
+          "reproduced": 0.9856433288347827,
+          "abs_diff": 1.1102230246251565e-16,
+          "signed_diff": -1.1102230246251565e-16,
+          "rel_diff": 1.12639429715174e-16
+        },
+        "precision": {
+          "reported_latifa": 0.9981818181818182,
+          "reproduced": 0.9981818181818182,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "recall": {
+          "reported_latifa": 0.652,
+          "reproduced": 0.652,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "f1_score": {
+          "reported_latifa": 0.7853454873807004,
+          "reproduced": 0.7853454873807004,
+          "abs_diff": 0.0,
+          "signed_diff": 0.0,
+          "rel_diff": 0.0
+        },
+        "pixel_auroc": {
+          "reported_latifa": 0.9878880922893292,
+          "reproduced": 0.9878880922997623,
+          "abs_diff": 1.0433098829309984e-11,
+          "signed_diff": 1.0433098829309984e-11,
+          "rel_diff": 1.0561012842185746e-11
+        },
+        "aupro": {
+          "reported_latifa": 0.8733764597910831,
+          "reproduced": 0.8733764634470783,
+          "abs_diff": 3.6559951732684226e-09,
+          "signed_diff": 3.6559951732684226e-09,
+          "rel_diff": 4.186047302148444e-09
+        }
+      },
+      "confusion_reported": {
+        "TN": 299,
+        "FP": 1,
+        "FN": 261,
+        "TP": 489
+      },
+      "confusion_reproduced": {
+        "TN": 299,
+        "FP": 1,
+        "FN": 261,
+        "TP": 489
+      },
+      "confusion_exact_match": true
+    }
+  ]
+}
